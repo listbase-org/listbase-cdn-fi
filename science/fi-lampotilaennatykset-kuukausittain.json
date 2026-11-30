@@ -1,0 +1,226 @@
+{
+  "id": "fi-lampotilaennatykset-kuukausittain",
+  "name": "Suomen lämpötilaennätykset kuukausittain",
+  "title": "Suomen lämpötilaennätykset kuukausittain",
+  "description": "Suomessa mitatut kunkin kuukauden ylimmät ja alimmat lämpötilat (°C) mittauspäivineen ja -paikkoineen.",
+  "category": "science",
+  "source": "https://fi.wikipedia.org/wiki/Suomen_ilmasto",
+  "source_url": "https://fi.wikipedia.org/wiki/Suomen_ilmasto",
+  "updated": "2026-11",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "kuukausi",
+      "label": "Kuukausi",
+      "type": "string"
+    },
+    {
+      "key": "tyyppi",
+      "label": "Tyyppi",
+      "type": "string"
+    },
+    {
+      "key": "lampotila_c",
+      "label": "Lampotila C",
+      "type": "number"
+    },
+    {
+      "key": "paivamaara",
+      "label": "Paivamaara",
+      "type": "string"
+    },
+    {
+      "key": "mittauspaikka",
+      "label": "Mittauspaikka",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "kuukausi": "tammikuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 10.9,
+      "paivamaara": "6.1.1973",
+      "mittauspaikka": "Jomala, Maarianhaminan lentoasema"
+    },
+    {
+      "kuukausi": "helmikuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 11.8,
+      "paivamaara": "28.2.1943",
+      "mittauspaikka": "Helsinki, Ilmala"
+    },
+    {
+      "kuukausi": "maaliskuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 17.5,
+      "paivamaara": "27.3.2007",
+      "mittauspaikka": "Helsinki-Vantaan lentoasema"
+    },
+    {
+      "kuukausi": "huhtikuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 25.5,
+      "paivamaara": "27.4.1921",
+      "mittauspaikka": "Jyväskylä, kaupunki"
+    },
+    {
+      "kuukausi": "toukokuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 31,
+      "paivamaara": "30.5.1995 / 31.5.1995",
+      "mittauspaikka": "Lapinjärvi, Ingermaninkylä"
+    },
+    {
+      "kuukausi": "kesäkuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 33.8,
+      "paivamaara": "24.6.1935",
+      "mittauspaikka": "Ähtäri"
+    },
+    {
+      "kuukausi": "heinäkuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 37.2,
+      "paivamaara": "29.7.2010",
+      "mittauspaikka": "Liperi, Joensuun lentoasema"
+    },
+    {
+      "kuukausi": "elokuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 33.8,
+      "paivamaara": "7.8.2010",
+      "mittauspaikka": "Heinola, Puumala"
+    },
+    {
+      "kuukausi": "elokuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 33.8,
+      "paivamaara": "8.8.2010",
+      "mittauspaikka": "Lahti"
+    },
+    {
+      "kuukausi": "syyskuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 28.8,
+      "paivamaara": "6.9.1968",
+      "mittauspaikka": "Rauma, kaupunki"
+    },
+    {
+      "kuukausi": "lokakuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 21.1,
+      "paivamaara": "14.10.2018",
+      "mittauspaikka": "Oulun lentoasema"
+    },
+    {
+      "kuukausi": "marraskuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 16.6,
+      "paivamaara": "6.11.2020",
+      "mittauspaikka": "Jomala, Maarianhaminan lentoasema"
+    },
+    {
+      "kuukausi": "joulukuu",
+      "tyyppi": "ylin",
+      "lampotila_c": 11.3,
+      "paivamaara": "20.12.2015",
+      "mittauspaikka": "Kokemäki, Pori"
+    },
+    {
+      "kuukausi": "tammikuu",
+      "tyyppi": "alin",
+      "lampotila_c": -51.5,
+      "paivamaara": "28.1.1999",
+      "mittauspaikka": "Kittilä, Pokka"
+    },
+    {
+      "kuukausi": "helmikuu",
+      "tyyppi": "alin",
+      "lampotila_c": -49,
+      "paivamaara": "5.2.1912",
+      "mittauspaikka": "Sodankylä"
+    },
+    {
+      "kuukausi": "maaliskuu",
+      "tyyppi": "alin",
+      "lampotila_c": -44.3,
+      "paivamaara": "1.3.1971",
+      "mittauspaikka": "Salla, Tuntsa"
+    },
+    {
+      "kuukausi": "huhtikuu",
+      "tyyppi": "alin",
+      "lampotila_c": -36,
+      "paivamaara": "2.4. / 9.4.1912",
+      "mittauspaikka": "Kuusamo, Sodankylä"
+    },
+    {
+      "kuukausi": "toukokuu",
+      "tyyppi": "alin",
+      "lampotila_c": -24.6,
+      "paivamaara": "1.5.1971",
+      "mittauspaikka": "Enontekiö, Kalmankaltio"
+    },
+    {
+      "kuukausi": "kesäkuu",
+      "tyyppi": "alin",
+      "lampotila_c": -7.7,
+      "paivamaara": "1.6.2023",
+      "mittauspaikka": "Saana, Kilpisjärvi, Enontekiö"
+    },
+    {
+      "kuukausi": "heinäkuu",
+      "tyyppi": "alin",
+      "lampotila_c": -5,
+      "paivamaara": "12.7.1958",
+      "mittauspaikka": "Enontekiö, Kilpisjärvi"
+    },
+    {
+      "kuukausi": "elokuu",
+      "tyyppi": "alin",
+      "lampotila_c": -10.8,
+      "paivamaara": "26.8.1980",
+      "mittauspaikka": "Salla, Naruskajärvi"
+    },
+    {
+      "kuukausi": "syyskuu",
+      "tyyppi": "alin",
+      "lampotila_c": -18.7,
+      "paivamaara": "26.9.1968",
+      "mittauspaikka": "Sodankylä, Vuotso"
+    },
+    {
+      "kuukausi": "lokakuu",
+      "tyyppi": "alin",
+      "lampotila_c": -31.8,
+      "paivamaara": "25.10.1968",
+      "mittauspaikka": "Sodankylä"
+    },
+    {
+      "kuukausi": "marraskuu",
+      "tyyppi": "alin",
+      "lampotila_c": -42,
+      "paivamaara": "30.11.1915",
+      "mittauspaikka": "Sodankylä"
+    },
+    {
+      "kuukausi": "joulukuu",
+      "tyyppi": "alin",
+      "lampotila_c": -47,
+      "paivamaara": "21.12.1919",
+      "mittauspaikka": "Pielisjärvi"
+    }
+  ],
+  "meta": {
+    "title": "Suomen lämpötilaennätykset kuukausittain - Free Download",
+    "description": "Suomessa mitatut kunkin kuukauden ylimmät ja alimmat lämpötilat (°C) mittauspäivineen ja -paikkoineen. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen lämpötilaennätykset kuukausittain | ListBase",
+    "seo_description": "Download Suomen lämpötilaennätykset kuukausittain — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Suomen_ilmasto"
+    ]
+  }
+}
