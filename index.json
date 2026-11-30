@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-11-27T02:13:43.020Z",
-  "total_datasets": 597,
-  "total_records": 505343,
+  "generated": "2026-11-30T02:17:54.894Z",
+  "total_datasets": 598,
+  "total_records": 505354,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tourism",
@@ -14424,6 +14424,32 @@
         "xlsx": {
           "name": "fi-juhlapyhat_FI.xlsx",
           "size": 8026
+        }
+      }
+    },
+    {
+      "id": "fi-kesaajan-alkamis-ja-paattymispaivat",
+      "name": "Kesäajan alkamis- ja päättymispäivät Suomessa (2017–2027)",
+      "category": "time",
+      "record_count": 11,
+      "columns": [
+        "vuosi",
+        "kesaaika_alkaa",
+        "kesaaika_paattyy",
+        "alkaa_kuvaus",
+        "paattyy_kuvaus"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Kesäaika",
+      "updated": "2026-11",
+      "size": 4362,
+      "files": {
+        "csv": {
+          "name": "fi-kesaajan-alkamis-ja-paattymispaivat_FI.csv",
+          "size": 1090
+        },
+        "xlsx": {
+          "name": "fi-kesaajan-alkamis-ja-paattymispaivat_FI.xlsx",
+          "size": 7239
         }
       }
     },
