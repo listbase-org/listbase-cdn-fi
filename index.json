@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-01T02:13:02.038Z",
-  "total_datasets": 601,
-  "total_records": 505593,
+  "generated": "2026-12-01T02:13:11.200Z",
+  "total_datasets": 602,
+  "total_records": 505617,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -1580,6 +1580,32 @@
         "xlsx": {
           "name": "fi-markan-devalvaatiot_FI.xlsx",
           "size": 7666
+        }
+      }
+    },
+    {
+      "id": "fi-polttonesteiden-keskihinnat-2002-2025",
+      "name": "Polttonesteiden keskihinnat Suomessa (2002–2025)",
+      "category": "economy",
+      "record_count": 24,
+      "columns": [
+        "vuosi",
+        "kevyt_polttooljy_eur_l",
+        "diesel_eur_l",
+        "bensiini_95_e10_eur_l",
+        "bensiini_98_e5_eur_l"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__khi/statfin_khi_pxt_11z1.px/",
+      "updated": "2026-12",
+      "size": 6165,
+      "files": {
+        "csv": {
+          "name": "fi-polttonesteiden-keskihinnat-2002-2025_FI.csv",
+          "size": 921
+        },
+        "xlsx": {
+          "name": "fi-polttonesteiden-keskihinnat-2002-2025_FI.xlsx",
+          "size": 7418
         }
       }
     },
