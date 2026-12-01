@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-01T02:13:11.200Z",
-  "total_datasets": 602,
-  "total_records": 505617,
+  "generated": "2026-12-01T02:13:20.404Z",
+  "total_datasets": 603,
+  "total_records": 505652,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -2575,6 +2575,44 @@
         "xlsx": {
           "name": "fi-luonnonsuojelualueet_FI.xlsx",
           "size": 109998
+        }
+      }
+    },
+    {
+      "id": "fi-sahkon-hankinta-energialahteittain-1990-2024",
+      "name": "Sähkön hankinta energialähteittäin Suomessa (1990–2024)",
+      "category": "environment",
+      "record_count": 35,
+      "columns": [
+        "vuosi",
+        "kokonaiskulutus_gwh",
+        "tuotanto_yhteensa_gwh",
+        "vesivoima_gwh",
+        "tuulivoima_gwh",
+        "aurinkovoima_gwh",
+        "ydinenergia_gwh",
+        "kivihiili_gwh",
+        "oljy_gwh",
+        "maakaasu_gwh",
+        "turve_gwh",
+        "puupolttoaineet_gwh",
+        "muut_uusiutuvat_gwh",
+        "muut_fossiiliset_gwh",
+        "muut_energialahteet_gwh",
+        "muut_polttoaineet_gwh",
+        "nettotuonti_gwh"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ehk/statfin_ehk_pxt_12vp.px/",
+      "updated": "2026-12",
+      "size": 22450,
+      "files": {
+        "csv": {
+          "name": "fi-sahkon-hankinta-energialahteittain-1990-2024_FI.csv",
+          "size": 4182
+        },
+        "xlsx": {
+          "name": "fi-sahkon-hankinta-energialahteittain-1990-2024_FI.xlsx",
+          "size": 10307
         }
       }
     },
