@@ -1,0 +1,393 @@
+{
+  "id": "fi-kuolleet-kuolemansyyn-mukaan-hyvinvointialueittain-2025",
+  "name": "Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025)",
+  "title": "Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025)",
+  "description": "Vuonna 2025 kuolleet Suomen hyvinvointialueilla, Helsingissä ja Ahvenanmaalla tärkeimpien peruskuolemansyiden mukaan (syövät, verenkiertoelinten sairaudet, dementia, hengityselinten sairaudet, alkoholiperäiset syyt, tapaturmat, itsemurhat) sekä yleinen kuolleisuusluku 100 000 asukasta kohden; Tilastokeskus, kuolemansyytilasto (taulukko 13u5).",
+  "category": "health",
+  "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ksyyt/statfin_ksyyt_pxt_13u5.px/",
+  "source_url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ksyyt/statfin_ksyyt_pxt_13u5.px/",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "alue",
+      "label": "Alue",
+      "type": "string"
+    },
+    {
+      "key": "koodi",
+      "label": "Koodi",
+      "type": "string"
+    },
+    {
+      "key": "kuolleet_yhteensa",
+      "label": "Kuolleet Yhteensa",
+      "type": "number"
+    },
+    {
+      "key": "syovat",
+      "label": "Syovat",
+      "type": "number"
+    },
+    {
+      "key": "verenkiertoelinten_sairaudet",
+      "label": "Verenkiertoelinten Sairaudet",
+      "type": "number"
+    },
+    {
+      "key": "dementia_alzheimer",
+      "label": "Dementia Alzheimer",
+      "type": "number"
+    },
+    {
+      "key": "hengityselinten_sairaudet",
+      "label": "Hengityselinten Sairaudet",
+      "type": "number"
+    },
+    {
+      "key": "alkoholiperaiset",
+      "label": "Alkoholiperaiset",
+      "type": "number"
+    },
+    {
+      "key": "tapaturmat",
+      "label": "Tapaturmat",
+      "type": "number"
+    },
+    {
+      "key": "itsemurhat",
+      "label": "Itsemurhat",
+      "type": "number"
+    },
+    {
+      "key": "kuolleisuus_per_100000",
+      "label": "Kuolleisuus Per 100000",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "alue": "Koko maa",
+      "koodi": "SSS",
+      "kuolleet_yhteensa": 59054,
+      "syovat": 13424,
+      "verenkiertoelinten_sairaudet": 18063,
+      "dementia_alzheimer": 12980,
+      "hengityselinten_sairaudet": 2166,
+      "alkoholiperaiset": 1628,
+      "tapaturmat": 2341,
+      "itsemurhat": 725,
+      "kuolleisuus_per_100000": 1046.2
+    },
+    {
+      "alue": "Itä-Uudenmaan hyvinvointialue",
+      "koodi": "HVA01",
+      "kuolleet_yhteensa": 1055,
+      "syovat": 244,
+      "verenkiertoelinten_sairaudet": 327,
+      "dementia_alzheimer": 254,
+      "hengityselinten_sairaudet": 36,
+      "alkoholiperaiset": 21,
+      "tapaturmat": 40,
+      "itsemurhat": 10,
+      "kuolleisuus_per_100000": 1060.3
+    },
+    {
+      "alue": "Keski-Uudenmaan hyvinvointialue",
+      "koodi": "HVA02",
+      "kuolleet_yhteensa": 1727,
+      "syovat": 436,
+      "verenkiertoelinten_sairaudet": 523,
+      "dementia_alzheimer": 326,
+      "hengityselinten_sairaudet": 64,
+      "alkoholiperaiset": 45,
+      "tapaturmat": 61,
+      "itsemurhat": 18,
+      "kuolleisuus_per_100000": 833
+    },
+    {
+      "alue": "Länsi-Uudenmaan hyvinvointialue",
+      "koodi": "HVA03",
+      "kuolleet_yhteensa": 3743,
+      "syovat": 902,
+      "verenkiertoelinten_sairaudet": 1100,
+      "dementia_alzheimer": 765,
+      "hengityselinten_sairaudet": 166,
+      "alkoholiperaiset": 121,
+      "tapaturmat": 147,
+      "itsemurhat": 35,
+      "kuolleisuus_per_100000": 742.3
+    },
+    {
+      "alue": "Vantaan ja Keravan hyvinvointialue",
+      "koodi": "HVA04",
+      "kuolleet_yhteensa": 2096,
+      "syovat": 495,
+      "verenkiertoelinten_sairaudet": 612,
+      "dementia_alzheimer": 400,
+      "hengityselinten_sairaudet": 62,
+      "alkoholiperaiset": 84,
+      "tapaturmat": 83,
+      "itsemurhat": 42,
+      "kuolleisuus_per_100000": 721
+    },
+    {
+      "alue": "Varsinais-Suomen hyvinvointialue",
+      "koodi": "HVA05",
+      "kuolleet_yhteensa": 5472,
+      "syovat": 1333,
+      "verenkiertoelinten_sairaudet": 1537,
+      "dementia_alzheimer": 1211,
+      "hengityselinten_sairaudet": 218,
+      "alkoholiperaiset": 136,
+      "tapaturmat": 224,
+      "itsemurhat": 63,
+      "kuolleisuus_per_100000": 1102.5
+    },
+    {
+      "alue": "Satakunnan hyvinvointialue",
+      "koodi": "HVA06",
+      "kuolleet_yhteensa": 2811,
+      "syovat": 674,
+      "verenkiertoelinten_sairaudet": 882,
+      "dementia_alzheimer": 624,
+      "hengityselinten_sairaudet": 115,
+      "alkoholiperaiset": 59,
+      "tapaturmat": 113,
+      "itsemurhat": 34,
+      "kuolleisuus_per_100000": 1334.2
+    },
+    {
+      "alue": "Kanta-Hämeen hyvinvointialue",
+      "koodi": "HVA07",
+      "kuolleet_yhteensa": 1989,
+      "syovat": 433,
+      "verenkiertoelinten_sairaudet": 642,
+      "dementia_alzheimer": 440,
+      "hengityselinten_sairaudet": 69,
+      "alkoholiperaiset": 49,
+      "tapaturmat": 80,
+      "itsemurhat": 17,
+      "kuolleisuus_per_100000": 1175.5
+    },
+    {
+      "alue": "Pirkanmaan hyvinvointialue",
+      "koodi": "HVA08",
+      "kuolleet_yhteensa": 5421,
+      "syovat": 1292,
+      "verenkiertoelinten_sairaudet": 1602,
+      "dementia_alzheimer": 1169,
+      "hengityselinten_sairaudet": 192,
+      "alkoholiperaiset": 146,
+      "tapaturmat": 204,
+      "itsemurhat": 81,
+      "kuolleisuus_per_100000": 990.8
+    },
+    {
+      "alue": "Päijät-Hämeen hyvinvointialue",
+      "koodi": "HVA09",
+      "kuolleet_yhteensa": 2572,
+      "syovat": 554,
+      "verenkiertoelinten_sairaudet": 862,
+      "dementia_alzheimer": 533,
+      "hengityselinten_sairaudet": 100,
+      "alkoholiperaiset": 81,
+      "tapaturmat": 101,
+      "itsemurhat": 39,
+      "kuolleisuus_per_100000": 1257.2
+    },
+    {
+      "alue": "Kymenlaakson hyvinvointialue",
+      "koodi": "HVA10",
+      "kuolleet_yhteensa": 2245,
+      "syovat": 490,
+      "verenkiertoelinten_sairaudet": 727,
+      "dementia_alzheimer": 510,
+      "hengityselinten_sairaudet": 76,
+      "alkoholiperaiset": 62,
+      "tapaturmat": 67,
+      "itsemurhat": 34,
+      "kuolleisuus_per_100000": 1431.6
+    },
+    {
+      "alue": "Etelä-Karjalan hyvinvointialue",
+      "koodi": "HVA11",
+      "kuolleet_yhteensa": 1741,
+      "syovat": 343,
+      "verenkiertoelinten_sairaudet": 625,
+      "dementia_alzheimer": 374,
+      "hengityselinten_sairaudet": 65,
+      "alkoholiperaiset": 59,
+      "tapaturmat": 57,
+      "itsemurhat": 18,
+      "kuolleisuus_per_100000": 1396.6
+    },
+    {
+      "alue": "Etelä-Savon hyvinvointialue",
+      "koodi": "HVA12",
+      "kuolleet_yhteensa": 2078,
+      "syovat": 448,
+      "verenkiertoelinten_sairaudet": 714,
+      "dementia_alzheimer": 442,
+      "hengityselinten_sairaudet": 67,
+      "alkoholiperaiset": 50,
+      "tapaturmat": 91,
+      "itsemurhat": 17,
+      "kuolleisuus_per_100000": 1613.9
+    },
+    {
+      "alue": "Pohjois-Savon hyvinvointialue",
+      "koodi": "HVA13",
+      "kuolleet_yhteensa": 3145,
+      "syovat": 652,
+      "verenkiertoelinten_sairaudet": 1069,
+      "dementia_alzheimer": 644,
+      "hengityselinten_sairaudet": 106,
+      "alkoholiperaiset": 91,
+      "tapaturmat": 123,
+      "itsemurhat": 31,
+      "kuolleisuus_per_100000": 1264.8
+    },
+    {
+      "alue": "Pohjois-Karjalan hyvinvointialue",
+      "koodi": "HVA14",
+      "kuolleet_yhteensa": 2031,
+      "syovat": 436,
+      "verenkiertoelinten_sairaudet": 638,
+      "dementia_alzheimer": 447,
+      "hengityselinten_sairaudet": 68,
+      "alkoholiperaiset": 52,
+      "tapaturmat": 102,
+      "itsemurhat": 22,
+      "kuolleisuus_per_100000": 1255.6
+    },
+    {
+      "alue": "Keski-Suomen hyvinvointialue",
+      "koodi": "HVA15",
+      "kuolleet_yhteensa": 2986,
+      "syovat": 608,
+      "verenkiertoelinten_sairaudet": 883,
+      "dementia_alzheimer": 741,
+      "hengityselinten_sairaudet": 112,
+      "alkoholiperaiset": 82,
+      "tapaturmat": 138,
+      "itsemurhat": 38,
+      "kuolleisuus_per_100000": 1090.1
+    },
+    {
+      "alue": "Etelä-Pohjanmaan hyvinvointialue",
+      "koodi": "HVA16",
+      "kuolleet_yhteensa": 2386,
+      "syovat": 569,
+      "verenkiertoelinten_sairaudet": 718,
+      "dementia_alzheimer": 582,
+      "hengityselinten_sairaudet": 73,
+      "alkoholiperaiset": 46,
+      "tapaturmat": 92,
+      "itsemurhat": 21,
+      "kuolleisuus_per_100000": 1257.8
+    },
+    {
+      "alue": "Pohjanmaan hyvinvointialue",
+      "koodi": "HVA17",
+      "kuolleet_yhteensa": 1787,
+      "syovat": 436,
+      "verenkiertoelinten_sairaudet": 577,
+      "dementia_alzheimer": 394,
+      "hengityselinten_sairaudet": 54,
+      "alkoholiperaiset": 40,
+      "tapaturmat": 63,
+      "itsemurhat": 19,
+      "kuolleisuus_per_100000": 997.5
+    },
+    {
+      "alue": "Keski-Pohjanmaan hyvinvointialue",
+      "koodi": "HVA18",
+      "kuolleet_yhteensa": 708,
+      "syovat": 165,
+      "verenkiertoelinten_sairaudet": 211,
+      "dementia_alzheimer": 178,
+      "hengityselinten_sairaudet": 23,
+      "alkoholiperaiset": 15,
+      "tapaturmat": 26,
+      "itsemurhat": 3,
+      "kuolleisuus_per_100000": 1047.2
+    },
+    {
+      "alue": "Pohjois-Pohjanmaan hyvinvointialue",
+      "koodi": "HVA19",
+      "kuolleet_yhteensa": 3894,
+      "syovat": 867,
+      "verenkiertoelinten_sairaudet": 1135,
+      "dementia_alzheimer": 881,
+      "hengityselinten_sairaudet": 134,
+      "alkoholiperaiset": 113,
+      "tapaturmat": 187,
+      "itsemurhat": 58,
+      "kuolleisuus_per_100000": 931.3
+    },
+    {
+      "alue": "Kainuun hyvinvointialue",
+      "koodi": "HVA20",
+      "kuolleet_yhteensa": 1083,
+      "syovat": 178,
+      "verenkiertoelinten_sairaudet": 367,
+      "dementia_alzheimer": 255,
+      "hengityselinten_sairaudet": 62,
+      "alkoholiperaiset": 20,
+      "tapaturmat": 48,
+      "itsemurhat": 19,
+      "kuolleisuus_per_100000": 1560.2
+    },
+    {
+      "alue": "Lapin hyvinvointialue",
+      "koodi": "HVA21",
+      "kuolleet_yhteensa": 2268,
+      "syovat": 518,
+      "verenkiertoelinten_sairaudet": 683,
+      "dementia_alzheimer": 533,
+      "hengityselinten_sairaudet": 63,
+      "alkoholiperaiset": 54,
+      "tapaturmat": 108,
+      "itsemurhat": 23,
+      "kuolleisuus_per_100000": 1287.3
+    },
+    {
+      "alue": "Helsingin kaupunki",
+      "koodi": "HVA90",
+      "kuolleet_yhteensa": 5501,
+      "syovat": 1273,
+      "verenkiertoelinten_sairaudet": 1529,
+      "dementia_alzheimer": 1231,
+      "hengityselinten_sairaudet": 217,
+      "alkoholiperaiset": 193,
+      "tapaturmat": 178,
+      "itsemurhat": 81,
+      "kuolleisuus_per_100000": 798.2
+    },
+    {
+      "alue": "Ahvenanmaa",
+      "koodi": "HVA91",
+      "kuolleet_yhteensa": 315,
+      "syovat": 78,
+      "verenkiertoelinten_sairaudet": 100,
+      "dementia_alzheimer": 46,
+      "hengityselinten_sairaudet": 24,
+      "alkoholiperaiset": 9,
+      "tapaturmat": 8,
+      "itsemurhat": 2,
+      "kuolleisuus_per_100000": 1024.6
+    }
+  ],
+  "meta": {
+    "title": "Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025) - Free Download",
+    "description": "Vuonna 2025 kuolleet Suomen hyvinvointialueilla, Helsingissä ja Ahvenanmaalla tärkeimpien peruskuolemansyiden mukaan (syövät, verenkiertoelinten sairaudet, dementia, hengityselinten sairaudet, alkoholiperäiset syyt, tapaturmat, itsemurhat) sekä yleinen kuolleisuusluku 100 000 asukasta kohden; Tilastokeskus, kuolemansyytilasto (taulukko 13u5). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025) | ListBase",
+    "seo_description": "Download Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ksyyt/statfin_ksyyt_pxt_13u5.px/"
+    ]
+  }
+}

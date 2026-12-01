@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-11-30T02:18:12.777Z",
-  "total_datasets": 600,
-  "total_records": 505569,
+  "generated": "2026-12-01T02:13:02.038Z",
+  "total_datasets": 601,
+  "total_records": 505593,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -8428,6 +8428,38 @@
         "xlsx": {
           "name": "fi-hammaslaakarit_FI.xlsx",
           "size": 18249
+        }
+      }
+    },
+    {
+      "id": "fi-kuolleet-kuolemansyyn-mukaan-hyvinvointialueittain-2025",
+      "name": "Kuolleet kuolemansyyn mukaan hyvinvointialueittain (2025)",
+      "category": "health",
+      "record_count": 24,
+      "columns": [
+        "alue",
+        "koodi",
+        "kuolleet_yhteensa",
+        "syovat",
+        "verenkiertoelinten_sairaudet",
+        "dementia_alzheimer",
+        "hengityselinten_sairaudet",
+        "alkoholiperaiset",
+        "tapaturmat",
+        "itsemurhat",
+        "kuolleisuus_per_100000"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ksyyt/statfin_ksyyt_pxt_13u5.px/",
+      "updated": "2026-12",
+      "size": 11909,
+      "files": {
+        "csv": {
+          "name": "fi-kuolleet-kuolemansyyn-mukaan-hyvinvointialueittain-2025_FI.csv",
+          "size": 2439
+        },
+        "xlsx": {
+          "name": "fi-kuolleet-kuolemansyyn-mukaan-hyvinvointialueittain-2025_FI.xlsx",
+          "size": 8609
         }
       }
     },
