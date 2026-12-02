@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-02T02:23:32.190Z",
-  "total_datasets": 605,
-  "total_records": 505688,
+  "generated": "2026-12-02T02:23:40.560Z",
+  "total_datasets": 606,
+  "total_records": 505736,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -9410,6 +9410,34 @@
         "xlsx": {
           "name": "fi-vankilat_FI.xlsx",
           "size": 7766
+        }
+      }
+    },
+    {
+      "id": "fi-varastettu-omaisuus-omaisuusluokittain-2021-2025",
+      "name": "Varkausrikoksissa varastetuksi ilmoitettu omaisuus omaisuusluokittain (2021–2025)",
+      "category": "law",
+      "record_count": 48,
+      "columns": [
+        "koodi",
+        "omaisuusluokka",
+        "vuosi_2021",
+        "vuosi_2022",
+        "vuosi_2023",
+        "vuosi_2024",
+        "vuosi_2025"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__rpk/statfin_rpk_pxt_13ka.px/",
+      "updated": "2026-12",
+      "size": 12736,
+      "files": {
+        "csv": {
+          "name": "fi-varastettu-omaisuus-omaisuusluokittain-2021-2025_FI.csv",
+          "size": 3195
+        },
+        "xlsx": {
+          "name": "fi-varastettu-omaisuus-omaisuusluokittain-2021-2025_FI.xlsx",
+          "size": 9398
         }
       }
     },
