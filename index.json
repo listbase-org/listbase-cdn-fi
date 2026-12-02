@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-02T02:23:23.514Z",
-  "total_datasets": 604,
-  "total_records": 505674,
+  "generated": "2026-12-02T02:23:32.190Z",
+  "total_datasets": 605,
+  "total_records": 505688,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 18
+      "dataset_count": 19
     },
     {
       "id": "transport",
@@ -15218,6 +15218,39 @@
         "xlsx": {
           "name": "fi-yllas-rinteet_FI.xlsx",
           "size": 9014
+        }
+      }
+    },
+    {
+      "id": "fi-yopymisen-sisaltaneet-matkat-2012-2025",
+      "name": "Suomalaisten yöpymisen sisältäneet matkat (2012–2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "vuosi",
+        "matkat_yhteensa",
+        "vapaa_ajanmatkat",
+        "tyomatkat",
+        "kotimaanmatkat_yhteensa",
+        "kotimaan_vapaa_aika_maksullinen_majoitus",
+        "kotimaan_vapaa_aika_ilmaismajoitus",
+        "kotimaan_tyomatkat",
+        "ulkomaanmatkat_yhteensa",
+        "ulkomaan_vapaa_ajanmatkat",
+        "ulkomaan_tyomatkat",
+        "ulkomaan_vapaa_ajanristeilyt"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__smat/statfin_smat_pxt_12qp.px/",
+      "updated": "2026-12",
+      "size": 9437,
+      "files": {
+        "csv": {
+          "name": "fi-yopymisen-sisaltaneet-matkat-2012-2025_FI.csv",
+          "size": 1512
+        },
+        "xlsx": {
+          "name": "fi-yopymisen-sisaltaneet-matkat-2012-2025_FI.xlsx",
+          "size": 7851
         }
       }
     },
