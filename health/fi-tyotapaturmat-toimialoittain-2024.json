@@ -1,0 +1,259 @@
+{
+  "id": "fi-tyotapaturmat-toimialoittain-2024",
+  "name": "Työtapaturmat toimialoittain Suomessa (2024)",
+  "title": "Työtapaturmat toimialoittain Suomessa (2024)",
+  "description": "Palkansaajien ja yrittäjien työtapaturmat Suomessa vuonna 2024 toimialan pääluokan mukaan: kaikki tapaturmat, miesten ja naisten tapaturmat, vähintään neljän päivän työkyvyttömyyteen johtaneet tapaturmat ja työkuolemat; Tilastokeskus, työtapaturmatilasto (taulukko 129s).",
+  "category": "health",
+  "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ttap/statfin_ttap_pxt_129s.px/",
+  "source_url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ttap/statfin_ttap_pxt_129s.px/",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "toimiala_koodi",
+      "label": "Toimiala Koodi",
+      "type": "string"
+    },
+    {
+      "key": "toimiala",
+      "label": "Toimiala",
+      "type": "string"
+    },
+    {
+      "key": "tyotapaturmat_yhteensa",
+      "label": "Tyotapaturmat Yhteensa",
+      "type": "number"
+    },
+    {
+      "key": "miehet",
+      "label": "Miehet",
+      "type": "number"
+    },
+    {
+      "key": "naiset",
+      "label": "Naiset",
+      "type": "number"
+    },
+    {
+      "key": "vahintaan_4_paivan_poissaolo",
+      "label": "Vahintaan 4 Paivan Poissaolo",
+      "type": "number"
+    },
+    {
+      "key": "tyokuolemat",
+      "label": "Tyokuolemat",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "toimiala_koodi": "SSS",
+      "toimiala": "Kaikki toimialat",
+      "tyotapaturmat_yhteensa": 119252,
+      "miehet": 63877,
+      "naiset": 55375,
+      "vahintaan_4_paivan_poissaolo": 40447,
+      "tyokuolemat": 41
+    },
+    {
+      "toimiala_koodi": "A",
+      "toimiala": "Maatalous, metsätalous ja kalatalous",
+      "tyotapaturmat_yhteensa": 4500,
+      "miehet": 3382,
+      "naiset": 1118,
+      "vahintaan_4_paivan_poissaolo": 2475,
+      "tyokuolemat": 10
+    },
+    {
+      "toimiala_koodi": "B",
+      "toimiala": "Kaivostoiminta ja louhinta",
+      "tyotapaturmat_yhteensa": 302,
+      "miehet": 277,
+      "naiset": 25,
+      "vahintaan_4_paivan_poissaolo": 104,
+      "tyokuolemat": 1
+    },
+    {
+      "toimiala_koodi": "C",
+      "toimiala": "Teollisuus",
+      "tyotapaturmat_yhteensa": 13840,
+      "miehet": 11085,
+      "naiset": 2755,
+      "vahintaan_4_paivan_poissaolo": 4847,
+      "tyokuolemat": 2
+    },
+    {
+      "toimiala_koodi": "D",
+      "toimiala": "Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta",
+      "tyotapaturmat_yhteensa": 337,
+      "miehet": 272,
+      "naiset": 65,
+      "vahintaan_4_paivan_poissaolo": 78,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "E",
+      "toimiala": "Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito",
+      "tyotapaturmat_yhteensa": 702,
+      "miehet": 632,
+      "naiset": 70,
+      "vahintaan_4_paivan_poissaolo": 280,
+      "tyokuolemat": 1
+    },
+    {
+      "toimiala_koodi": "F",
+      "toimiala": "Rakentaminen",
+      "tyotapaturmat_yhteensa": 12805,
+      "miehet": 12166,
+      "naiset": 639,
+      "vahintaan_4_paivan_poissaolo": 4737,
+      "tyokuolemat": 4
+    },
+    {
+      "toimiala_koodi": "G",
+      "toimiala": "Tukku- ja vähittäiskauppa; moottoriajoneuvojen ja moottoripyörien korjaus",
+      "tyotapaturmat_yhteensa": 12318,
+      "miehet": 6904,
+      "naiset": 5414,
+      "vahintaan_4_paivan_poissaolo": 3909,
+      "tyokuolemat": 4
+    },
+    {
+      "toimiala_koodi": "H",
+      "toimiala": "Kuljetus ja varastointi",
+      "tyotapaturmat_yhteensa": 7303,
+      "miehet": 6043,
+      "naiset": 1260,
+      "vahintaan_4_paivan_poissaolo": 3293,
+      "tyokuolemat": 9
+    },
+    {
+      "toimiala_koodi": "I",
+      "toimiala": "Majoitus- ja ravitsemistoiminta",
+      "tyotapaturmat_yhteensa": 3761,
+      "miehet": 1416,
+      "naiset": 2345,
+      "vahintaan_4_paivan_poissaolo": 1253,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "J",
+      "toimiala": "Informaatio ja viestintä",
+      "tyotapaturmat_yhteensa": 1317,
+      "miehet": 862,
+      "naiset": 455,
+      "vahintaan_4_paivan_poissaolo": 232,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "K",
+      "toimiala": "Rahoitus- ja vakuutustoiminta",
+      "tyotapaturmat_yhteensa": 882,
+      "miehet": 356,
+      "naiset": 526,
+      "vahintaan_4_paivan_poissaolo": 174,
+      "tyokuolemat": 1
+    },
+    {
+      "toimiala_koodi": "L",
+      "toimiala": "Kiinteistöalan toiminta",
+      "tyotapaturmat_yhteensa": 1139,
+      "miehet": 626,
+      "naiset": 513,
+      "vahintaan_4_paivan_poissaolo": 394,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "M",
+      "toimiala": "Ammatillinen, tieteellinen ja tekninen toiminta",
+      "tyotapaturmat_yhteensa": 3196,
+      "miehet": 1786,
+      "naiset": 1410,
+      "vahintaan_4_paivan_poissaolo": 803,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "N",
+      "toimiala": "Hallinto- ja tukipalvelutoiminta",
+      "tyotapaturmat_yhteensa": 9777,
+      "miehet": 6564,
+      "naiset": 3213,
+      "vahintaan_4_paivan_poissaolo": 3678,
+      "tyokuolemat": 5
+    },
+    {
+      "toimiala_koodi": "O",
+      "toimiala": "Julkinen hallinto ja maanpuolustus; pakollinen sosiaalivakuutus",
+      "tyotapaturmat_yhteensa": 2756,
+      "miehet": 1654,
+      "naiset": 1102,
+      "vahintaan_4_paivan_poissaolo": 797,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "P",
+      "toimiala": "Koulutus",
+      "tyotapaturmat_yhteensa": 2252,
+      "miehet": 810,
+      "naiset": 1442,
+      "vahintaan_4_paivan_poissaolo": 448,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "Q",
+      "toimiala": "Terveys- ja sosiaalipalvelut",
+      "tyotapaturmat_yhteensa": 9327,
+      "miehet": 1402,
+      "naiset": 7925,
+      "vahintaan_4_paivan_poissaolo": 2818,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "R",
+      "toimiala": "Taiteet, viihde ja virkistys",
+      "tyotapaturmat_yhteensa": 1374,
+      "miehet": 659,
+      "naiset": 715,
+      "vahintaan_4_paivan_poissaolo": 383,
+      "tyokuolemat": 0
+    },
+    {
+      "toimiala_koodi": "S",
+      "toimiala": "Muu palvelutoiminta",
+      "tyotapaturmat_yhteensa": 1912,
+      "miehet": 658,
+      "naiset": 1254,
+      "vahintaan_4_paivan_poissaolo": 588,
+      "tyokuolemat": 2
+    },
+    {
+      "toimiala_koodi": "T",
+      "toimiala": "Kotitalouksien toiminta työnantajina; kotitalouksien eriyttämätön toiminta tavaroiden ja palvelujen tuottamiseksi omaan käyttöön",
+      "tyotapaturmat_yhteensa": 168,
+      "miehet": 80,
+      "naiset": 88,
+      "vahintaan_4_paivan_poissaolo": 80,
+      "tyokuolemat": 1
+    },
+    {
+      "toimiala_koodi": "U",
+      "toimiala": "Kansainvälisten organisaatioiden ja toimielinten toiminta",
+      "tyotapaturmat_yhteensa": 133,
+      "miehet": 50,
+      "naiset": 83,
+      "vahintaan_4_paivan_poissaolo": 19,
+      "tyokuolemat": 0
+    }
+  ],
+  "meta": {
+    "title": "Työtapaturmat toimialoittain Suomessa (2024) - Free Download",
+    "description": "Palkansaajien ja yrittäjien työtapaturmat Suomessa vuonna 2024 toimialan pääluokan mukaan: kaikki tapaturmat, miesten ja naisten tapaturmat, vähintään neljän päivän työkyvyttömyyteen johtaneet tapaturmat ja työkuolemat; Tilastokeskus, työtapaturmatilasto (taulukko 129s). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Työtapaturmat toimialoittain Suomessa (2024) | ListBase",
+    "seo_description": "Download Työtapaturmat toimialoittain Suomessa (2024) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ttap/statfin_ttap_pxt_129s.px/"
+    ]
+  }
+}

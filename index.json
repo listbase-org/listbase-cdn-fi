@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-01T02:13:20.404Z",
-  "total_datasets": 603,
-  "total_records": 505652,
+  "generated": "2026-12-02T02:23:23.514Z",
+  "total_datasets": 604,
+  "total_records": 505674,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -8681,6 +8681,34 @@
         "xlsx": {
           "name": "fi-terveysasemat_FI.xlsx",
           "size": 25164
+        }
+      }
+    },
+    {
+      "id": "fi-tyotapaturmat-toimialoittain-2024",
+      "name": "Työtapaturmat toimialoittain Suomessa (2024)",
+      "category": "health",
+      "record_count": 22,
+      "columns": [
+        "toimiala_koodi",
+        "toimiala",
+        "tyotapaturmat_yhteensa",
+        "miehet",
+        "naiset",
+        "vahintaan_4_paivan_poissaolo",
+        "tyokuolemat"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ttap/statfin_ttap_pxt_129s.px/",
+      "updated": "2026-12",
+      "size": 7925,
+      "files": {
+        "csv": {
+          "name": "fi-tyotapaturmat-toimialoittain-2024_FI.csv",
+          "size": 1812
+        },
+        "xlsx": {
+          "name": "fi-tyotapaturmat-toimialoittain-2024_FI.xlsx",
+          "size": 8199
         }
       }
     },
