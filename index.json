@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-02T02:23:40.560Z",
-  "total_datasets": 606,
-  "total_records": 505736,
+  "generated": "2026-12-03T02:18:10.202Z",
+  "total_datasets": 607,
+  "total_records": 505809,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -14155,6 +14155,33 @@
         "xlsx": {
           "name": "fi-jalkapallon-sm-mitalistit_FI.xlsx",
           "size": 9450
+        }
+      }
+    },
+    {
+      "id": "fi-jalkapallon-suomen-cup-loppuottelut",
+      "name": "Jalkapallon Suomen Cupin loppuottelut (1955–2026)",
+      "category": "sports",
+      "record_count": 73,
+      "columns": [
+        "season",
+        "winner",
+        "score",
+        "runner_up",
+        "final_venue",
+        "attendance"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Jalkapallon_Suomen_Cup",
+      "updated": "2026-12",
+      "size": 16407,
+      "files": {
+        "csv": {
+          "name": "fi-jalkapallon-suomen-cup-loppuottelut_FI.csv",
+          "size": 5761
+        },
+        "xlsx": {
+          "name": "fi-jalkapallon-suomen-cup-loppuottelut_FI.xlsx",
+          "size": 9602
         }
       }
     },
