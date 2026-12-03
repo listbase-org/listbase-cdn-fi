@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-03T02:18:10.202Z",
-  "total_datasets": 607,
-  "total_records": 505809,
+  "generated": "2026-12-03T02:18:19.531Z",
+  "total_datasets": 608,
+  "total_records": 505830,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -14310,6 +14310,36 @@
         "xlsx": {
           "name": "fi-urheilukaupat_FI.xlsx",
           "size": 16154
+        }
+      }
+    },
+    {
+      "id": "fi-kaytosta-poistetut-voimalaitokset",
+      "name": "Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset",
+      "category": "tech",
+      "record_count": 21,
+      "columns": [
+        "power_plant",
+        "location",
+        "owner",
+        "type",
+        "capacity_mw",
+        "commissioned",
+        "closed",
+        "demolished",
+        "notes"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_käytöstä_poistetuista_voimalaitoksista",
+      "updated": "2026-12",
+      "size": 9550,
+      "files": {
+        "csv": {
+          "name": "fi-kaytosta-poistetut-voimalaitokset_FI.csv",
+          "size": 3576
+        },
+        "xlsx": {
+          "name": "fi-kaytosta-poistetut-voimalaitokset_FI.xlsx",
+          "size": 8979
         }
       }
     },

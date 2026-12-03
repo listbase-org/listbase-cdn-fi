@@ -1,0 +1,302 @@
+{
+  "id": "fi-kaytosta-poistetut-voimalaitokset",
+  "name": "Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset",
+  "title": "Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset",
+  "description": "Suomessa suljetut hiili-, öljy- ja turvevoimalaitokset: sijainti, omistaja, tyyppi, teho, käyttöönotto-, sulkemis- ja purkuvuosi.",
+  "category": "tech",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_käytöstä_poistetuista_voimalaitoksista",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_käytöstä_poistetuista_voimalaitoksista",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "power_plant",
+      "label": "Power Plant",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "capacity_mw",
+      "label": "Capacity Mw",
+      "type": "string"
+    },
+    {
+      "key": "commissioned",
+      "label": "Commissioned",
+      "type": "number"
+    },
+    {
+      "key": "closed",
+      "label": "Closed",
+      "type": "number"
+    },
+    {
+      "key": "demolished",
+      "label": "Demolished",
+      "type": "number"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "power_plant": "Salmisaari A",
+      "location": "Helsinki, Salmisaari",
+      "owner": "Helen",
+      "type": "Hiili/öljy-CHP",
+      "capacity_mw": "180 (lämpö)",
+      "commissioned": 1953,
+      "closed": "2023",
+      "demolished": "",
+      "notes": "Helsingin ensimmäinen kaukolämpölaitos (1957). Hiilen käyttö päättyi keväällä 2023, muutettu pellettikäyttöiseksi."
+    },
+    {
+      "power_plant": "Vaskiluoto 1",
+      "location": "Vaasa, Vaskiluoto",
+      "owner": "EPV Energia",
+      "type": "Hiililauhde",
+      "capacity_mw": "38",
+      "commissioned": 1958,
+      "closed": "1997",
+      "demolished": "",
+      "notes": "Suomen suurin voimalaitos valmistuessaan."
+    },
+    {
+      "power_plant": "Mussalo 1",
+      "location": "Kotka, Mussalo",
+      "owner": "Pohjolan Voima",
+      "type": "Hiililauhde",
+      "capacity_mw": "75 (sähkö), 80 (lämpö)",
+      "commissioned": 1966,
+      "closed": "2011",
+      "demolished": 2015,
+      "notes": "Purettu 2014–2015."
+    },
+    {
+      "power_plant": "Mussalo 2",
+      "location": "Kotka, Mussalo",
+      "owner": "Pohjolan Voima",
+      "type": "Öljy/kaasu",
+      "capacity_mw": "240",
+      "commissioned": 1973,
+      "closed": "2011",
+      "demolished": 2015,
+      "notes": "Alun perin öljykäyttöinen. Kaasuturbiini lisätty 1995. Purettu 2014–2015."
+    },
+    {
+      "power_plant": "Inkoon voimalaitos",
+      "location": "Inkoo, Joddböle",
+      "owner": "Fortum",
+      "type": "Hiililauhde",
+      "capacity_mw": "1 000 (4 × 250)",
+      "commissioned": "1974–1978",
+      "closed": "2014",
+      "demolished": 2020,
+      "notes": "Pohjoismaiden suurimpia hiililauhdevoimaloita."
+    },
+    {
+      "power_plant": "Kristiina 1",
+      "location": "Kristiinankaupunki",
+      "owner": "Pohjolan Voima",
+      "type": "Öljylauhde",
+      "capacity_mw": "210",
+      "commissioned": 1974,
+      "closed": "2015",
+      "demolished": 2021,
+      "notes": "Polttoaineena raskas polttoöljy."
+    },
+    {
+      "power_plant": "Kymijärvi I",
+      "location": "Lahti, Kymijärvi",
+      "owner": "Lahti Energia",
+      "type": "Hiili-CHP",
+      "capacity_mw": "200 (sähkö), 250 (lämpö)",
+      "commissioned": 1979,
+      "closed": "1.4.2019",
+      "demolished": "",
+      "notes": "Suomen korkein savupiippu (154 m). Säilössä varavoimalana."
+    },
+    {
+      "power_plant": "Kristiina 2",
+      "location": "Kristiinankaupunki",
+      "owner": "Pohjolan Voima",
+      "type": "Hiililauhde",
+      "capacity_mw": "242",
+      "commissioned": 1989,
+      "closed": "2015",
+      "demolished": 2021,
+      "notes": "Viimeinen kattila räjäytettiin 12.8.2021."
+    },
+    {
+      "power_plant": "Tahkoluodon voimalaitos",
+      "location": "Pori, Tahkoluoto",
+      "owner": "Pohjolan Voima",
+      "type": "Hiililauhde",
+      "capacity_mw": "235",
+      "commissioned": 1976,
+      "closed": "2015",
+      "demolished": 2019,
+      "notes": "Modernisoitu useaan otteeseen."
+    },
+    {
+      "power_plant": "Naantali 1",
+      "location": "Naantali",
+      "owner": "Turun Seudun Energiantuotanto",
+      "type": "Hiililauhde",
+      "capacity_mw": "220 (yht. NA1+NA2)",
+      "commissioned": 1960,
+      "closed": "1.7.2020",
+      "demolished": "",
+      "notes": "Toimi viimeiset vuodet Fingridin tehoreservilaitoksena."
+    },
+    {
+      "power_plant": "Naantali 2",
+      "location": "Naantali",
+      "owner": "Turun Seudun Energiantuotanto",
+      "type": "Hiili-CHP",
+      "capacity_mw": "",
+      "commissioned": 1964,
+      "closed": "1.7.2020",
+      "demolished": "",
+      "notes": "Tuotti myös kaukolämpöä."
+    },
+    {
+      "power_plant": "Naantali 3",
+      "location": "Naantali",
+      "owner": "Turun Seudun Energiantuotanto",
+      "type": "Hiili-CHP",
+      "capacity_mw": "120",
+      "commissioned": 1972,
+      "closed": "24.12.2024",
+      "demolished": "",
+      "notes": "Viimeinen kivihiilikäyttöinen yksikkö Naantalissa."
+    },
+    {
+      "power_plant": "Suomenojan voimalaitos (hiiliyksiköt)",
+      "location": "Espoo, Suomenoja",
+      "owner": "Fortum",
+      "type": "Hiili-CHP",
+      "capacity_mw": "350 (sähkö), 600 (lämpö)",
+      "commissioned": 1977,
+      "closed": "28.4.2024",
+      "demolished": "",
+      "notes": "Viimeinen Fortumin kaukolämmön hiiliyksikkö Suomessa. Laitos kokonaisuudessaan 6 yksikköä."
+    },
+    {
+      "power_plant": "Hanasaari A",
+      "location": "Helsinki, Sörnäinen",
+      "owner": "Helen",
+      "type": "Hiili/öljy-CHP",
+      "capacity_mw": "",
+      "commissioned": 1960,
+      "closed": "2000",
+      "demolished": 2008,
+      "notes": "Toimi varavoimalana 2000–2006. Arkkitehti Vera Rosendahl."
+    },
+    {
+      "power_plant": "Hanasaari B",
+      "location": "Helsinki, Hanasaari",
+      "owner": "Helen",
+      "type": "Hiili-CHP",
+      "capacity_mw": "220 (sähkö), 420 (lämpö)",
+      "commissioned": 1974,
+      "closed": "1.4.2023",
+      "demolished": "",
+      "notes": "Suomen kolmanneksi suurin teollisuuden päästölähde."
+    },
+    {
+      "power_plant": "Salmisaari B",
+      "location": "Helsinki, Salmisaari",
+      "owner": "Helen",
+      "type": "Hiili-CHP",
+      "capacity_mw": "160 (sähkö), 300 (lämpö)",
+      "commissioned": 1984,
+      "closed": "1.4.2025",
+      "demolished": "",
+      "notes": "Helenin viimeinen hiilivoimala."
+    },
+    {
+      "power_plant": "Martinlaakson voimalaitos (hiilikattila)",
+      "location": "Vantaa, Martinlaakso",
+      "owner": "Vantaan Energia",
+      "type": "Hiili-CHP",
+      "capacity_mw": "80 (sähkö), 135 (lämpö)",
+      "commissioned": 1975,
+      "closed": "1.5.2025",
+      "demolished": "",
+      "notes": "Vantaan Energian viimeinen hiiliyksikkö."
+    },
+    {
+      "power_plant": "Haapaveden voimalaitos",
+      "location": "Haapavesi",
+      "owner": "Kanteleen Voima",
+      "type": "Turvelauhde",
+      "capacity_mw": "154",
+      "commissioned": 1989,
+      "closed": "2020",
+      "demolished": "",
+      "notes": "Maailman suurin turvelauhdesähkön tuottaja käynnistyessään. Toimi tehoreservissä 2017–2020."
+    },
+    {
+      "power_plant": "Toppila 1",
+      "location": "Oulu, Toppila",
+      "owner": "Oulun Energia",
+      "type": "Turve-CHP",
+      "capacity_mw": "65 (sähkö), 150 (lämpö)",
+      "commissioned": 1977,
+      "closed": "2020",
+      "demolished": "",
+      "notes": "Korvattiin Laanilan biovoimalaitoksella. Saneerattu 1996."
+    },
+    {
+      "power_plant": "Haapaniemi 1",
+      "location": "Kuopio, Haapaniemi",
+      "owner": "Kuopion Energia",
+      "type": "Turve-CHP",
+      "capacity_mw": "",
+      "commissioned": 1972,
+      "closed": "2012",
+      "demolished": "",
+      "notes": "Suomen ensimmäisiä turve-CHP-laitoksia. Korvattiin Haapaniemi 3 -yksiköllä."
+    },
+    {
+      "power_plant": "Naistenlahti 2",
+      "location": "Tampere, Naistenlahti",
+      "owner": "Tampereen Energia",
+      "type": "Turve/puu-CHP",
+      "capacity_mw": "60 (sähkö) 120 (lämpö)",
+      "commissioned": 1977,
+      "closed": "2022",
+      "demolished": "",
+      "notes": "Korvattiin Naistenlahti 3 -voimalaitoksella, joka hyödynsi vanhan turbiinin. Modernisoitu 1998."
+    }
+  ],
+  "meta": {
+    "title": "Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset - Free Download",
+    "description": "Suomessa suljetut hiili-, öljy- ja turvevoimalaitokset: sijainti, omistaja, tyyppi, teho, käyttöönotto-, sulkemis- ja purkuvuosi. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset | ListBase",
+    "seo_description": "Download Suomen käytöstä poistetut lämpö- ja sähkövoimalaitokset — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_Suomen_käytöstä_poistetuista_voimalaitoksista"
+    ]
+  }
+}
