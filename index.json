@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-03T02:18:19.531Z",
-  "total_datasets": 608,
-  "total_records": 505830,
+  "generated": "2026-12-04T02:16:04.542Z",
+  "total_datasets": 609,
+  "total_records": 506073,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -9515,6 +9515,32 @@
         "xlsx": {
           "name": "fi-euroviisuedustajat_FI.xlsx",
           "size": 22162
+        }
+      }
+    },
+    {
+      "id": "fi-musiikin-perusopetuksen-oppilaat-kunnittain-2024",
+      "name": "Musiikin perusopetuksen oppilaat kunnittain (2024)",
+      "category": "music",
+      "record_count": 243,
+      "columns": [
+        "kunta",
+        "musiikin_oppilaat",
+        "musiikin_oppilaat_musiikkioppilaitoksissa",
+        "kaikki_taiteenalat_oppilaat",
+        "musiikin_osuus_pct"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__klt/statfin_klt_pxt_15br.px/",
+      "updated": "2026-12",
+      "size": 51180,
+      "files": {
+        "csv": {
+          "name": "fi-musiikin-perusopetuksen-oppilaat-kunnittain-2024_FI.csv",
+          "size": 8372
+        },
+        "xlsx": {
+          "name": "fi-musiikin-perusopetuksen-oppilaat-kunnittain-2024_FI.xlsx",
+          "size": 14398
         }
       }
     },
