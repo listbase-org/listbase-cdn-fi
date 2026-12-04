@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-04T02:16:04.542Z",
-  "total_datasets": 609,
-  "total_records": 506073,
+  "generated": "2026-12-04T02:16:14.072Z",
+  "total_datasets": 610,
+  "total_records": 506083,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1873,6 +1873,34 @@
         "xlsx": {
           "name": "fi-taiteen-perusopetuksen-oppilaat-kunnittain-2024_FI.xlsx",
           "size": 19193
+        }
+      }
+    },
+    {
+      "id": "fi-taiteen-perusopetus-taiteenaloittain-2024",
+      "name": "Taiteen perusopetuksen oppilaat ja opetustunnit taiteenaloittain (2024)",
+      "category": "education",
+      "record_count": 10,
+      "columns": [
+        "taiteenala",
+        "oppilaat_yhteensa",
+        "oppilaat_yleinen",
+        "oppilaat_laaja",
+        "opetustunnit_yhteensa",
+        "opetustunnit_yleinen",
+        "opetustunnit_laaja"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__klt/statfin_klt_pxt_15bn.px/",
+      "updated": "2026-12",
+      "size": 5013,
+      "files": {
+        "csv": {
+          "name": "fi-taiteen-perusopetus-taiteenaloittain-2024_FI.csv",
+          "size": 718
+        },
+        "xlsx": {
+          "name": "fi-taiteen-perusopetus-taiteenaloittain-2024_FI.xlsx",
+          "size": 7344
         }
       }
     },
