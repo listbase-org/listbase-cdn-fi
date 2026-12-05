@@ -1,12 +1,12 @@
 {
   "lang": "fi",
-  "generated": "2026-12-05T02:17:22.384Z",
-  "total_datasets": 612,
-  "total_records": 506269,
+  "generated": "2026-12-05T02:17:31.748Z",
+  "total_datasets": 613,
+  "total_records": 506342,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -102,6 +102,46 @@
     }
   ],
   "datasets": [
+    {
+      "id": "fi-kaupallinen-kalansaalis-merelta-1953-alkaen",
+      "name": "Suomen kaupallinen kalansaalis mereltä lajeittain 1953–2025",
+      "category": "agriculture",
+      "record_count": 73,
+      "columns": [
+        "vuosi",
+        "yhteensa_1000kg",
+        "silakka_1000kg",
+        "kilohaili_1000kg",
+        "turska_1000kg",
+        "kampela_1000kg",
+        "hauki_1000kg",
+        "muikku_1000kg",
+        "siika_1000kg",
+        "lohi_1000kg",
+        "taimen_1000kg",
+        "kuore_1000kg",
+        "lahna_1000kg",
+        "sayne_1000kg",
+        "sarki_1000kg",
+        "made_1000kg",
+        "ahven_1000kg",
+        "kuha_1000kg",
+        "muut_kalat_1000kg"
+      ],
+      "source": "https://statdb.luke.fi/PxWeb/pxweb/fi/LUKE/LUKE__kal__kaumer/1100_kaumer.px/",
+      "updated": "2026-12",
+      "size": 42726,
+      "files": {
+        "csv": {
+          "name": "fi-kaupallinen-kalansaalis-merelta-1953-alkaen_FI.csv",
+          "size": 8719
+        },
+        "xlsx": {
+          "name": "fi-kaupallinen-kalansaalis-merelta-1953-alkaen_FI.xlsx",
+          "size": 13863
+        }
+      }
+    },
     {
       "id": "fi-kotielainten-lukumaara-1920-alkaen",
       "name": "Kotieläinten lukumäärä Suomessa vuodesta 1920 (1000 kpl)",
