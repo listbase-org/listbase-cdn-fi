@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-04T02:16:22.719Z",
-  "total_datasets": 611,
-  "total_records": 506103,
+  "generated": "2026-12-05T02:17:22.384Z",
+  "total_datasets": 612,
+  "total_records": 506269,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -1454,6 +1454,30 @@
         "xlsx": {
           "name": "fi-yhteisotalot_FI.xlsx",
           "size": 50682
+        }
+      }
+    },
+    {
+      "id": "fi-elinkustannusindeksi-1860-2025",
+      "name": "Elinkustannusindeksi ja inflaatio Suomessa 1860–2025",
+      "category": "economy",
+      "record_count": 166,
+      "columns": [
+        "vuosi",
+        "elinkustannusindeksi_1914_100",
+        "khi_vuosimuutos_pros"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__khi/statfin_khi_pxt_11xy.px/",
+      "updated": "2026-12",
+      "size": 20547,
+      "files": {
+        "csv": {
+          "name": "fi-elinkustannusindeksi-1860-2025_FI.csv",
+          "size": 3022
+        },
+        "xlsx": {
+          "name": "fi-elinkustannusindeksi-1860-2025_FI.xlsx",
+          "size": 9616
         }
       }
     },
