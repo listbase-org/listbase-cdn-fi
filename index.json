@@ -1,12 +1,12 @@
 {
   "lang": "fi",
-  "generated": "2026-12-05T02:17:31.748Z",
-  "total_datasets": 613,
-  "total_records": 506342,
+  "generated": "2026-12-05T02:17:41.222Z",
+  "total_datasets": 614,
+  "total_records": 506397,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -338,6 +338,39 @@
         "xlsx": {
           "name": "fi-puutarhayritykset-maakunnittain-2025_FI.xlsx",
           "size": 8068
+        }
+      }
+    },
+    {
+      "id": "fi-riistasaalis-lajeittain",
+      "name": "Riistasaalis Suomessa lajeittain 2015–2025",
+      "category": "agriculture",
+      "record_count": 55,
+      "columns": [
+        "laji",
+        "saalis_2015",
+        "saalis_2016",
+        "saalis_2017",
+        "saalis_2018",
+        "saalis_2019",
+        "saalis_2020",
+        "saalis_2021",
+        "saalis_2022",
+        "saalis_2023",
+        "saalis_2024",
+        "saalis_2025"
+      ],
+      "source": "https://statdb.luke.fi/PxWeb/pxweb/fi/LUKE/LUKE__kal__mets/0600_mets.px/",
+      "updated": "2026-12",
+      "size": 21034,
+      "files": {
+        "csv": {
+          "name": "fi-riistasaalis-lajeittain_FI.csv",
+          "size": 4903
+        },
+        "xlsx": {
+          "name": "fi-riistasaalis-lajeittain_FI.xlsx",
+          "size": 10522
         }
       }
     },
