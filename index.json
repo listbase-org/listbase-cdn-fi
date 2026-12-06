@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-06T02:21:30.835Z",
-  "total_datasets": 616,
-  "total_records": 506487,
+  "generated": "2026-12-06T02:21:40.164Z",
+  "total_datasets": 617,
+  "total_records": 506517,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2898,6 +2898,33 @@
         "xlsx": {
           "name": "fi-ydinvoimalat_FI.xlsx",
           "size": 7373
+        }
+      }
+    },
+    {
+      "id": "fi-yhdyskuntajatteet-asukasta-kohden",
+      "name": "Yhdyskuntajätteet asukasta kohden Suomessa (1995–2024)",
+      "category": "environment",
+      "record_count": 30,
+      "columns": [
+        "vuosi",
+        "syntynyt_kg_asukas",
+        "kaatopaikka_kg_asukas",
+        "energiahyodynnys_kg_asukas",
+        "materiaalikierratys_kg_asukas",
+        "kompostointi_ja_madatys_kg_asukas"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table",
+      "updated": "2026-12",
+      "size": 9320,
+      "files": {
+        "csv": {
+          "name": "fi-yhdyskuntajatteet-asukasta-kohden_FI.csv",
+          "size": 1190
+        },
+        "xlsx": {
+          "name": "fi-yhdyskuntajatteet-asukasta-kohden_FI.xlsx",
+          "size": 7758
         }
       }
     },
