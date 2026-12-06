@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-06T02:21:21.876Z",
-  "total_datasets": 615,
-  "total_records": 506434,
+  "generated": "2026-12-06T02:21:30.835Z",
+  "total_datasets": 616,
+  "total_records": 506487,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -9332,6 +9332,30 @@
         "xlsx": {
           "name": "fi-suomen-kielen-uudissanat_FI.xlsx",
           "size": 27346
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-kielen-yleiset-lyhenteet",
+      "name": "Suomen kielen yleiset lyhenteet",
+      "category": "language",
+      "record_count": 53,
+      "columns": [
+        "lyhenne",
+        "merkitys",
+        "merkityksia"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomen_kielen_lyhenteistä",
+      "updated": "2026-12",
+      "size": 7079,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-kielen-yleiset-lyhenteet_FI.csv",
+          "size": 1892
+        },
+        "xlsx": {
+          "name": "fi-suomen-kielen-yleiset-lyhenteet_FI.xlsx",
+          "size": 8284
         }
       }
     },
