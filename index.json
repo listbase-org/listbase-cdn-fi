@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-06T02:21:40.164Z",
-  "total_datasets": 617,
-  "total_records": 506517,
+  "generated": "2026-12-07T02:20:16.060Z",
+  "total_datasets": 618,
+  "total_records": 506717,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2986,6 +2986,37 @@
         "xlsx": {
           "name": "fi-ymparistoministerit_FI.xlsx",
           "size": 8343
+        }
+      }
+    },
+    {
+      "id": "fi-asuntokuntien-velat-maakunnittain-2015-2024",
+      "name": "Asuntokuntien velat ja velkaantumisaste maakunnittain (2015–2024)",
+      "category": "finance",
+      "record_count": 200,
+      "columns": [
+        "alue",
+        "vuosi",
+        "asuntokunnat",
+        "velalliset_asuntokunnat",
+        "velallisten_osuus_pct",
+        "velkaantumisaste_pct",
+        "velat_yhteensa_eur",
+        "asuntovelat_eur",
+        "kulutus_ja_muut_velat_eur",
+        "korot_yhteensa_eur"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__velk/",
+      "updated": "2026-12",
+      "size": 76237,
+      "files": {
+        "csv": {
+          "name": "fi-asuntokuntien-velat-maakunnittain-2015-2024_FI.csv",
+          "size": 20670
+        },
+        "xlsx": {
+          "name": "fi-asuntokuntien-velat-maakunnittain-2015-2024_FI.xlsx",
+          "size": 20925
         }
       }
     },
