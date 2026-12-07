@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-07T02:20:25.637Z",
-  "total_datasets": 619,
-  "total_records": 506819,
+  "generated": "2026-12-07T02:21:16.461Z",
+  "total_datasets": 620,
+  "total_records": 506840,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -9388,6 +9388,30 @@
         "xlsx": {
           "name": "fi-saamelaisperaiset-paikannimet_FI.xlsx",
           "size": 18125
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-kielen-astevaihtelu",
+      "name": "Suomen kielen astevaihtelu – konsonanttivaihtelut",
+      "category": "language",
+      "record_count": 21,
+      "columns": [
+        "vaihtelu",
+        "esimerkki_nomini",
+        "esimerkki_verbi"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Suomen_kielioppi",
+      "updated": "2026-12",
+      "size": 4272,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-kielen-astevaihtelu_FI.csv",
+          "size": 981
+        },
+        "xlsx": {
+          "name": "fi-suomen-kielen-astevaihtelu_FI.xlsx",
+          "size": 7524
         }
       }
     },
