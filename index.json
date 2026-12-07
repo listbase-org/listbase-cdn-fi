@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-07T02:20:16.060Z",
-  "total_datasets": 618,
-  "total_records": 506717,
+  "generated": "2026-12-07T02:20:25.637Z",
+  "total_datasets": 619,
+  "total_records": 506819,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3475,6 +3475,30 @@
         "xlsx": {
           "name": "fi-ravintolat_FI.xlsx",
           "size": 186155
+        }
+      }
+    },
+    {
+      "id": "fi-suomalaiset-perinneruokalajit",
+      "name": "Suomalaiset perinneruokalajit",
+      "category": "food",
+      "record_count": 102,
+      "columns": [
+        "ruokalaji",
+        "muut_nimet",
+        "kuvaus"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_perinneruokalajeista",
+      "updated": "2026-12",
+      "size": 20604,
+      "files": {
+        "csv": {
+          "name": "fi-suomalaiset-perinneruokalajit_FI.csv",
+          "size": 11865
+        },
+        "xlsx": {
+          "name": "fi-suomalaiset-perinneruokalajit_FI.xlsx",
+          "size": 12669
         }
       }
     },
