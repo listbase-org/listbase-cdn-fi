@@ -1,0 +1,176 @@
+{
+  "id": "fi-suomen-kielen-sijamuodot",
+  "name": "Suomen kielen sijamuodot ja niiden päätteet",
+  "title": "Suomen kielen sijamuodot ja niiden päätteet",
+  "description": "Suomen kielen 15 sijamuotoa (nominatiivista komitatiiviin) ryhmittäin sekä niiden päätteet ja esimerkit yksikössä ja monikossa.",
+  "category": "language",
+  "source": "https://fi.wikipedia.org/wiki/Suomen_kielioppi",
+  "source_url": "https://fi.wikipedia.org/wiki/Suomen_kielioppi",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "sija",
+      "label": "Sija",
+      "type": "string"
+    },
+    {
+      "key": "ryhma",
+      "label": "Ryhma",
+      "type": "string"
+    },
+    {
+      "key": "esimerkki_yksikko",
+      "label": "Esimerkki Yksikko",
+      "type": "string"
+    },
+    {
+      "key": "paate_yksikko",
+      "label": "Paate Yksikko",
+      "type": "string"
+    },
+    {
+      "key": "esimerkki_monikko",
+      "label": "Esimerkki Monikko",
+      "type": "string"
+    },
+    {
+      "key": "paate_monikko",
+      "label": "Paate Monikko",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sija": "nominatiivi",
+      "ryhma": "Kieliopilliset sijat",
+      "esimerkki_yksikko": "tuttu",
+      "paate_yksikko": "–",
+      "esimerkki_monikko": "tutu+t",
+      "paate_monikko": "-t"
+    },
+    {
+      "sija": "genetiivi",
+      "ryhma": "Kieliopilliset sijat",
+      "esimerkki_yksikko": "tutu+n",
+      "paate_yksikko": "-n",
+      "esimerkki_monikko": "tuttu+j+en, tuotte+i+den ~ tuotte+i+tten, nais+ten, vanho+j+en ~ vanha+in",
+      "paate_monikko": "-en, -den ~ -tten, -ten, -in"
+    },
+    {
+      "sija": "akkusatiivi",
+      "ryhma": "Kieliopilliset sijat",
+      "esimerkki_yksikko": "minu+t",
+      "paate_yksikko": "-t",
+      "esimerkki_monikko": "meidä+t",
+      "paate_monikko": "-t"
+    },
+    {
+      "sija": "partitiivi",
+      "ryhma": "Kieliopilliset sijat",
+      "esimerkki_yksikko": "tuttu+a, maa+ta",
+      "paate_yksikko": "-A, -tA",
+      "esimerkki_monikko": "tuttu+j+a, tuotte+i+ta",
+      "paate_monikko": "-A, -tA"
+    },
+    {
+      "sija": "essiivi",
+      "ryhma": "Abstraktit paikallissijat",
+      "esimerkki_yksikko": "tuttu+na",
+      "paate_yksikko": "-nA",
+      "esimerkki_monikko": "tuttu+i+na",
+      "paate_monikko": "-nA"
+    },
+    {
+      "sija": "translatiivi",
+      "ryhma": "Abstraktit paikallissijat",
+      "esimerkki_yksikko": "tutu+ksi",
+      "paate_yksikko": "-ksi",
+      "esimerkki_monikko": "tutu+i+ksi",
+      "paate_monikko": "-ksi"
+    },
+    {
+      "sija": "inessiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tutu+ssa",
+      "paate_yksikko": "-ssA",
+      "esimerkki_monikko": "tutu+i+ssa",
+      "paate_monikko": "-ssA"
+    },
+    {
+      "sija": "elatiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tutu+sta",
+      "paate_yksikko": "-stA",
+      "esimerkki_monikko": "tutu+i+sta",
+      "paate_monikko": "-stA"
+    },
+    {
+      "sija": "illatiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tuttu+un, maa+han, tuottee+seen",
+      "paate_yksikko": "Vn, hVn, -seen",
+      "esimerkki_monikko": "tuttu+i+hin, tuotte+i+siin, poik+i+in",
+      "paate_monikko": "-hin, -siin, -in"
+    },
+    {
+      "sija": "adessiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tutu+lla",
+      "paate_yksikko": "-llA",
+      "esimerkki_monikko": "tutu+i+lla",
+      "paate_monikko": "-llA"
+    },
+    {
+      "sija": "ablatiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tutu+lta",
+      "paate_yksikko": "-ltA",
+      "esimerkki_monikko": "tutu+i+lta",
+      "paate_monikko": "-ltA"
+    },
+    {
+      "sija": "allatiivi",
+      "ryhma": "Varsinaiset paikallissijat",
+      "esimerkki_yksikko": "tutu+lle",
+      "paate_yksikko": "-lle",
+      "esimerkki_monikko": "tutu+i+lle",
+      "paate_monikko": "-lle"
+    },
+    {
+      "sija": "abessiivi",
+      "ryhma": "Vajaakäyttöiset sijat",
+      "esimerkki_yksikko": "tutu+tta",
+      "paate_yksikko": "-ttA",
+      "esimerkki_monikko": "tutu+i+tta",
+      "paate_monikko": "-ttA"
+    },
+    {
+      "sija": "instruktiivi",
+      "ryhma": "Vajaakäyttöiset sijat",
+      "esimerkki_yksikko": "",
+      "paate_yksikko": "",
+      "esimerkki_monikko": "tutu+i+n",
+      "paate_monikko": "-in"
+    },
+    {
+      "sija": "komitatiivi",
+      "ryhma": "Vajaakäyttöiset sijat",
+      "esimerkki_yksikko": "",
+      "paate_yksikko": "",
+      "esimerkki_monikko": "tuttu+i+ne- + POS",
+      "paate_monikko": "-ine"
+    }
+  ],
+  "meta": {
+    "title": "Suomen kielen sijamuodot ja niiden päätteet - Free Download",
+    "description": "Suomen kielen 15 sijamuotoa (nominatiivista komitatiiviin) ryhmittäin sekä niiden päätteet ja esimerkit yksikössä ja monikossa. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen kielen sijamuodot ja niiden päätteet | ListBase",
+    "seo_description": "Download Suomen kielen sijamuodot ja niiden päätteet — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Suomen_kielioppi"
+    ]
+  }
+}

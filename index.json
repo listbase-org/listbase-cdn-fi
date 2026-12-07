@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-07T02:21:16.461Z",
-  "total_datasets": 620,
-  "total_records": 506840,
+  "generated": "2026-12-07T02:21:25.865Z",
+  "total_datasets": 621,
+  "total_records": 506855,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -9412,6 +9412,33 @@
         "xlsx": {
           "name": "fi-suomen-kielen-astevaihtelu_FI.xlsx",
           "size": 7524
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-kielen-sijamuodot",
+      "name": "Suomen kielen sijamuodot ja niiden päätteet",
+      "category": "language",
+      "record_count": 15,
+      "columns": [
+        "sija",
+        "ryhma",
+        "esimerkki_yksikko",
+        "paate_yksikko",
+        "esimerkki_monikko",
+        "paate_monikko"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Suomen_kielioppi",
+      "updated": "2026-12",
+      "size": 5356,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-kielen-sijamuodot_FI.csv",
+          "size": 1389
+        },
+        "xlsx": {
+          "name": "fi-suomen-kielen-sijamuodot_FI.xlsx",
+          "size": 7585
         }
       }
     },
