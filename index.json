@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-07T02:21:25.865Z",
-  "total_datasets": 621,
-  "total_records": 506855,
+  "generated": "2026-12-08T02:13:36.027Z",
+  "total_datasets": 622,
+  "total_records": 506869,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -14130,6 +14130,35 @@
         "xlsx": {
           "name": "fi-nobel-palkitut_FI.xlsx",
           "size": 7254
+        }
+      }
+    },
+    {
+      "id": "fi-suomesta-loydetyt-meteoriitit",
+      "name": "Suomesta löydetyt meteoriitit",
+      "category": "science",
+      "record_count": 14,
+      "columns": [
+        "nimi",
+        "tyyppi",
+        "luokka",
+        "vuosi",
+        "putoamispaiva",
+        "loyto_tai_putoaminen",
+        "paino",
+        "lisatiedot"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomesta_löydetyistä_meteoriiteista",
+      "updated": "2026-12",
+      "size": 5642,
+      "files": {
+        "csv": {
+          "name": "fi-suomesta-loydetyt-meteoriitit_FI.csv",
+          "size": 1397
+        },
+        "xlsx": {
+          "name": "fi-suomesta-loydetyt-meteoriitit_FI.xlsx",
+          "size": 7907
         }
       }
     },

@@ -1,0 +1,206 @@
+{
+  "id": "fi-suomesta-loydetyt-meteoriitit",
+  "name": "Suomesta löydetyt meteoriitit",
+  "title": "Suomesta löydetyt meteoriitit",
+  "description": "Suomesta löydetyt ja Suomeen pudonneet meteoriitit: tyyppi ja luokka, löytövuosi tai putoamispäivä, paino ja lisätietoja.",
+  "category": "science",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomesta_löydetyistä_meteoriiteista",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_Suomesta_löydetyistä_meteoriiteista",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "nimi",
+      "label": "Nimi",
+      "type": "string"
+    },
+    {
+      "key": "tyyppi",
+      "label": "Tyyppi",
+      "type": "string"
+    },
+    {
+      "key": "luokka",
+      "label": "Luokka",
+      "type": "string"
+    },
+    {
+      "key": "vuosi",
+      "label": "Vuosi",
+      "type": "string"
+    },
+    {
+      "key": "putoamispaiva",
+      "label": "Putoamispaiva",
+      "type": "date"
+    },
+    {
+      "key": "loyto_tai_putoaminen",
+      "label": "Loyto Tai Putoaminen",
+      "type": "string"
+    },
+    {
+      "key": "paino",
+      "label": "Paino",
+      "type": "string"
+    },
+    {
+      "key": "lisatiedot",
+      "label": "Lisatiedot",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nimi": "Åbo (Abo)",
+      "tyyppi": "kondriitti",
+      "luokka": "H",
+      "vuosi": "ennen 1840",
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "< 1840",
+      "paino": "noin gramma",
+      "lisatiedot": "Säilytetään Pariisissa."
+    },
+    {
+      "nimi": "Luotolax",
+      "tyyppi": "akondriitti",
+      "luokka": "howardiitti",
+      "vuosi": 1813,
+      "putoamispaiva": "1813-12-13",
+      "loyto_tai_putoaminen": "13.12.1813",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Bjurböle",
+      "tyyppi": "kondriitti",
+      "luokka": "L4/LL4",
+      "vuosi": 1899,
+      "putoamispaiva": "1899-03-12",
+      "loyto_tai_putoaminen": "12.03.1899",
+      "paino": "328 kg",
+      "lisatiedot": "Suurin Suomesta löydetty meteoriitti"
+    },
+    {
+      "nimi": "Hvittis",
+      "tyyppi": "kondriitti",
+      "luokka": "E6",
+      "vuosi": 1901,
+      "putoamispaiva": "1901-10-21",
+      "loyto_tai_putoaminen": "21.10.1901",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Marjalahti",
+      "tyyppi": "pallasiitti",
+      "luokka": "",
+      "vuosi": 1902,
+      "putoamispaiva": "1902-06-01",
+      "loyto_tai_putoaminen": "01.06.1902",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "St. Michel",
+      "tyyppi": "kondriitti",
+      "luokka": "L6",
+      "vuosi": 1910,
+      "putoamispaiva": "1910-07-12",
+      "loyto_tai_putoaminen": "12.07.1910",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Varpaisjärvi",
+      "tyyppi": "kondriitti",
+      "luokka": "L6",
+      "vuosi": 1913,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1913",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Metsäkylä",
+      "tyyppi": "kondriitti",
+      "luokka": "H4",
+      "vuosi": 1938,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1938",
+      "paino": "",
+      "lisatiedot": "Löydettiin malmikilpailun yhteydessä, todettiin meteoriitiksi alustavien kokeiden ja emäkallion etsinnän jälkeen, analysoitiin 1950–1960-luvuilla."
+    },
+    {
+      "nimi": "Valkeala",
+      "tyyppi": "kondriitti",
+      "luokka": "L6",
+      "vuosi": 1962,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1962 (ensimmäiset 4)",
+      "paino": "3,8 kg",
+      "lisatiedot": "12 tunnettua kappaletta, muinainen meteoriittisade"
+    },
+    {
+      "nimi": "Salla",
+      "tyyppi": "kondriitti",
+      "luokka": "L6",
+      "vuosi": 1963,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1963",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Kivesvaara",
+      "tyyppi": "hiilikondriitti",
+      "luokka": "CM2",
+      "vuosi": 1968,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1968",
+      "paino": "",
+      "lisatiedot": "Tunnistettiin meteoriitiksi vasta 1980."
+    },
+    {
+      "nimi": "Haverö",
+      "tyyppi": "akondriitti",
+      "luokka": "ureiliitti",
+      "vuosi": 1971,
+      "putoamispaiva": "1971-08-02",
+      "loyto_tai_putoaminen": "02.08.1971",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Orimattila",
+      "tyyppi": "kondriitti",
+      "luokka": "H4",
+      "vuosi": 1974,
+      "putoamispaiva": "",
+      "loyto_tai_putoaminen": "1974",
+      "paino": "",
+      "lisatiedot": ""
+    },
+    {
+      "nimi": "Lieksa",
+      "tyyppi": "rauta",
+      "luokka": "",
+      "vuosi": 2017,
+      "putoamispaiva": "2017-05-30",
+      "loyto_tai_putoaminen": "30.05.2017",
+      "paino": "238 g",
+      "lisatiedot": "Löytö, ensimmäinen rautameteoriitti, osa muinaista meteoriittisadetta"
+    }
+  ],
+  "meta": {
+    "title": "Suomesta löydetyt meteoriitit - Free Download",
+    "description": "Suomesta löydetyt ja Suomeen pudonneet meteoriitit: tyyppi ja luokka, löytövuosi tai putoamispäivä, paino ja lisätietoja. Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomesta löydetyt meteoriitit | ListBase",
+    "seo_description": "Download Suomesta löydetyt meteoriitit — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_Suomesta_löydetyistä_meteoriiteista"
+    ]
+  }
+}
