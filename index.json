@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-08T02:13:36.027Z",
-  "total_datasets": 622,
-  "total_records": 506869,
+  "generated": "2026-12-08T02:13:45.077Z",
+  "total_datasets": 623,
+  "total_records": 506911,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -14237,6 +14237,35 @@
         "xlsx": {
           "name": "fi-vaisalan-ja-oterman-loytamat-asteroidit_FI.xlsx",
           "size": 12341
+        }
+      }
+    },
+    {
+      "id": "fi-yritysten-innovaatiotoiminta-toimialoittain-2024",
+      "name": "Yritysten innovaatiotoiminta toimialoittain (2024)",
+      "category": "science",
+      "record_count": 42,
+      "columns": [
+        "toimiala_koodi",
+        "toimiala",
+        "yrityksia",
+        "innovaatiotoimintaa_pct",
+        "tuoteinnovaatioita_pct",
+        "markkinoille_uusia_tuotteita_pct",
+        "prosessi_innovaatioita_pct",
+        "oma_tk_toiminta_pct"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__inn/statfin_inn_pxt_15h7.px/",
+      "updated": "2026-12",
+      "size": 16367,
+      "files": {
+        "csv": {
+          "name": "fi-yritysten-innovaatiotoiminta-toimialoittain-2024_FI.csv",
+          "size": 3824
+        },
+        "xlsx": {
+          "name": "fi-yritysten-innovaatiotoiminta-toimialoittain-2024_FI.xlsx",
+          "size": 9585
         }
       }
     },

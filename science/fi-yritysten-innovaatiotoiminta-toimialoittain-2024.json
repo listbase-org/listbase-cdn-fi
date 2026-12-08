@@ -1,0 +1,486 @@
+{
+  "id": "fi-yritysten-innovaatiotoiminta-toimialoittain-2024",
+  "name": "Yritysten innovaatiotoiminta toimialoittain (2024)",
+  "title": "Yritysten innovaatiotoiminta toimialoittain (2024)",
+  "description": "Tilastokeskuksen innovaatiotutkimuksen mukaiset osuudet yrityksistä, joilla oli innovaatiotoimintaa, tuote- ja prosessi-innovaatioita, markkinoille uusia tuotteita sekä omaa tutkimus- ja kehittämistoimintaa toimialoittain vuonna 2024 (vähintään 10 hengen yritykset).",
+  "category": "science",
+  "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__inn/statfin_inn_pxt_15h7.px/",
+  "source_url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__inn/statfin_inn_pxt_15h7.px/",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "toimiala_koodi",
+      "label": "Toimiala Koodi",
+      "type": "string"
+    },
+    {
+      "key": "toimiala",
+      "label": "Toimiala",
+      "type": "string"
+    },
+    {
+      "key": "yrityksia",
+      "label": "Yrityksia",
+      "type": "number"
+    },
+    {
+      "key": "innovaatiotoimintaa_pct",
+      "label": "Innovaatiotoimintaa Pct",
+      "type": "number"
+    },
+    {
+      "key": "tuoteinnovaatioita_pct",
+      "label": "Tuoteinnovaatioita Pct",
+      "type": "number"
+    },
+    {
+      "key": "markkinoille_uusia_tuotteita_pct",
+      "label": "Markkinoille Uusia Tuotteita Pct",
+      "type": "number"
+    },
+    {
+      "key": "prosessi_innovaatioita_pct",
+      "label": "Prosessi Innovaatioita Pct",
+      "type": "number"
+    },
+    {
+      "key": "oma_tk_toiminta_pct",
+      "label": "Oma Tk Toiminta Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "toimiala_koodi": "YHT",
+      "toimiala": "Kaikki tutkitut toimialat (B–E, G46, H, J, K, M71–M73)",
+      "yrityksia": 9795,
+      "innovaatiotoimintaa_pct": 58.1,
+      "tuoteinnovaatioita_pct": 31.6,
+      "markkinoille_uusia_tuotteita_pct": 20.5,
+      "prosessi_innovaatioita_pct": 43.5,
+      "oma_tk_toiminta_pct": 38.7
+    },
+    {
+      "toimiala_koodi": "B",
+      "toimiala": "Kaivostoiminta ja louhinta",
+      "yrityksia": 71,
+      "innovaatiotoimintaa_pct": 37.1,
+      "tuoteinnovaatioita_pct": 5.6,
+      "markkinoille_uusia_tuotteita_pct": 5.6,
+      "prosessi_innovaatioita_pct": 31.5,
+      "oma_tk_toiminta_pct": 18.5
+    },
+    {
+      "toimiala_koodi": "C",
+      "toimiala": "Tehdasteollisuus",
+      "yrityksia": 3557,
+      "innovaatiotoimintaa_pct": 65.3,
+      "tuoteinnovaatioita_pct": 38.3,
+      "markkinoille_uusia_tuotteita_pct": 25.3,
+      "prosessi_innovaatioita_pct": 48.1,
+      "oma_tk_toiminta_pct": 48.5
+    },
+    {
+      "toimiala_koodi": "C10",
+      "toimiala": "Elintarvikkeiden valmistus",
+      "yrityksia": 362,
+      "innovaatiotoimintaa_pct": 53.3,
+      "tuoteinnovaatioita_pct": 29,
+      "markkinoille_uusia_tuotteita_pct": 23.3,
+      "prosessi_innovaatioita_pct": 36.4,
+      "oma_tk_toiminta_pct": 36.2
+    },
+    {
+      "toimiala_koodi": "C13",
+      "toimiala": "Tekstiilien valmistus",
+      "yrityksia": 57,
+      "innovaatiotoimintaa_pct": 84.6,
+      "tuoteinnovaatioita_pct": 38.4,
+      "markkinoille_uusia_tuotteita_pct": 26.9,
+      "prosessi_innovaatioita_pct": 51.3,
+      "oma_tk_toiminta_pct": 60.2
+    },
+    {
+      "toimiala_koodi": "C14",
+      "toimiala": "Vaatteiden valmistus",
+      "yrityksia": 47,
+      "innovaatiotoimintaa_pct": 81.1,
+      "tuoteinnovaatioita_pct": 43.3,
+      "markkinoille_uusia_tuotteita_pct": 17.4,
+      "prosessi_innovaatioita_pct": 66.8,
+      "oma_tk_toiminta_pct": 38.5
+    },
+    {
+      "toimiala_koodi": "C15",
+      "toimiala": "Nahan ja nahkatuotteiden valmistus",
+      "yrityksia": 12,
+      "innovaatiotoimintaa_pct": 50,
+      "tuoteinnovaatioita_pct": 50,
+      "markkinoille_uusia_tuotteita_pct": 0,
+      "prosessi_innovaatioita_pct": 29.2,
+      "oma_tk_toiminta_pct": 50
+    },
+    {
+      "toimiala_koodi": "C16",
+      "toimiala": "Sahatavaran sekä puu- ja korkkituotteiden valmistus",
+      "yrityksia": 232,
+      "innovaatiotoimintaa_pct": 62.5,
+      "tuoteinnovaatioita_pct": 30.5,
+      "markkinoille_uusia_tuotteita_pct": 14.6,
+      "prosessi_innovaatioita_pct": 45,
+      "oma_tk_toiminta_pct": 38.5
+    },
+    {
+      "toimiala_koodi": "C17",
+      "toimiala": "Paperin, paperi- ja kartonkituotteiden valmistus",
+      "yrityksia": 78,
+      "innovaatiotoimintaa_pct": 65.3,
+      "tuoteinnovaatioita_pct": 37.2,
+      "markkinoille_uusia_tuotteita_pct": 25.7,
+      "prosessi_innovaatioita_pct": 48.4,
+      "oma_tk_toiminta_pct": 62.4
+    },
+    {
+      "toimiala_koodi": "C18",
+      "toimiala": "Painaminen ja tallenteiden jäljentäminen",
+      "yrityksia": 72,
+      "innovaatiotoimintaa_pct": 42.4,
+      "tuoteinnovaatioita_pct": 17.2,
+      "markkinoille_uusia_tuotteita_pct": 9.3,
+      "prosessi_innovaatioita_pct": 30.7,
+      "oma_tk_toiminta_pct": 15.4
+    },
+    {
+      "toimiala_koodi": "C21",
+      "toimiala": "Lääkeaineiden ja lääkkeiden valmistus",
+      "yrityksia": 16,
+      "innovaatiotoimintaa_pct": 77.7,
+      "tuoteinnovaatioita_pct": 65.2,
+      "markkinoille_uusia_tuotteita_pct": 50.9,
+      "prosessi_innovaatioita_pct": 71.4,
+      "oma_tk_toiminta_pct": 77.7
+    },
+    {
+      "toimiala_koodi": "C22",
+      "toimiala": "Kumi- ja muovituotteiden valmistus",
+      "yrityksia": 174,
+      "innovaatiotoimintaa_pct": 73.3,
+      "tuoteinnovaatioita_pct": 38.1,
+      "markkinoille_uusia_tuotteita_pct": 20.6,
+      "prosessi_innovaatioita_pct": 48.6,
+      "oma_tk_toiminta_pct": 57.6
+    },
+    {
+      "toimiala_koodi": "C23",
+      "toimiala": "Muiden ei-metallisten mineraalituotteiden valmistus",
+      "yrityksia": 144,
+      "innovaatiotoimintaa_pct": 60.7,
+      "tuoteinnovaatioita_pct": 34.5,
+      "markkinoille_uusia_tuotteita_pct": 20.7,
+      "prosessi_innovaatioita_pct": 45.5,
+      "oma_tk_toiminta_pct": 49.2
+    },
+    {
+      "toimiala_koodi": "C24",
+      "toimiala": "Metallien jalostus",
+      "yrityksia": 57,
+      "innovaatiotoimintaa_pct": 58.6,
+      "tuoteinnovaatioita_pct": 17,
+      "markkinoille_uusia_tuotteita_pct": 9.6,
+      "prosessi_innovaatioita_pct": 30.2,
+      "oma_tk_toiminta_pct": 51.1
+    },
+    {
+      "toimiala_koodi": "C25",
+      "toimiala": "Metallituotteiden valmistus (pl. koneet ja laitteet)",
+      "yrityksia": 790,
+      "innovaatiotoimintaa_pct": 59.4,
+      "tuoteinnovaatioita_pct": 27.9,
+      "markkinoille_uusia_tuotteita_pct": 16,
+      "prosessi_innovaatioita_pct": 48.3,
+      "oma_tk_toiminta_pct": 36.2
+    },
+    {
+      "toimiala_koodi": "C26",
+      "toimiala": "Tietokoneiden sekä elektronisten ja optisten tuotteiden valmistus",
+      "yrityksia": 181,
+      "innovaatiotoimintaa_pct": 87.4,
+      "tuoteinnovaatioita_pct": 71.9,
+      "markkinoille_uusia_tuotteita_pct": 57,
+      "prosessi_innovaatioita_pct": 67.6,
+      "oma_tk_toiminta_pct": 81.8
+    },
+    {
+      "toimiala_koodi": "C27",
+      "toimiala": "Sähkölaitteiden valmistus",
+      "yrityksia": 160,
+      "innovaatiotoimintaa_pct": 75.4,
+      "tuoteinnovaatioita_pct": 63.5,
+      "markkinoille_uusia_tuotteita_pct": 43.7,
+      "prosessi_innovaatioita_pct": 54.6,
+      "oma_tk_toiminta_pct": 66.4
+    },
+    {
+      "toimiala_koodi": "C28",
+      "toimiala": "Muiden koneiden ja laitteiden valmistus",
+      "yrityksia": 400,
+      "innovaatiotoimintaa_pct": 79.1,
+      "tuoteinnovaatioita_pct": 47.9,
+      "markkinoille_uusia_tuotteita_pct": 33.3,
+      "prosessi_innovaatioita_pct": 53.1,
+      "oma_tk_toiminta_pct": 68.5
+    },
+    {
+      "toimiala_koodi": "C29",
+      "toimiala": "Moottoriajoneuvojen, perä- ja puoliperävaunujen valmistus",
+      "yrityksia": 79,
+      "innovaatiotoimintaa_pct": 67.6,
+      "tuoteinnovaatioita_pct": 43,
+      "markkinoille_uusia_tuotteita_pct": 23.9,
+      "prosessi_innovaatioita_pct": 45.6,
+      "oma_tk_toiminta_pct": 63.2
+    },
+    {
+      "toimiala_koodi": "C30",
+      "toimiala": "Muiden kulkuneuvojen valmistus",
+      "yrityksia": 86,
+      "innovaatiotoimintaa_pct": 83,
+      "tuoteinnovaatioita_pct": 45.5,
+      "markkinoille_uusia_tuotteita_pct": 35.3,
+      "prosessi_innovaatioita_pct": 62.5,
+      "oma_tk_toiminta_pct": 69.4
+    },
+    {
+      "toimiala_koodi": "C31",
+      "toimiala": "Huonekalujen valmistus",
+      "yrityksia": 114,
+      "innovaatiotoimintaa_pct": 62.3,
+      "tuoteinnovaatioita_pct": 45.3,
+      "markkinoille_uusia_tuotteita_pct": 37.4,
+      "prosessi_innovaatioita_pct": 51.6,
+      "oma_tk_toiminta_pct": 35.6
+    },
+    {
+      "toimiala_koodi": "C32",
+      "toimiala": "Muu valmistus",
+      "yrityksia": 84,
+      "innovaatiotoimintaa_pct": 82.6,
+      "tuoteinnovaatioita_pct": 72.4,
+      "markkinoille_uusia_tuotteita_pct": 56.1,
+      "prosessi_innovaatioita_pct": 78.7,
+      "oma_tk_toiminta_pct": 75.5
+    },
+    {
+      "toimiala_koodi": "C33",
+      "toimiala": "Koneiden ja laitteiden korjaus, huolto ja asennus",
+      "yrityksia": 259,
+      "innovaatiotoimintaa_pct": 37.1,
+      "tuoteinnovaatioita_pct": 18,
+      "markkinoille_uusia_tuotteita_pct": 11.9,
+      "prosessi_innovaatioita_pct": 26.5,
+      "oma_tk_toiminta_pct": 18.5
+    },
+    {
+      "toimiala_koodi": "D35",
+      "toimiala": "Sähkö-, kaasu- ja lämpöhuolto, jäähdytysliiketoiminta",
+      "yrityksia": 200,
+      "innovaatiotoimintaa_pct": 58.4,
+      "tuoteinnovaatioita_pct": 24.3,
+      "markkinoille_uusia_tuotteita_pct": 13.7,
+      "prosessi_innovaatioita_pct": 44,
+      "oma_tk_toiminta_pct": 34.3
+    },
+    {
+      "toimiala_koodi": "E",
+      "toimiala": "Vesihuolto, viemäri- ja jätevesihuolto, jätehuolto ja muu ympäristön puhtaanapito",
+      "yrityksia": 201,
+      "innovaatiotoimintaa_pct": 49.1,
+      "tuoteinnovaatioita_pct": 11.4,
+      "markkinoille_uusia_tuotteita_pct": 4.9,
+      "prosessi_innovaatioita_pct": 37.4,
+      "oma_tk_toiminta_pct": 34.4
+    },
+    {
+      "toimiala_koodi": "E36",
+      "toimiala": "Veden otto, puhdistus ja jakelu",
+      "yrityksia": 63,
+      "innovaatiotoimintaa_pct": 36.3,
+      "tuoteinnovaatioita_pct": 4.9,
+      "markkinoille_uusia_tuotteita_pct": 0,
+      "prosessi_innovaatioita_pct": 17,
+      "oma_tk_toiminta_pct": 24.2
+    },
+    {
+      "toimiala_koodi": "G46",
+      "toimiala": "Tukkukauppa (pl. moottoriajoneuvojen ja moottoripyörien kauppa)",
+      "yrityksia": 1328,
+      "innovaatiotoimintaa_pct": 53.1,
+      "tuoteinnovaatioita_pct": 28.6,
+      "markkinoille_uusia_tuotteita_pct": 21.2,
+      "prosessi_innovaatioita_pct": 39.8,
+      "oma_tk_toiminta_pct": 23.9
+    },
+    {
+      "toimiala_koodi": "H",
+      "toimiala": "Kuljetus ja varastointi",
+      "yrityksia": 1657,
+      "innovaatiotoimintaa_pct": 28.7,
+      "tuoteinnovaatioita_pct": 6.9,
+      "markkinoille_uusia_tuotteita_pct": 4,
+      "prosessi_innovaatioita_pct": 26.2,
+      "oma_tk_toiminta_pct": 8.5
+    },
+    {
+      "toimiala_koodi": "J",
+      "toimiala": "Informaatio ja viestintä",
+      "yrityksia": 1444,
+      "innovaatiotoimintaa_pct": 77.9,
+      "tuoteinnovaatioita_pct": 53.5,
+      "markkinoille_uusia_tuotteita_pct": 33.5,
+      "prosessi_innovaatioita_pct": 55.3,
+      "oma_tk_toiminta_pct": 62.5
+    },
+    {
+      "toimiala_koodi": "J58",
+      "toimiala": "Kustannustoiminta",
+      "yrityksia": 210,
+      "innovaatiotoimintaa_pct": 68.9,
+      "tuoteinnovaatioita_pct": 44.8,
+      "markkinoille_uusia_tuotteita_pct": 29.2,
+      "prosessi_innovaatioita_pct": 49.4,
+      "oma_tk_toiminta_pct": 45.4
+    },
+    {
+      "toimiala_koodi": "J59",
+      "toimiala": "Elokuva-, video- ja televisio-ohjelmatuotanto, äänitteiden ja musiikin kustantaminen",
+      "yrityksia": 76,
+      "innovaatiotoimintaa_pct": 37.8,
+      "tuoteinnovaatioita_pct": 9.1,
+      "markkinoille_uusia_tuotteita_pct": 2.5,
+      "prosessi_innovaatioita_pct": 28.8,
+      "oma_tk_toiminta_pct": 18.1
+    },
+    {
+      "toimiala_koodi": "J60",
+      "toimiala": "Radio- ja televisiotoiminta",
+      "yrityksia": 6,
+      "innovaatiotoimintaa_pct": 58.3,
+      "tuoteinnovaatioita_pct": 58.3,
+      "markkinoille_uusia_tuotteita_pct": 0,
+      "prosessi_innovaatioita_pct": 58.3,
+      "oma_tk_toiminta_pct": 0
+    },
+    {
+      "toimiala_koodi": "J61",
+      "toimiala": "Televiestintä",
+      "yrityksia": 61,
+      "innovaatiotoimintaa_pct": 68.7,
+      "tuoteinnovaatioita_pct": 34.5,
+      "markkinoille_uusia_tuotteita_pct": 19,
+      "prosessi_innovaatioita_pct": 56.1,
+      "oma_tk_toiminta_pct": 36.5
+    },
+    {
+      "toimiala_koodi": "J62",
+      "toimiala": "Ohjelmistot, konsultointi ja siihen liittyvä toiminta",
+      "yrityksia": 988,
+      "innovaatiotoimintaa_pct": 82.8,
+      "tuoteinnovaatioita_pct": 58.8,
+      "markkinoille_uusia_tuotteita_pct": 38.3,
+      "prosessi_innovaatioita_pct": 57,
+      "oma_tk_toiminta_pct": 71.7
+    },
+    {
+      "toimiala_koodi": "J63",
+      "toimiala": "Tietopalvelutoiminta",
+      "yrityksia": 103,
+      "innovaatiotoimintaa_pct": 85.4,
+      "tuoteinnovaatioita_pct": 63.7,
+      "markkinoille_uusia_tuotteita_pct": 29.1,
+      "prosessi_innovaatioita_pct": 70.1,
+      "oma_tk_toiminta_pct": 61
+    },
+    {
+      "toimiala_koodi": "K",
+      "toimiala": "Rahoitus- ja vakuutuspalvelut",
+      "yrityksia": 398,
+      "innovaatiotoimintaa_pct": 49,
+      "tuoteinnovaatioita_pct": 26,
+      "markkinoille_uusia_tuotteita_pct": 13.8,
+      "prosessi_innovaatioita_pct": 39.4,
+      "oma_tk_toiminta_pct": 22.4
+    },
+    {
+      "toimiala_koodi": "K64",
+      "toimiala": "Rahoituspalvelut",
+      "yrityksia": 231,
+      "innovaatiotoimintaa_pct": 41.1,
+      "tuoteinnovaatioita_pct": 18.6,
+      "markkinoille_uusia_tuotteita_pct": 10.6,
+      "prosessi_innovaatioita_pct": 33.6,
+      "oma_tk_toiminta_pct": 16.7
+    },
+    {
+      "toimiala_koodi": "K65",
+      "toimiala": "Vakuutus-, jälleenvakuutus- ja eläkevakuutustoiminta",
+      "yrityksia": 56,
+      "innovaatiotoimintaa_pct": 62.9,
+      "tuoteinnovaatioita_pct": 22.5,
+      "markkinoille_uusia_tuotteita_pct": 17.1,
+      "prosessi_innovaatioita_pct": 41.8,
+      "oma_tk_toiminta_pct": 29.3
+    },
+    {
+      "toimiala_koodi": "K66",
+      "toimiala": "Rahoitusta ja vakuuttamista palveleva toiminta",
+      "yrityksia": 111,
+      "innovaatiotoimintaa_pct": 58.6,
+      "tuoteinnovaatioita_pct": 43.2,
+      "markkinoille_uusia_tuotteita_pct": 18.7,
+      "prosessi_innovaatioita_pct": 50.4,
+      "oma_tk_toiminta_pct": 30.9
+    },
+    {
+      "toimiala_koodi": "M71",
+      "toimiala": "Arkkitehti- ja insinööripalvelut; tekninen testaus ja analysointi",
+      "yrityksia": 618,
+      "innovaatiotoimintaa_pct": 62.5,
+      "tuoteinnovaatioita_pct": 30,
+      "markkinoille_uusia_tuotteita_pct": 19.5,
+      "prosessi_innovaatioita_pct": 43.9,
+      "oma_tk_toiminta_pct": 47.9
+    },
+    {
+      "toimiala_koodi": "M72",
+      "toimiala": "Tieteellinen tutkimus ja kehittäminen",
+      "yrityksia": 136,
+      "innovaatiotoimintaa_pct": 87.9,
+      "tuoteinnovaatioita_pct": 33.1,
+      "markkinoille_uusia_tuotteita_pct": 16.1,
+      "prosessi_innovaatioita_pct": 58.9,
+      "oma_tk_toiminta_pct": 82.3
+    },
+    {
+      "toimiala_koodi": "M73",
+      "toimiala": "Mainostoiminta ja markkinatutkimus",
+      "yrityksia": 185,
+      "innovaatiotoimintaa_pct": 63.2,
+      "tuoteinnovaatioita_pct": 30,
+      "markkinoille_uusia_tuotteita_pct": 18.9,
+      "prosessi_innovaatioita_pct": 50.3,
+      "oma_tk_toiminta_pct": 31.9
+    }
+  ],
+  "meta": {
+    "title": "Yritysten innovaatiotoiminta toimialoittain (2024) - Free Download",
+    "description": "Tilastokeskuksen innovaatiotutkimuksen mukaiset osuudet yrityksistä, joilla oli innovaatiotoimintaa, tuote- ja prosessi-innovaatioita, markkinoille uusia tuotteita sekä omaa tutkimus- ja kehittämistoimintaa toimialoittain vuonna 2024 (vähintään 10 hengen yritykset). Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Yritysten innovaatiotoiminta toimialoittain (2024) | ListBase",
+    "seo_description": "Download Yritysten innovaatiotoiminta toimialoittain (2024) — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__inn/statfin_inn_pxt_15h7.px/"
+    ]
+  }
+}
