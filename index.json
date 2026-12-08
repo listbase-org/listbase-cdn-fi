@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-08T02:13:45.077Z",
-  "total_datasets": 623,
-  "total_records": 506911,
+  "generated": "2026-12-08T02:44:23.421Z",
+  "total_datasets": 624,
+  "total_records": 506935,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "economy",
@@ -1527,6 +1527,40 @@
         "xlsx": {
           "name": "fi-yhteisotalot_FI.xlsx",
           "size": 50682
+        }
+      }
+    },
+    {
+      "id": "fi-yleisten-kirjastojen-tilastot-vuosittain",
+      "name": "Yleisten kirjastojen tilastot Manner-Suomessa vuosittain",
+      "category": "culture",
+      "record_count": 24,
+      "columns": [
+        "vuosi",
+        "kirjastoja",
+        "kirjastoautoja",
+        "kokoelmat_tuhatta",
+        "toimintakulut_1000_e",
+        "toimintakulut_e_per_asukas",
+        "henkilosto_htv",
+        "fyysiset_kaynnit_tuhatta",
+        "verkkokaynnit_tuhatta",
+        "lainaajia_tuhatta",
+        "lainaajia_osuus_asukkaista_pct",
+        "lainauksia_tuhatta",
+        "lainauksia_per_asukas"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__klt/statfin_klt_pxt_11zk.px/",
+      "updated": "2026-12",
+      "size": 14145,
+      "files": {
+        "csv": {
+          "name": "fi-yleisten-kirjastojen-tilastot-vuosittain_FI.csv",
+          "size": 2412
+        },
+        "xlsx": {
+          "name": "fi-yleisten-kirjastojen-tilastot-vuosittain_FI.xlsx",
+          "size": 8737
         }
       }
     },
