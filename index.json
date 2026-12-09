@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-08T02:44:23.421Z",
-  "total_datasets": 624,
-  "total_records": 506935,
+  "generated": "2026-12-09T02:21:54.120Z",
+  "total_datasets": 625,
+  "total_records": 506971,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -14300,6 +14300,40 @@
         "xlsx": {
           "name": "fi-yritysten-innovaatiotoiminta-toimialoittain-2024_FI.xlsx",
           "size": 9585
+        }
+      }
+    },
+    {
+      "id": "fi-avioliitot-ja-avioerot-vuosittain-1990-2025",
+      "name": "Solmitut avioliitot, avioerot ja leskeytyminen Suomessa vuosittain (1990–2025)",
+      "category": "society",
+      "record_count": 36,
+      "columns": [
+        "vuosi",
+        "avioliitot_eri_sukupuolta",
+        "avioerot_eri_sukupuolta",
+        "avioliitot_miesparit",
+        "avioliitot_naisparit",
+        "avioerot_miesparit",
+        "avioerot_naisparit",
+        "rekisteroidyt_parisuhteet_miesparit",
+        "rekisteroidyt_parisuhteet_naisparit",
+        "erot_rekisteroidysta_parisuhteesta_miesparit",
+        "erot_rekisteroidysta_parisuhteesta_naisparit",
+        "leskeksi_jaaneet_miehet",
+        "leskeksi_jaaneet_naiset"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ssaaty/statfin_ssaaty_pxt_121e.px/",
+      "updated": "2026-12",
+      "size": 22731,
+      "files": {
+        "csv": {
+          "name": "fi-avioliitot-ja-avioerot-vuosittain-1990-2025_FI.csv",
+          "size": 3041
+        },
+        "xlsx": {
+          "name": "fi-avioliitot-ja-avioerot-vuosittain-1990-2025_FI.xlsx",
+          "size": 9090
         }
       }
     },
