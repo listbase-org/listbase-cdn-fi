@@ -1,0 +1,328 @@
+{
+  "id": "fi-velkajarjestelyhakemukset-karajaoikeuksittain-2025",
+  "name": "Yksityishenkilöiden velkajärjestelyhakemukset käräjäoikeuksittain (2025)",
+  "title": "Yksityishenkilöiden velkajärjestelyhakemukset käräjäoikeuksittain (2025)",
+  "description": "Käräjäoikeuksissa vuonna 2025 loppuun käsitellyt yksityishenkilöiden velkajärjestelyhakemukset ratkaisun mukaan: hyväksytyt, hylätyt (syyn mukaan), tutkimatta jätetyt, rauenneet, peruutetut ja siirretyt asiat sekä vahvistetut maksuohjelmat (Tilastokeskus).",
+  "category": "law",
+  "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__velj/statfin_velj_pxt_11hv.px/",
+  "source_url": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__velj/statfin_velj_pxt_11hv.px/",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "karajaoikeus",
+      "label": "Karajaoikeus",
+      "type": "string"
+    },
+    {
+      "key": "kasitelty_yhteensa",
+      "label": "Kasitelty Yhteensa",
+      "type": "number"
+    },
+    {
+      "key": "tutkimatta_jatetty",
+      "label": "Tutkimatta Jatetty",
+      "type": "number"
+    },
+    {
+      "key": "hylatty_ei_edellytyksia",
+      "label": "Hylatty Ei Edellytyksia",
+      "type": "number"
+    },
+    {
+      "key": "hylatty_este",
+      "label": "Hylatty Este",
+      "type": "number"
+    },
+    {
+      "key": "hylatty_muu_syy",
+      "label": "Hylatty Muu Syy",
+      "type": "number"
+    },
+    {
+      "key": "rauennut_tai_sillensa",
+      "label": "Rauennut Tai Sillensa",
+      "type": "number"
+    },
+    {
+      "key": "peruutettu",
+      "label": "Peruutettu",
+      "type": "number"
+    },
+    {
+      "key": "siirretty",
+      "label": "Siirretty",
+      "type": "number"
+    },
+    {
+      "key": "maksuohjelma_vahvistettu",
+      "label": "Maksuohjelma Vahvistettu",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "karajaoikeus": "Itä-Uusimaa",
+      "kasitelty_yhteensa": 591,
+      "tutkimatta_jatetty": 9,
+      "hylatty_ei_edellytyksia": 2,
+      "hylatty_este": 9,
+      "hylatty_muu_syy": 8,
+      "rauennut_tai_sillensa": 10,
+      "peruutettu": 12,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 541
+    },
+    {
+      "karajaoikeus": "Länsi-Uusimaa",
+      "kasitelty_yhteensa": 465,
+      "tutkimatta_jatetty": 6,
+      "hylatty_ei_edellytyksia": 14,
+      "hylatty_este": 13,
+      "hylatty_muu_syy": 2,
+      "rauennut_tai_sillensa": 9,
+      "peruutettu": 16,
+      "siirretty": 1,
+      "maksuohjelma_vahvistettu": 404
+    },
+    {
+      "karajaoikeus": "Pirkanmaa",
+      "kasitelty_yhteensa": 456,
+      "tutkimatta_jatetty": 7,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 12,
+      "hylatty_muu_syy": 2,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 26,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 408
+    },
+    {
+      "karajaoikeus": "Helsinki",
+      "kasitelty_yhteensa": 444,
+      "tutkimatta_jatetty": 12,
+      "hylatty_ei_edellytyksia": 7,
+      "hylatty_este": 19,
+      "hylatty_muu_syy": 19,
+      "rauennut_tai_sillensa": 2,
+      "peruutettu": 18,
+      "siirretty": 2,
+      "maksuohjelma_vahvistettu": 365
+    },
+    {
+      "karajaoikeus": "Oulu",
+      "kasitelty_yhteensa": 419,
+      "tutkimatta_jatetty": 2,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 0,
+      "hylatty_muu_syy": 9,
+      "rauennut_tai_sillensa": 3,
+      "peruutettu": 15,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 390
+    },
+    {
+      "karajaoikeus": "Varsinais-Suomi",
+      "kasitelty_yhteensa": 285,
+      "tutkimatta_jatetty": 4,
+      "hylatty_ei_edellytyksia": 3,
+      "hylatty_este": 12,
+      "hylatty_muu_syy": 5,
+      "rauennut_tai_sillensa": 2,
+      "peruutettu": 8,
+      "siirretty": 1,
+      "maksuohjelma_vahvistettu": 250
+    },
+    {
+      "karajaoikeus": "Etelä-Pohjanmaa",
+      "kasitelty_yhteensa": 279,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 18,
+      "hylatty_muu_syy": 2,
+      "rauennut_tai_sillensa": 4,
+      "peruutettu": 12,
+      "siirretty": 1,
+      "maksuohjelma_vahvistettu": 242
+    },
+    {
+      "karajaoikeus": "Keski-Suomi",
+      "kasitelty_yhteensa": 276,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 0,
+      "hylatty_muu_syy": 4,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 3,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 267
+    },
+    {
+      "karajaoikeus": "Pohjois-Savo",
+      "kasitelty_yhteensa": 260,
+      "tutkimatta_jatetty": 1,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 8,
+      "hylatty_muu_syy": 4,
+      "rauennut_tai_sillensa": 0,
+      "peruutettu": 14,
+      "siirretty": 1,
+      "maksuohjelma_vahvistettu": 232
+    },
+    {
+      "karajaoikeus": "Lappi",
+      "kasitelty_yhteensa": 222,
+      "tutkimatta_jatetty": 2,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 11,
+      "hylatty_muu_syy": 1,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 5,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 202
+    },
+    {
+      "karajaoikeus": "Kymenlaakso",
+      "kasitelty_yhteensa": 220,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 8,
+      "hylatty_muu_syy": 2,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 3,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 205
+    },
+    {
+      "karajaoikeus": "Päijät-Häme",
+      "kasitelty_yhteensa": 198,
+      "tutkimatta_jatetty": 1,
+      "hylatty_ei_edellytyksia": 5,
+      "hylatty_este": 9,
+      "hylatty_muu_syy": 0,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 6,
+      "siirretty": 1,
+      "maksuohjelma_vahvistettu": 175
+    },
+    {
+      "karajaoikeus": "Satakunta",
+      "kasitelty_yhteensa": 197,
+      "tutkimatta_jatetty": 1,
+      "hylatty_ei_edellytyksia": 6,
+      "hylatty_este": 5,
+      "hylatty_muu_syy": 3,
+      "rauennut_tai_sillensa": 3,
+      "peruutettu": 9,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 170
+    },
+    {
+      "karajaoikeus": "Pohjanmaa",
+      "kasitelty_yhteensa": 168,
+      "tutkimatta_jatetty": 3,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 1,
+      "hylatty_muu_syy": 4,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 4,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 154
+    },
+    {
+      "karajaoikeus": "Pohjois-Karjala",
+      "kasitelty_yhteensa": 133,
+      "tutkimatta_jatetty": 1,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 1,
+      "hylatty_muu_syy": 12,
+      "rauennut_tai_sillensa": 0,
+      "peruutettu": 3,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 115
+    },
+    {
+      "karajaoikeus": "Kanta-Häme",
+      "kasitelty_yhteensa": 131,
+      "tutkimatta_jatetty": 1,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 2,
+      "hylatty_muu_syy": 0,
+      "rauennut_tai_sillensa": 4,
+      "peruutettu": 1,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 122
+    },
+    {
+      "karajaoikeus": "Etelä-Karjala",
+      "kasitelty_yhteensa": 131,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 3,
+      "hylatty_muu_syy": 3,
+      "rauennut_tai_sillensa": 2,
+      "peruutettu": 5,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 117
+    },
+    {
+      "karajaoikeus": "Etelä-Savo",
+      "kasitelty_yhteensa": 109,
+      "tutkimatta_jatetty": 2,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 1,
+      "hylatty_muu_syy": 0,
+      "rauennut_tai_sillensa": 3,
+      "peruutettu": 3,
+      "siirretty": 3,
+      "maksuohjelma_vahvistettu": 96
+    },
+    {
+      "karajaoikeus": "Kainuu",
+      "kasitelty_yhteensa": 80,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 1,
+      "hylatty_este": 1,
+      "hylatty_muu_syy": 1,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 1,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 75
+    },
+    {
+      "karajaoikeus": "Ahvenanmaa",
+      "kasitelty_yhteensa": 4,
+      "tutkimatta_jatetty": 0,
+      "hylatty_ei_edellytyksia": 0,
+      "hylatty_este": 0,
+      "hylatty_muu_syy": 0,
+      "rauennut_tai_sillensa": 1,
+      "peruutettu": 0,
+      "siirretty": 0,
+      "maksuohjelma_vahvistettu": 3
+    },
+    {
+      "karajaoikeus": "Yhteensä",
+      "kasitelty_yhteensa": 5068,
+      "tutkimatta_jatetty": 52,
+      "hylatty_ei_edellytyksia": 45,
+      "hylatty_este": 133,
+      "hylatty_muu_syy": 81,
+      "rauennut_tai_sillensa": 50,
+      "peruutettu": 164,
+      "siirretty": 10,
+      "maksuohjelma_vahvistettu": 4533
+    }
+  ],
+  "meta": {
+    "title": "Yksityishenkilöiden velkajärjestelyhakemukset käräjäoikeuksittain (2025) - Free Download",
+    "description": "Käräjäoikeuksissa vuonna 2025 loppuun käsitellyt yksityishenkilöiden velkajärjestelyhakemukset ratkaisun mukaan: hyväksytyt, hylätyt (syyn mukaan), tutkimatta jätetyt, rauenneet, peruutetut ja siirretyt asiat sekä vahvistetut maksuohjelmat (Tilastokeskus). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Yksityishenkilöiden velkajärjestelyhakemukset käräjäoikeuksittain (2025) | ListBase",
+    "seo_description": "Download Yksityishenkilöiden velkajärjestelyhakemukset käräjäoikeuksittain (2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__velj/statfin_velj_pxt_11hv.px/"
+    ]
+  }
+}
