@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-09T02:21:54.120Z",
-  "total_datasets": 625,
-  "total_records": 506971,
+  "generated": "2026-12-09T02:22:02.257Z",
+  "total_datasets": 626,
+  "total_records": 507069,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -14405,6 +14405,39 @@
         "xlsx": {
           "name": "fi-poliisiasemat_FI.xlsx",
           "size": 10201
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-kansalaisuuden-saaneet-edellisen-kansalaisuuden-mukaan",
+      "name": "Suomen kansalaisuuden saaneet edellisen kansalaisuuden mukaan (2016–2025)",
+      "category": "society",
+      "record_count": 98,
+      "columns": [
+        "edellinen_kansalaisuus",
+        "v2016",
+        "v2017",
+        "v2018",
+        "v2019",
+        "v2020",
+        "v2021",
+        "v2022",
+        "v2023",
+        "v2024",
+        "v2025",
+        "yhteensa_2016_2025"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__kans/statfin_kans_pxt_11l3.px/",
+      "updated": "2026-12",
+      "size": 30244,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-kansalaisuuden-saaneet-edellisen-kansalaisuuden-mukaan_FI.csv",
+          "size": 6763
+        },
+        "xlsx": {
+          "name": "fi-suomen-kansalaisuuden-saaneet-edellisen-kansalaisuuden-mukaan_FI.xlsx",
+          "size": 12825
         }
       }
     },
