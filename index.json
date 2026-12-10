@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-10T02:12:10.859Z",
-  "total_datasets": 628,
-  "total_records": 507238,
+  "generated": "2026-12-10T02:12:20.330Z",
+  "total_datasets": 629,
+  "total_records": 507327,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -14631,6 +14631,31 @@
         "xlsx": {
           "name": "fi-vanhimmat-ihmiset_FI.xlsx",
           "size": 10014
+        }
+      }
+    },
+    {
+      "id": "fi-finlandia-hiihdon-voittajat",
+      "name": "Finlandia-hiihdon voittajat",
+      "category": "sports",
+      "record_count": 89,
+      "columns": [
+        "vuosi",
+        "miesten_voittaja",
+        "naisten_voittaja",
+        "matka_ja_tyyli"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Finlandia-hiihto",
+      "updated": "2026-12",
+      "size": 16033,
+      "files": {
+        "csv": {
+          "name": "fi-finlandia-hiihdon-voittajat_FI.csv",
+          "size": 5181
+        },
+        "xlsx": {
+          "name": "fi-finlandia-hiihdon-voittajat_FI.xlsx",
+          "size": 9691
         }
       }
     },
