@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-10T02:12:20.330Z",
-  "total_datasets": 629,
-  "total_records": 507327,
+  "generated": "2026-12-10T02:12:29.139Z",
+  "total_datasets": 630,
+  "total_records": 507491,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -9920,6 +9920,31 @@
         "xlsx": {
           "name": "fi-euroviisuedustajat_FI.xlsx",
           "size": 22162
+        }
+      }
+    },
+    {
+      "id": "fi-helsinki-aiheiset-kappaleet",
+      "name": "Helsinki-aiheiset kappaleet",
+      "category": "music",
+      "record_count": 164,
+      "columns": [
+        "tekija",
+        "kappale",
+        "julkaisuvuosi",
+        "lisatietoja"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Helsinki-aiheisista_kappaleista",
+      "updated": "2026-12",
+      "size": 25966,
+      "files": {
+        "csv": {
+          "name": "fi-helsinki-aiheiset-kappaleet_FI.csv",
+          "size": 9410
+        },
+        "xlsx": {
+          "name": "fi-helsinki-aiheiset-kappaleet_FI.xlsx",
+          "size": 13821
         }
       }
     },
