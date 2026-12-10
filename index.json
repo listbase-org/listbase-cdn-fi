@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-09T02:22:10.811Z",
-  "total_datasets": 627,
-  "total_records": 507090,
+  "generated": "2026-12-10T02:12:10.859Z",
+  "total_datasets": 628,
+  "total_records": 507238,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -14866,6 +14866,34 @@
         "xlsx": {
           "name": "fi-urheilukaupat_FI.xlsx",
           "size": 16154
+        }
+      }
+    },
+    {
+      "id": "fi-yleisurheilun-suomen-ennatykset",
+      "name": "Yleisurheilun Suomen ennätykset",
+      "category": "sports",
+      "record_count": 148,
+      "columns": [
+        "sarja",
+        "laji",
+        "ennatys",
+        "urheilija",
+        "paivays",
+        "paikka",
+        "virallinen"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Yleisurheilun_Suomen_ennätykset",
+      "updated": "2026-12",
+      "size": 37757,
+      "files": {
+        "csv": {
+          "name": "fi-yleisurheilun-suomen-ennatykset_FI.csv",
+          "size": 15623
+        },
+        "xlsx": {
+          "name": "fi-yleisurheilun-suomen-ennatykset_FI.xlsx",
+          "size": 15640
         }
       }
     },
