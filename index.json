@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-11T02:19:18.046Z",
-  "total_datasets": 632,
-  "total_records": 507894,
+  "generated": "2026-12-11T02:26:57.040Z",
+  "total_datasets": 633,
+  "total_records": 507994,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -14122,6 +14122,31 @@
         "xlsx": {
           "name": "fi-yokerhot_FI.xlsx",
           "size": 10844
+        }
+      }
+    },
+    {
+      "id": "fi-arboretumit",
+      "name": "Suomen arboretumit",
+      "category": "science",
+      "record_count": 100,
+      "columns": [
+        "arboretum",
+        "paikkakunta",
+        "omistaja",
+        "kuvaus"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_arboretumeista",
+      "updated": "2026-12",
+      "size": 29954,
+      "files": {
+        "csv": {
+          "name": "fi-arboretumit_FI.csv",
+          "size": 19518
+        },
+        "xlsx": {
+          "name": "fi-arboretumit_FI.xlsx",
+          "size": 15893
         }
       }
     },

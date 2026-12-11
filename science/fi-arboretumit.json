@@ -1,0 +1,646 @@
+{
+  "id": "fi-arboretumit",
+  "name": "Suomen arboretumit",
+  "title": "Suomen arboretumit",
+  "description": "Luettelo Suomen arboretumeista eli puulajipuistoista: paikkakunta, omistaja tai hallinnoija ja lyhyt kuvaus.",
+  "category": "science",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_arboretumeista",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_arboretumeista",
+  "updated": "2026-12",
+  "record_count": 100,
+  "columns": [
+    {
+      "key": "arboretum",
+      "label": "Arboretum",
+      "type": "string"
+    },
+    {
+      "key": "paikkakunta",
+      "label": "Paikkakunta",
+      "type": "string"
+    },
+    {
+      "key": "omistaja",
+      "label": "Omistaja",
+      "type": "string"
+    },
+    {
+      "key": "kuvaus",
+      "label": "Kuvaus",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "arboretum": "Ahosen Taimitarhan arboretum",
+      "paikkakunta": "Karstula",
+      "omistaja": "Ahosen Taimisto Oy",
+      "kuvaus": "Taimistonviljelijä Paavo Ahosen vuonna 1951 perustama, noin 40 hehtaarin ja 200 puuvarsitaksonin puisto."
+    },
+    {
+      "arboretum": "Ahtialan kartanon puisto",
+      "paikkakunta": "Lohja, Jalassaari",
+      "omistaja": "yksityinen",
+      "kuvaus": ""
+    },
+    {
+      "arboretum": "Alakestilän arboretum",
+      "paikkakunta": "Liminka, Ylipää",
+      "omistaja": "Limingan kunta",
+      "kuvaus": "Kalle Arvolan 1930-luvulla Rättärinsaareen ja tilan ympärille perustettu noin 3 hehtaarin ja 200 puuvartisen kasvilajin puisto."
+    },
+    {
+      "arboretum": "Antin Arboretum",
+      "paikkakunta": "Joensuu",
+      "omistaja": "Kukkolan tila",
+      "kuvaus": "Antti Kukkosen muistoksi vuonna 1993 perustettu puisto."
+    },
+    {
+      "arboretum": "Arktisen puutarhan arboretum",
+      "paikkakunta": "Rovaniemi",
+      "omistaja": "Arktikum",
+      "kuvaus": "Rovaniemen Arktikumin yhteydessä sijaitseva noin 8 hehtaarin luonnonkasveja esittelevä puisto."
+    },
+    {
+      "arboretum": "Arboretum Apukka",
+      "paikkakunta": "Rovaniemi",
+      "omistaja": "Luke",
+      "kuvaus": "2008-2009 perustettu puisto sijaitsee Rovaniemellä n. 7 km napapiiriltä pohjoiseen. Arboretumissa esitellään Pohjois-Suomessa menestyviä, viljelyssä olevia koristekasvilajeja, -lajikkeita ja -alkuperiä sekä luonnon hyötykasveja. Avoinna vain sopimuksesta."
+    },
+    {
+      "arboretum": "Arboretum Frick",
+      "paikkakunta": "Kangasala, Liuksiala",
+      "omistaja": "Yksityinen",
+      "kuvaus": "1990-luvulla perustettu 3,2 hehtaarin yksityinen metsä- ja maisemapuisto sijaitsee Kangasalan Liuksialassa. Erikoisuutena alppiruusut, atsaleat ja magnoliat. Puuvartisia kasvilajeja lähes 500. Avoinna vain sopimuksesta."
+    },
+    {
+      "arboretum": "Aulangon puistometsä",
+      "paikkakunta": "Hämeenlinna, Aulanko",
+      "omistaja": "Metsähallitus",
+      "kuvaus": "Vanajaveden ja Aulangonjärven välissä oleva, noin 152 hehtaarin luonnonsuojelualue."
+    },
+    {
+      "arboretum": "Aunen kukkapiha",
+      "paikkakunta": "Juuka, Nunnanlahti",
+      "omistaja": "yksityinen",
+      "kuvaus": "Nunnanlahden Larinsaaren tien varressa vaaramaisemassa sijaitseva, Pyltsyn tilasta vuonna 1997 erotettu tontti, jossa kaskiahosta muotoutunut puulajipuisto. Tilan nähtävyytenä laaja kukkapiha, jossa 1500 perennaa."
+    },
+    {
+      "arboretum": "Djurrbäckin arboretum",
+      "paikkakunta": "Inkoo, Fagervikin kartano",
+      "omistaja": "yksityinen",
+      "kuvaus": "24 hehtaarin puisto ja lehmusmetsikkö"
+    },
+    {
+      "arboretum": "Ekedalin arboretum",
+      "paikkakunta": "Inkoo, saaristo",
+      "omistaja": "yksityinen",
+      "kuvaus": ""
+    },
+    {
+      "arboretum": "Elliälän kartanon arboretum",
+      "paikkakunta": "Hattula, Pekola",
+      "omistaja": "yksityinen",
+      "kuvaus": "Senaattori A.Kairamon perustama, noin 30 hehtaarin puisto."
+    },
+    {
+      "arboretum": "Espoon kaupunginpuutarhan arboretum",
+      "paikkakunta": "Espoo, Vanttila",
+      "omistaja": "Espoon kaupunki",
+      "kuvaus": "Jofsin kartanon maille perustettu arboretum jossa erityisesti havupuulajikkeita."
+    },
+    {
+      "arboretum": "Godby Arboretum",
+      "paikkakunta": "Finström",
+      "omistaja": "Ahvenanmaan maakuntahallitus",
+      "kuvaus": "Godbyn taajaman itäpuolella ja Färjsundin sillan länsipuolella kulkeva noin 2 kilometrin pituinen puulajipolku. Polku sijaitsee noin 17 km Maarianhaminasta pohjoiseen."
+    },
+    {
+      "arboretum": "Haapamäen havaintotila",
+      "paikkakunta": "Siilinjärvi",
+      "omistaja": "Pohjois-Savon Metsäkeskus",
+      "kuvaus": "Metsänviljelyä esittelevä havaintotila, jossa myydään puun taimia."
+    },
+    {
+      "arboretum": "Haapastensyrjän rotupuisto",
+      "paikkakunta": "Läyliäinen",
+      "omistaja": "Luke Metsähallitus",
+      "kuvaus": "Noin 7 hehtaarin puisto, joka on perustettu 1960-luvulla."
+    },
+    {
+      "arboretum": "Hanneksen muistometsä",
+      "paikkakunta": "Hollola, Kalliola",
+      "omistaja": "Hanneksen Metsän säätiö (Metsäliitto ja Veikko Kustaa Simola)",
+      "kuvaus": ""
+    },
+    {
+      "arboretum": "Hatanpään arboretum",
+      "paikkakunta": "Tampere",
+      "omistaja": "Tampereen kaupunki",
+      "kuvaus": "1970-luvulla perustettu Hatanpään kartanon puisto yhdessä Vihilahdenpuiston kanssa."
+    },
+    {
+      "arboretum": "Helsingin yliopiston kasvitieteellinen puutarha",
+      "paikkakunta": "Helsinki, Kumpula ja Kluuvi (Kaisaniemen puisto)",
+      "omistaja": "Helsingin yliopisto, Luonnontieteellinen keskusmuseo",
+      "kuvaus": "Turusta Turun palon jälkeen vuonna 1829 Kaisaniemeen perustettu yliopistollinen puutarha sekä Kumpulaan vuonna 2009 avattu uusi puutarha. Kaisaniemessä useita suojeltuja rakennuksia, muun muassa G.Nyströmin piirtämä Palmusali vuodelta 1889."
+    },
+    {
+      "arboretum": "Hevoshaan arboretum",
+      "paikkakunta": "Kouvola, Sippola",
+      "omistaja": "UPM",
+      "kuvaus": ""
+    },
+    {
+      "arboretum": "Hvittorpin puisto",
+      "paikkakunta": "Kirkkonummi",
+      "omistaja": "Espoon seurakuntayhtymä",
+      "kuvaus": "Kalle Westerlundin Vitträsk -järven rannalle 1900-luvun alussa perustama huvila 13 hehtaarin puisto."
+    },
+    {
+      "arboretum": "Hyytiälän arboretum",
+      "paikkakunta": "Juupajoki, Korkeakoski",
+      "omistaja": "Helsingin yliopisto",
+      "kuvaus": ""
+    },
+    {
+      "arboretum": "Hörtsänän arboretum",
+      "paikkakunta": "Orivesi",
+      "omistaja": "yksityinen",
+      "kuvaus": "Hugo Hörtsänän 1909 perustama, sittemmin EU- ja talkoovoimin kunnostettu puisto Oriveden Onnistaipaleen kylällä."
+    },
+    {
+      "arboretum": "Iloharjun puulajipuisto",
+      "paikkakunta": "Kuopio",
+      "omistaja": "Kuopion kaupunki",
+      "kuvaus": "Moottoritien varressa sijaitseva noin 50 puuvartistaksonin puisto."
+    },
+    {
+      "arboretum": "Joensuun kasvitieteellinen tapahtumapuutarha, Botania",
+      "paikkakunta": "Joensuu, Linnunlahti",
+      "omistaja": "Joensuun Botania Oy",
+      "kuvaus": "Vuonna 1985 perustettu noin 3 hehtaarin puisto, sisältäen kasvihuoneita."
+    },
+    {
+      "arboretum": "Joensuun puulajipuisto",
+      "paikkakunta": "Joensuu, Linnunlahti",
+      "omistaja": "Joensuun kaupunki",
+      "kuvaus": "73 hehtaarin alue, johon sisältyy istutettujen lajien lisäksi suojeltavia luontokokonaisuuksia."
+    },
+    {
+      "arboretum": "Jyväskylän yliopiston kasvitieteellinen puutarha",
+      "paikkakunta": "Jyväskylä",
+      "omistaja": "Jyväskylän yliopisto, luonnontieteellinen osasto",
+      "kuvaus": "Yliopiston ympärillä laajalla alueella sijaitsevat Seminaaripuisto, Aallonpuisto, Mattilanniemi, Ylistönrinne yhteensä noin 25 hehtaarin ja 550 puu- ja ruohonvarsitaksonin alue."
+    },
+    {
+      "arboretum": "Jäälin metsähautausmaa",
+      "paikkakunta": "Oulu",
+      "omistaja": "Kiimingin seurakunta",
+      "kuvaus": "Haipuskylän ja Kuusamontien risteyksen lähettyvillä sijaitseva, metsäturpeelle perustettu hautausmaa, josta nurmikkoalusta puuttuu."
+    },
+    {
+      "arboretum": "Karhosaari",
+      "paikkakunta": "Kuopio, Ranta-Toivala",
+      "omistaja": "Kuopion kaupunki",
+      "kuvaus": "Entinen Kymiyhtiöiden vuonna 1916 perustama 53 hehtaarin puisto."
+    },
+    {
+      "arboretum": "Karimaan puutarha",
+      "paikkakunta": "Kokemäki, Paistila",
+      "omistaja": "Huittisten kaupunki,",
+      "kuvaus": "Nykyisen Huittisten Ammatti- ja Yrittäjäopiston tiloissa Verner Viitasaaren vuonna 1916 osana Karimaan tilaa perustama puisto."
+    },
+    {
+      "arboretum": "Kariniemen arboretum",
+      "paikkakunta": "Lahti, Kariniemi",
+      "omistaja": "Lahden kaupunki",
+      "kuvaus": "Pikku-Vesijärven puiston ja Kariniemen puiston alueella."
+    },
+    {
+      "arboretum": "Kellokoski-Ohkolan aboretum",
+      "paikkakunta": "Tuusula, Kellokoski",
+      "omistaja": "Kellokoski arboretum -yhdistys",
+      "kuvaus": "1800-luvulla Kellokosken tehtaan ympäristöön perustettu, erilaisista puistoalueista koostuva noin 20 hehtaarin puisto. Alueella nykyisin muun muassa Kellokosken sairaala, Itämerikeskus ja Ohkolan mielisairaala."
+    },
+    {
+      "arboretum": "Kevon metsänrajapuutarha",
+      "paikkakunta": "Utsjoki, Inari",
+      "omistaja": "Lapin tutkimuslaitos",
+      "kuvaus": "Metsähallituksen, Metlan nyk. Luken ja Turun yliopiston Lapin tutkimuslaitoksen vuonna 1975 perustamat puistot Pohjois-Inarissa ja Utsijoella, joiden koko yhteensä noin 12 hehtaaria. Polaarimetsänrajan tutkimusta."
+    },
+    {
+      "arboretum": "Kivalon puulaji-istutukset",
+      "paikkakunta": "Rovaniemi, Ylä-Kemijoki",
+      "omistaja": "Luke",
+      "kuvaus": "Kivivalon tutkimusalueelle vuonna 1924 aloitetut Boreaalisten puulajien viljelykset yli 100 hehtaarin alueella. Alueelle vapaa pääsy."
+    },
+    {
+      "arboretum": "Koivuhaan arboretum",
+      "paikkakunta": "Vantaa, Koivuhaka",
+      "omistaja": "Vantaan kaupunki",
+      "kuvaus": "Eino Leinon tekstien ympäröimänä, myös Ystävyydenpuistona tunnettu alue Vantaalla, jossa noin 150 puulajia polkuverkoston varrella."
+    },
+    {
+      "arboretum": "Koivurannan metsäarboretum",
+      "paikkakunta": "Ylämaa",
+      "omistaja": "yksityinen",
+      "kuvaus": "Teuvo Niemelän 1995 perustama noin 4 hehtaarin alue Hyttilän kylällä Ylämaalla Etelä-Karjalassa."
+    },
+    {
+      "arboretum": "Kultaranta",
+      "paikkakunta": "Naantali",
+      "omistaja": "Suomen valtio",
+      "kuvaus": "Alfred Kordelinin vuonna 1914 rakentaman linnan edustalla on \"pienois-Versailles\" tyyppinen puisto, jossa medaljonki ja yli 3000 ruusun tarha ja leikattu kuusiaita. Koko huvilatilan pinta-ala on 56 hehtaaria."
+    },
+    {
+      "arboretum": "Kuopion yliopiston kasvitieteellinen puutarha",
+      "paikkakunta": "Kuopio, Neulaniemi",
+      "omistaja": "Kuopion yliopisto",
+      "kuvaus": "Yliopiston noin 11 hehtaarin vuonna 1981 perustettu puisto, jossa muun muassa marjakasvien tutkimusta."
+    },
+    {
+      "arboretum": "Kuivannon arboretum",
+      "paikkakunta": "Orimattila, Kuivanto",
+      "omistaja": "yksityinen",
+      "kuvaus": "Kaupallisen puutarhan yhteyteen vuonna 2002 perustettu 1 200 kasvilajikkeen puutarha."
+    },
+    {
+      "arboretum": "Lahdentaan kartanon puisto",
+      "paikkakunta": "Hattula",
+      "omistaja": "yksityinen",
+      "kuvaus": "Noin 2 hehtaarin 1800-luvulla kartanon ympärille perustettu, sittemmin vanha Hämeen metsätyönjohtajakoulun alue."
+    },
+    {
+      "arboretum": "Langinkosken puulajipuisto",
+      "paikkakunta": "Kotka",
+      "omistaja": "Metsähallitus",
+      "kuvaus": "Langinkoskella sijaitseva vajaan 2 hehtaarin puulajipuisto, joka on perustettu Aleksanteri III:n kalastusmajan ympärillä sijaitsevan luonnonsuojelualueen eteläosaan vuonna 1959."
+    },
+    {
+      "arboretum": "Lapinjärven tutkimusmetsä",
+      "paikkakunta": "Lapinjärvi, Ingermaninkylä",
+      "omistaja": "Luke, Metsähallitus",
+      "kuvaus": "Vuonna 1933 perustettu 1 800 hehtaarin tutkimusmetsä neljän kunnan alueella, jossa muun muassa Ilveskorven vanhojen metsien suojelualue."
+    },
+    {
+      "arboretum": "Lappeenrannan arboretum",
+      "paikkakunta": "Lappeenranta",
+      "omistaja": "Lappeenrannan kaupunki",
+      "kuvaus": "Lappeenrannan keskustassa sijaitseva 14,5 hehtaarin ja 135 puulajin puisto, joka perustettiin vuonna 1980 tohtori Kalervo Ohelan aloitteesta"
+    },
+    {
+      "arboretum": "Launeen keskuspuisto (Lahden kaupungin arboretum)",
+      "paikkakunta": "Lahti, Laune",
+      "omistaja": "Lahden kaupunki",
+      "kuvaus": "1989 perustettu, Karikadun rajaama, lähellä Launeen vapaa-ajan keskusta sijaitseva noin 3 hehtaarin ja 494 kasvilajin puisto, jossa polkuverkosto. Puistoalue on rakennettu kumpuilevaksi ja siihen kuuluu Sorsalampi, jonka keskellä on saari ja tekolampi."
+    },
+    {
+      "arboretum": "Lehtorannan puulajipuisto",
+      "paikkakunta": "Kannus",
+      "omistaja": "Metla",
+      "kuvaus": "Noin 3 hehtaarin kokoinen vuonna 1985 perustettu puisto."
+    },
+    {
+      "arboretum": "Lepaan puisto",
+      "paikkakunta": "Hattula, Lepaa",
+      "omistaja": "Hämeen ammattikorkeakoulu",
+      "kuvaus": "Hämeen ammattikorkeakoulun Lepaan yksikön hallinnoima noin 22 hehtaarin puisto, joka on perustettu 1600-luvulla. Alueella Lepaan vanha kartano."
+    },
+    {
+      "arboretum": "Lidgrenin puisto",
+      "paikkakunta": "Pornainen",
+      "omistaja": "yksityinen",
+      "kuvaus": "Seppo Lindgrenin tilan ympärille perustettu puisto."
+    },
+    {
+      "arboretum": "Lohjan Saariston arboretumtie",
+      "paikkakunta": "Lohja",
+      "omistaja": "Lohjan kaupunki",
+      "kuvaus": "Genetzien (myöh. Jännesten) perheen innoittamana nimetty Lohjansaarentie numero 317-1375, jossa noin 11 km:n arboretumtieksi nimetty reitti, jonka varrella Ahtiala, Pajupuisto, seurantalon pihapiiri ja kynäjalavalehto."
+    },
+    {
+      "arboretum": "Marttien piha",
+      "paikkakunta": "Halikko",
+      "omistaja": "yksityinen",
+      "kuvaus": "Liisa ja Paavo Martin perustama noin hehtaarin kokoinen puisto."
+    },
+    {
+      "arboretum": "Meilahden puistoarboretum",
+      "paikkakunta": "Helsinki",
+      "omistaja": "Helsingin kaupunki",
+      "kuvaus": "Helsingin kaupungin rakennusviraston viherosaston hallinnoima yli 3 hehtaarin puisto Helsingissä"
+    },
+    {
+      "arboretum": "Mellangårdin arboretum",
+      "paikkakunta": "Pohja",
+      "omistaja": "yksityinen",
+      "kuvaus": "1970-luvulla perustettu noin 4 hehtaarin pääosin havupuista koostuva puisto."
+    },
+    {
+      "arboretum": "Mustialan puisto",
+      "paikkakunta": "Mustiala, Tammela",
+      "omistaja": "Hämeen ammatti-instituutti",
+      "kuvaus": "Entisen Mustialan maanviljelysopiston, sittemmin maatalousoppilaitoksen ja Hämeen ammattikorkeakoulun yhteydessä oleva, 1850-luvulla perustettu puisto ja museo."
+    },
+    {
+      "arboretum": "Mustilan arboretum",
+      "paikkakunta": "Kouvola, Elimäki",
+      "omistaja": "Mustilan Kotikuntasäätiö",
+      "kuvaus": "A.F Tigerstedin Mustilan kartanon ympärille perustama, Pohjois-Euroopan huomattavin 120 hehtaarin arboretum. Alueella useita eksoottisia lajeja muun muassa Pohjois-Amerikasta ja Euroopan vuoristosta. Tilalla kokeiltu yli 2 000 kasvilajia."
+    },
+    {
+      "arboretum": "Mustion linnan puisto",
+      "paikkakunta": "Mustio",
+      "omistaja": "yksityinen",
+      "kuvaus": "Kustaa Vaasan 1560-luvulla perustaman Mustion linnan ympärillä oleva noin 22 hehtaarin puistoalue."
+    },
+    {
+      "arboretum": "Mynnilän arboretum",
+      "paikkakunta": "Sysmä",
+      "omistaja": "yksityinen",
+      "kuvaus": "120 hehtaarin ja yli 500 taksonin arboretum."
+    },
+    {
+      "arboretum": "Naruskan koekenttä",
+      "paikkakunta": "Salla",
+      "omistaja": "Sallan kunta",
+      "kuvaus": "Ei-julkinen arboretum, jossa muun muassa Oulun yliopiston ja Metlan tutkimusta ja POHKAS-kokeita."
+    },
+    {
+      "arboretum": "Niinijärven arboretum",
+      "paikkakunta": "Längelmäki, Ouninpohja",
+      "omistaja": "yksityinen",
+      "kuvaus": "Noin 1½ hehtaarin alueella oleva yksityinen arboretum."
+    },
+    {
+      "arboretum": "Nikkarilan puulajipuistot",
+      "paikkakunta": "Pieksämäki",
+      "omistaja": "Etelä-Savon ammattiopisto, Metsähallituksen hallinnoimalla valtion maalla",
+      "kuvaus": "Koulun pihapiirissä noin hehtaarin alue. Lisäksi Ukonkangas Litmasentien varrella. Puulajipuistoissa tutkitaan Etelä-Suomessa menestyviä lajeja."
+    },
+    {
+      "arboretum": "Niskalan arboretum",
+      "paikkakunta": "Helsinki, Haltialan aarnialue",
+      "omistaja": "Helsingin kaupunki",
+      "kuvaus": "Kuninkaantammentien varrella sijaitseva noin 3 hehtaarin luonnonsuojelualue, joiden vanhimmat istutukset Tuomarinkylän kartanon isännän Jakob Kavaleffin vuosilta 1905–1917."
+    },
+    {
+      "arboretum": "Nora Pöyhösen puisto ja Haapaveden Koulutilan puutarha",
+      "paikkakunta": "Haapavesi",
+      "omistaja": "Haapaveden ammattiopisto",
+      "kuvaus": "Nora Pöyhösen Mustikkamäen viljelyalueelle vuonna 1892 perustettu kasvitarha- ja keittokoulu, jossa runsas puulajisto."
+    },
+    {
+      "arboretum": "Nukarin koulun puulajipuisto",
+      "paikkakunta": "Nurmijärvi",
+      "omistaja": "Nurmijärven kunta",
+      "kuvaus": "Vuonna 1995 perustettu puisto Nukarinkosken ja Nummenniityn välissä."
+    },
+    {
+      "arboretum": "Nuutajärven arboretum selvennä",
+      "paikkakunta": "Urjala",
+      "omistaja": "Notsjö Gård Ab",
+      "kuvaus": "Tuulensuun arboretumin alue käsittää noin 50 hehtaarin alueen Nuutajärvellä Nuutajärven kartanon ja Nuutajärven lasitehtaan ympärillä."
+    },
+    {
+      "arboretum": "Otavan koulutila",
+      "paikkakunta": "Mikkeli",
+      "omistaja": "Otavan koulutila",
+      "kuvaus": "Savon rykmentin vanha majurin virkatalo ja tilan 6 hehtaarin puisto."
+    },
+    {
+      "arboretum": "Oulun yliopiston kasvitieteellinen puutarha",
+      "paikkakunta": "Oulu, Linnanmaa",
+      "omistaja": "Oulun yliopisto",
+      "kuvaus": "Kuivasjärven rannalla, yliopiston vieressä sijaitseva 16 hehtaarin puisto, 1½ hehtaarin koekenttä sekä kaksi pyramidin muotoista kasvihuonetta Romeo ja Julia, sekä kasvimuseo. Avomaan noin 6 hehtaarin kokoisen arboretumin taksonien määrä on lähes 5 000."
+    },
+    {
+      "arboretum": "Paddaisten kartanon puisto",
+      "paikkakunta": "Sauvo",
+      "omistaja": "yksityinen",
+      "kuvaus": "Kartanon ympärillä oleva puisto ja jalopuumetsikkö."
+    },
+    {
+      "arboretum": "Petun saaren puulaji-istutukset",
+      "paikkakunta": "Särkisalo, Petun saari",
+      "omistaja": "yksityinen",
+      "kuvaus": "Karl Forsströmin ratsutilalle 1800-luvulla perustettu puisto."
+    },
+    {
+      "arboretum": "Pikku-Vesijärven puisto",
+      "paikkakunta": "Pikku-Vesijärvi, Lahti",
+      "omistaja": "Lahden kaupunki",
+      "kuvaus": "Lahden kaupungille kuuluva järven ympäristö, jotka on merkitty opastetauluihin arboretumiksi"
+    },
+    {
+      "arboretum": "Pitkäniemen sairaalan puisto",
+      "paikkakunta": "Nokia",
+      "omistaja": "Pitkäniemen sairaala",
+      "kuvaus": "Willy Nykoppin 1900-luvun alussa suunnittelema puisto."
+    },
+    {
+      "arboretum": "Puisto-Yrjölän arboretum",
+      "paikkakunta": "Lahti / Järvenpää",
+      "omistaja": "yksityinen",
+      "kuvaus": "1½ hehtaarin yksityinen arboretum Koivistoisten mansikkapaikan lähellä Lahden Järvenpään kaupunginosassa."
+    },
+    {
+      "arboretum": "Punkaharjun puulajipuisto",
+      "paikkakunta": "Savonlinna, Punkaharju",
+      "omistaja": "Luke, Metsähallitus",
+      "kuvaus": "Punkaharjun puulajipuisto on Metlan Punkaharjun tutkimusaseman ja Metsämuseon ympärillä sijaitseva 150 hehtaarin puistoalue."
+    },
+    {
+      "arboretum": "Päivärannan puutarha",
+      "paikkakunta": "Lohja, Karkalliniemi",
+      "omistaja": "yksityinen",
+      "kuvaus": "1909 perustettu yksityinen arboretum."
+    },
+    {
+      "arboretum": "Pässin villan arboretum",
+      "paikkakunta": "Raasepori, Skåldö",
+      "omistaja": "yksityinen",
+      "kuvaus": "2006 perustettu yksityinen arboretum Tammisaaren saaristossa. 40 hehtaarin alueelle rakennettu yksityinen puisto sijaitsee vaihtelevassa maastossa, jossa varsinainen arboretum koko on noin 5 hehtaaria. Teemana kukkivat puuvartiset (kirsikat, alppiruusut, magnoliat) sekä ruskavärit. Puistosta löytyy mm. Suomen suurin puistoplataani (Platanus x. acerifolia) n. 6 m korkea v. 2013. Yksityisellä omistajalla myös toinen julkinen ja 1909 perustettu Arboretum Karjalohjalla."
+    },
+    {
+      "arboretum": "Raahen vanhat puistot",
+      "paikkakunta": "Raahe",
+      "omistaja": "Raahen kaupunki",
+      "kuvaus": "Tervahovin, Seminaarin ja Raahen Porvari- ja Kauppakoulun historialliset puistoalueet. Tervahovin puutarha on yksityinen, Keycast Oy:n omistuksessa."
+    },
+    {
+      "arboretum": "Riikosen arboretum",
+      "paikkakunta": "Kontiolahti, Jakokoski",
+      "omistaja": "yksityinen",
+      "kuvaus": "Jakokosken Kalliovaarassa sijaitseva, Felix Riikosen 1960-luvun alussa perustama 2 hehtaarin alue."
+    },
+    {
+      "arboretum": "Ruotsinkylän tutkimusmetsä, mm. Paratiisinmäen puulajipolku",
+      "paikkakunta": "Tuusula",
+      "omistaja": "Luke, Metsähallitus",
+      "kuvaus": "Tuusulan Ruotsinkylässä sijaitseva 1923 perustettu Metlan tutkimusasema ja Kotipalsta."
+    },
+    {
+      "arboretum": "Sahapellon arboretum",
+      "paikkakunta": "Vihti",
+      "omistaja": "yksityinen",
+      "kuvaus": "Tervalammen kartanon entinen torppa, jossa istutuksia 1950-luvulta."
+    },
+    {
+      "arboretum": "Sarvilinnan arboretum",
+      "paikkakunta": "Kustavi, Lypyrt",
+      "omistaja": "yksityinen",
+      "kuvaus": "O.A. Hornborgin huvilan ympärillä oleva alue."
+    },
+    {
+      "arboretum": "Schaumannin koulupuutarha",
+      "paikkakunta": "Pietarsaari",
+      "omistaja": "Pietarsaaren kaupunki",
+      "kuvaus": "Vuonna 1915 Bengt Schalinin suunnittelema ja Victor ja Elise Schaumannin lahjoitusten turvin lyseon ympärille perustettu puutarha."
+    },
+    {
+      "arboretum": "Sokojärven arboretum",
+      "paikkakunta": "Lieksa",
+      "omistaja": "yksityinen",
+      "kuvaus": "2 hehtaarin kokoinen puisto jossa polkuverkosto ja jonne on vapaa pääsy."
+    },
+    {
+      "arboretum": "Solbölen puulajipuisto",
+      "paikkakunta": "Tammisaari, Bromarv",
+      "omistaja": "Luke",
+      "kuvaus": "Vuonna 1926 perustetun Solbölen tutkimusaseman 1730 hehtaarin alueella on muun muassa Kotipalsta, Bromarvin Kalvdal ja Paimion Preitilän kohteet, joissa viljelmiä yli 100 hehtaaria."
+    },
+    {
+      "arboretum": "Sotavallan arboretum",
+      "paikkakunta": "Lempäälä",
+      "omistaja": "yksityinen",
+      "kuvaus": "Pirkanmaalla sijaitseva agronomi Sampsa Aaltion 1960-luvulla kartanon ympärille perustama noin 3 hehtaarin suuruinen puisto Mäyhäjärven rannalla."
+    },
+    {
+      "arboretum": "Tahvolan puulajipuisto",
+      "paikkakunta": "Muhos",
+      "omistaja": "Luke",
+      "kuvaus": "Pyhäkosken ja Paljakan tutkimusalueena vuonna 1923 Oulujoen törmään perustettu alue Tahvolan tilan ympärille, jossa noin 2 km:n puulajipolku."
+    },
+    {
+      "arboretum": "Tammiston arboretum",
+      "paikkakunta": "Karjalohja",
+      "omistaja": "Olli Muurainen",
+      "kuvaus": "Kemian professori ja Turun yliopiston kansleri Gustaf Komppan kesäpaikan ympärille 1919 perustettu arboretum, jota on Dendrologinen Seura on sittemmin kunnostanut useaan otteeseen. Alueella runsas lajisto esimerkiksi pihtoja, korkkipuu, kivikoivu (Betula ermanii) jne.."
+    },
+    {
+      "arboretum": "Teuravuoman puulajipuisto",
+      "paikkakunta": "Kolari",
+      "omistaja": "Luke",
+      "kuvaus": "Entisen Metsäntutkimuslaitoksen nyk. Luken Kolarin tutkimusasema, joka on perustettu 1990 Teuravuomaan, noin 5 km Kolarista etelään."
+    },
+    {
+      "arboretum": "Tiedekeskus Heurekan arboretum",
+      "paikkakunta": "Vantaa",
+      "omistaja": "Tiedekeskus Heureka",
+      "kuvaus": "Heurekan ulkoalueelle on koottu pohjoisten alueiden havupuulajeja."
+    },
+    {
+      "arboretum": "Tornion kaupungin arboretum",
+      "paikkakunta": "Tornio",
+      "omistaja": "Tornion kaupunki",
+      "kuvaus": "Vuoden 1984 asuntomessujen innoittamana perustettu Pohjois-Suomessa menestyvien puulajien havaintoalue Tornion keskustan tuntumassa. Alueella noin 300 puuvartista kasvilajia ja noin 200 erilaista perennaa."
+    },
+    {
+      "arboretum": "Träskändan kartanon puisto",
+      "paikkakunta": "Espoo",
+      "omistaja": "Espoon kaupunki",
+      "kuvaus": "Järvenpään kaupunginosassa Pitkäjärven lounaispäässä sijaitseva puisto ja rauhoitettu noin 25 hehtaarin metsikkö. Kartanon historia ulottuu 1700-luvulle C. N. af Klerckeriin ja vapaaherra Carl Johan Walleen, joka rakennutti puiston 1820-luvulla. Alueella muun muassa vanhoja tammia."
+    },
+    {
+      "arboretum": "Tuomarniemen metsäoppilaitos",
+      "paikkakunta": "Ähtäri",
+      "omistaja": "Koulutuskeskus Sedu",
+      "kuvaus": "Metsäoppilaitoksen pihapiirissä, yli 80 puu- ja pensaslajia."
+    },
+    {
+      "arboretum": "Tuorlan puisto",
+      "paikkakunta": "Piikkiö",
+      "omistaja": "Varhais-Suomen maaseutuoppilaitos",
+      "kuvaus": "Tuorlan maatalous- ja puutarhakoulun ympärille, sittemmin 1950-luvulla rakennetun Turun yliopiston observatorion ympärille muotoutunut puistoalue, jossa yli 250 erilaista puuvartistaksonia."
+    },
+    {
+      "arboretum": "Turun yliopiston kasvitieteellinen puutarha",
+      "paikkakunta": "Turku, Ruissalo",
+      "omistaja": "Turun yliopiston biologian laitos",
+      "kuvaus": "Vuonna 1956 Turun Iso-Heikkilästä Ruissaloon muuttanut, sittemmin laajennettu 23 hehtaarin puutarha, keinolampien ja kasvihuoneiden alue. Alue jakaantuu vanhaan ja uuteen osaan. Ulkopuutarhassa yli 3000 kasvilajia. Puuvartiset kasvit sijaitsevat hajallaan ympäri puutarhaa."
+    },
+    {
+      "arboretum": "Työväen Akatemian puisto",
+      "paikkakunta": "Kauniainen",
+      "omistaja": "Työväen akatemia",
+      "kuvaus": "Tehtailija Aleksander Pelanderin huvilan ympärille vuonna 1908 perustettu noin 6 hehtaarin puistoalue."
+    },
+    {
+      "arboretum": "Uudenkaupungin arboretum",
+      "paikkakunta": "Uusikaupunki",
+      "omistaja": "Uusikaupunki",
+      "kuvaus": "Myllymäen leikkikentän itäpuolella sijaitseva vuonna 1990 perustettu arboretum, jossa erilaisia kumpareita."
+    },
+    {
+      "arboretum": "Valkinhovin puutarha",
+      "paikkakunta": "Syyspohja, Hauklapi",
+      "omistaja": "yksityinen",
+      "kuvaus": "Metsäneuvos Väinö Lagerstedtin kartanon ympärille 1920-luvulla perustettu puutarha, jossa nykyisin maatilamatkailutila."
+    },
+    {
+      "arboretum": "Viikin arboretum",
+      "paikkakunta": "Helsinki, Viikki",
+      "omistaja": "Helsingin yliopiston maatalous-metsätieteellinen tiedekunta",
+      "kuvaus": "Vuonna 1969 tutkimus- ja opetuskäyttöön perustettu 20 hehtaarin arboretum Helsingin Vanhankaupunginlahden rannalle. Sisäänkäynti Gardenia-vihertietokeskuksesta."
+    },
+    {
+      "arboretum": "Villa Metsolan arboretum",
+      "paikkakunta": "Hausjärvi",
+      "omistaja": "yksityinen",
+      "kuvaus": "Senaattori Lennart Gripenbergin huvilan ympärille 1800-luvulla perustettu noin 2 hehtaarin suuruinen puisto."
+    },
+    {
+      "arboretum": "Vilppulan puulajipuisto",
+      "paikkakunta": "Vilppula",
+      "omistaja": "Luke",
+      "kuvaus": "Jaakinsuon turvesuon tutkimuksen ympärille vuonna 1922 perustettu, sittemmin yhdessä Elämänmäen luonnonsuojelualueen kanssa muotoutunut alue, jossa kokoa runsaat 2500 hehtaaria. Tutkimusalueet ovat Ruoveden, Vilppulan, Jämsänkosken ja Jämsän kuntien alueella. Alueella on puulajipuisto."
+    },
+    {
+      "arboretum": "Vähämäen arboretum",
+      "paikkakunta": "Ojakkala",
+      "omistaja": "Kemira GrowHow Oy",
+      "kuvaus": "Vihdin Ojakkalassa, Enäjärven rannalla sijaitseva Pietari Kaarlenpojan 1500-luvulla rakennuttaman kartanon ympärille muotoutunut tila, joka toimii nykyisin Kemiran Kotkaniemen tutkimusasemana. Arboretumin puulajipolulle on vapaa pääsy."
+    },
+    {
+      "arboretum": "Ylimattila Arboretum",
+      "paikkakunta": "Pyhäjoki",
+      "omistaja": "Parhalahden Puutarhayhdistys ry",
+      "kuvaus": "Noin hehtaarin kokoinen puulajipuisto, joka on perustettu vuonna 2011. Puisto on yleisölle avoin, vapaa pääsy. Puu- ja pensaslajikkeita on noin 370. Lisäksi alueella on perennakumpare, jossa noin 600 perennaa."
+    },
+    {
+      "arboretum": "Yltöisten arboretum",
+      "paikkakunta": "Piikkiö",
+      "omistaja": "MTT",
+      "kuvaus": "Maa- ja elintarviketalouden tutkimuskeskuksen Yltöisten noin 25 hehtaarin alue."
+    },
+    {
+      "arboretum": "Överby / Marketanpuisto",
+      "paikkakunta": "Espoo",
+      "omistaja": "Marketanpuiston ystävät ry",
+      "kuvaus": "1700-luvulla rakennetun Margretebergin kartanon ja sittemmin ruotsinkielisen puutarhaoppilaitoksen ympärille perustettu noin 7 hehtaarin kokoinen kaupallissävytteinen piha- ja puistorakentamisen näyttelypuisto, jossa on pysyvästi esillä yli 110 yrityksen puutarhatuotteita."
+    }
+  ],
+  "meta": {
+    "title": "Suomen arboretumit - Free Download",
+    "description": "Luettelo Suomen arboretumeista eli puulajipuistoista: paikkakunta, omistaja tai hallinnoija ja lyhyt kuvaus. Contains 100 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen arboretumit | ListBase",
+    "seo_description": "Download Suomen arboretumit — 100 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 100 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_Suomen_arboretumeista"
+    ]
+  }
+}
