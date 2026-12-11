@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-11T02:19:00.754Z",
-  "total_datasets": 631,
-  "total_records": 507870,
+  "generated": "2026-12-11T02:19:18.046Z",
+  "total_datasets": 632,
+  "total_records": 507894,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1819,6 +1819,35 @@
         "xlsx": {
           "name": "fi-valtionvelka-1940-2023_FI.xlsx",
           "size": 8325
+        }
+      }
+    },
+    {
+      "id": "fi-ammattikorkeakoulut",
+      "name": "Suomen ammattikorkeakoulut",
+      "category": "education",
+      "record_count": 24,
+      "columns": [
+        "nimi",
+        "lyhenne",
+        "perustettu",
+        "opiskelijat_2020",
+        "opiskelijat_fte_2020",
+        "uudet_opiskelijat_2022",
+        "toimipaikat",
+        "kommentit"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_ammattikorkeakouluista",
+      "updated": "2026-12",
+      "size": 10238,
+      "files": {
+        "csv": {
+          "name": "fi-ammattikorkeakoulut_FI.csv",
+          "size": 3683
+        },
+        "xlsx": {
+          "name": "fi-ammattikorkeakoulut_FI.xlsx",
+          "size": 9021
         }
       }
     },
