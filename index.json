@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-10T02:12:29.139Z",
-  "total_datasets": 630,
-  "total_records": 507491,
+  "generated": "2026-12-11T02:19:00.754Z",
+  "total_datasets": 631,
+  "total_records": 507870,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "entertainment",
@@ -1948,6 +1948,33 @@
         "xlsx": {
           "name": "fi-opetusministerit_FI.xlsx",
           "size": 11791
+        }
+      }
+    },
+    {
+      "id": "fi-opiskelijahaalarien-varit",
+      "name": "Suomalaisten opiskelijahaalarien värit",
+      "category": "education",
+      "record_count": 379,
+      "columns": [
+        "tyyppi",
+        "korkeakoulu",
+        "yksikko",
+        "opintosuunta",
+        "ainejarjesto",
+        "vari"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisten_opiskelijahaalarien_väreistä",
+      "updated": "2026-12",
+      "size": 96170,
+      "files": {
+        "csv": {
+          "name": "fi-opiskelijahaalarien-varit_FI.csv",
+          "size": 45057
+        },
+        "xlsx": {
+          "name": "fi-opiskelijahaalarien-varit_FI.xlsx",
+          "size": 23403
         }
       }
     },
