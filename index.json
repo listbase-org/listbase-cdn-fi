@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-11T02:26:57.040Z",
-  "total_datasets": 633,
-  "total_records": 507994,
+  "generated": "2026-12-14T02:26:42.254Z",
+  "total_datasets": 634,
+  "total_records": 508030,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 76
+      "dataset_count": 77
     },
     {
       "id": "units",
@@ -16365,6 +16365,36 @@
         "xlsx": {
           "name": "fi-helikopterikentat-aerodb_FI.xlsx",
           "size": 8405
+        }
+      }
+    },
+    {
+      "id": "fi-henkiloautojen-ensirekisteroinnit-kayttovoiman-mukaan",
+      "name": "Henkilöautojen ensirekisteröinnit käyttövoiman mukaan Suomessa (1990–2025)",
+      "category": "transport",
+      "record_count": 36,
+      "columns": [
+        "vuosi",
+        "yhteensa",
+        "bensiini",
+        "diesel",
+        "sahko",
+        "bensiini_sahko_ladattava_hybridi",
+        "diesel_sahko_ladattava_hybridi",
+        "bensiini_etanoli",
+        "bensiini_maakaasu"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__merek/statfin_merek_pxt_11ck.px/",
+      "updated": "2026-12",
+      "size": 12548,
+      "files": {
+        "csv": {
+          "name": "fi-henkiloautojen-ensirekisteroinnit-kayttovoiman-mukaan_FI.csv",
+          "size": 2147
+        },
+        "xlsx": {
+          "name": "fi-henkiloautojen-ensirekisteroinnit-kayttovoiman-mukaan_FI.xlsx",
+          "size": 8514
         }
       }
     },
