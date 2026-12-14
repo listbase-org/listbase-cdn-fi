@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-14T02:26:42.254Z",
-  "total_datasets": 634,
-  "total_records": 508030,
+  "generated": "2026-12-14T02:26:50.523Z",
+  "total_datasets": 635,
+  "total_records": 508073,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -15271,6 +15271,37 @@
         "xlsx": {
           "name": "fi-tieto-ja-viestintatekniikan-kaytto-2023-2025_FI.xlsx",
           "size": 9266
+        }
+      }
+    },
+    {
+      "id": "fi-tietotekniikan-kaytto-yrityksissa-2019-2026",
+      "name": "Tietotekniikan käyttö yrityksissä Suomessa (2019–2026)",
+      "category": "tech",
+      "record_count": 43,
+      "columns": [
+        "indikaattori",
+        "yksikko",
+        "v2019",
+        "v2020",
+        "v2021",
+        "v2022",
+        "v2023",
+        "v2024",
+        "v2025",
+        "v2026"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__icte/statfin_icte_pxt_13vg.px/",
+      "updated": "2026-12",
+      "size": 14894,
+      "files": {
+        "csv": {
+          "name": "fi-tietotekniikan-kaytto-yrityksissa-2019-2026_FI.csv",
+          "size": 5116
+        },
+        "xlsx": {
+          "name": "fi-tietotekniikan-kaytto-yrityksissa-2019-2026_FI.xlsx",
+          "size": 9603
         }
       }
     },
