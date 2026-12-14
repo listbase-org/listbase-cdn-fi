@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-14T02:26:50.523Z",
-  "total_datasets": 635,
-  "total_records": 508073,
+  "generated": "2026-12-14T02:26:58.393Z",
+  "total_datasets": 636,
+  "total_records": 508293,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -1819,6 +1819,33 @@
         "xlsx": {
           "name": "fi-valtionvelka-1940-2023_FI.xlsx",
           "size": 8325
+        }
+      }
+    },
+    {
+      "id": "fi-vanhojen-asuntojen-neliohinnat-kunnittain-2025",
+      "name": "Vanhojen osakeasuntojen neliöhinnat kunnittain (2025)",
+      "category": "economy",
+      "record_count": 220,
+      "columns": [
+        "kunta",
+        "neliohinta_2025_eur_m2",
+        "kerrostalot_2025_eur_m2",
+        "rivitalot_2025_eur_m2",
+        "kauppoja_2025",
+        "neliohinta_2020_eur_m2"
+      ],
+      "source": "https://pxdata.stat.fi/PxWeb/pxweb/fi/StatFin/StatFin__ashi/statfin_ashi_pxt_13mx.px/",
+      "updated": "2026-12",
+      "size": 49793,
+      "files": {
+        "csv": {
+          "name": "fi-vanhojen-asuntojen-neliohinnat-kunnittain-2025_FI.csv",
+          "size": 9003
+        },
+        "xlsx": {
+          "name": "fi-vanhojen-asuntojen-neliohinnat-kunnittain-2025_FI.xlsx",
+          "size": 15365
         }
       }
     },
