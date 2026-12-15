@@ -1,0 +1,608 @@
+{
+  "id": "fi-valtionyhtiot",
+  "name": "Suomen valtionyhtiöt ja osakkuusyhtiöt",
+  "title": "Suomen valtionyhtiöt ja osakkuusyhtiöt",
+  "description": "Suomen valtion omistamat yhtiöt ja osakkuusyhtiöt toimialoineen, omistajaohjauksesta vastaava taho, valtion omistusosuus ja eduskunnan hyväksymä omistuksen alaraja prosentteina.",
+  "category": "economy",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_valtionyhtiöistä",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_valtionyhtiöistä",
+  "updated": "2026-12",
+  "record_count": 69,
+  "columns": [
+    {
+      "key": "company",
+      "label": "Company",
+      "type": "string"
+    },
+    {
+      "key": "industry",
+      "label": "Industry",
+      "type": "string"
+    },
+    {
+      "key": "ownership_steering",
+      "label": "Ownership Steering",
+      "type": "string"
+    },
+    {
+      "key": "state_share_pct",
+      "label": "State Share Pct",
+      "type": "number"
+    },
+    {
+      "key": "min_share_pct",
+      "label": "Min Share Pct",
+      "type": "number"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "company": "A-Kruunu Oy",
+      "industry": "vuokra-asunnot",
+      "ownership_steering": "YM",
+      "state_share_pct": 100,
+      "min_share_pct": 0,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Alko Oy",
+      "industry": "alkoholijuomien vähittäiskauppa",
+      "ownership_steering": "STM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Arctia Oy",
+      "industry": "jäänmurto",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Boreal Kasvinjalostus Oy",
+      "industry": "kasvinjalostus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 65,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Business Finland Oy",
+      "industry": "viennin edistäminen",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Cinia Oy",
+      "industry": "tietoliikenne- ja verkkopalvelut",
+      "ownership_steering": "LVM",
+      "state_share_pct": 77.5,
+      "min_share_pct": 77.5,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "CSC – Tieteen tietotekniikan keskus Oy",
+      "industry": "tietojenkäsittely",
+      "ownership_steering": "OKM",
+      "state_share_pct": 70,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "DigiFinland Oy",
+      "industry": "ohjelmistojen suunnittelu",
+      "ownership_steering": "VM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Edita Group Oyj",
+      "industry": "painaminen ja kustantaminen",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 0,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Finavia Oyj",
+      "industry": "lentoliikenne",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Fingrid Oyj",
+      "industry": "sähkönsiirtopalvelu",
+      "ownership_steering": "VM",
+      "state_share_pct": 28.2,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Finnair Oyj",
+      "industry": "lentoliikenne",
+      "ownership_steering": "VNK",
+      "state_share_pct": 55.9,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "FinnHEMS Oy",
+      "industry": "lääkärihelikopteritoiminta",
+      "ownership_steering": "STM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Finnpilot Pilotage Oy",
+      "industry": "luotsauspalvelut",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Finnvera Oyj",
+      "industry": "erityisrahoituslaitos",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Fortum Oyj",
+      "industry": "energia",
+      "ownership_steering": "VNK",
+      "state_share_pct": 51.26,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "FVR - Suomen rokotetutkimus Oy",
+      "industry": "lääketieteellinen tutkimus",
+      "ownership_steering": "STM",
+      "state_share_pct": 51,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Gasgrid Finland Oy",
+      "industry": "maakaasuverkkoyhtiö",
+      "ownership_steering": "VM",
+      "state_share_pct": 100,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Gasonia Oy",
+      "industry": "arvopaperi- ja raaka-ainesopimukset",
+      "ownership_steering": "VNK",
+      "state_share_pct": 99,
+      "min_share_pct": 0,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Gasum Oy",
+      "industry": "maakaasun tukkukauppa",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 33.4,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Governia Oy",
+      "industry": "rahoitus, kiinteistöt",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Hansel Oy",
+      "industry": "yhteishankinnat",
+      "ownership_steering": "VM",
+      "state_share_pct": 65,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "HAUS kehittämiskeskus Oy",
+      "industry": "koulutus ja konsultointi",
+      "ownership_steering": "VM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Ilmastorahasto Oy",
+      "industry": "osakkeiden hallinta",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Itärata Oy",
+      "industry": "hankeyhtiö",
+      "ownership_steering": "LVM",
+      "state_share_pct": 51,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Kemijoki Oy",
+      "industry": "energian tuotanto",
+      "ownership_steering": "VNK",
+      "state_share_pct": 50.1,
+      "min_share_pct": 33.4,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Leijona Catering Oy",
+      "industry": "ravitsemispalvelut",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Liikenteenohjausyhtiö Fintraffic Oy",
+      "industry": "liikenteenohjaus",
+      "ownership_steering": "LVM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Länsirata Oy",
+      "industry": "hankeyhtiö",
+      "ownership_steering": "LVM",
+      "state_share_pct": 51,
+      "min_share_pct": 51,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Motiva Oy",
+      "industry": "kestävän kehityksen yhtiö",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Neova Oy",
+      "industry": "turve- ja puuteollisuus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 50.1,
+      "min_share_pct": 33.4,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Oppiva Invest Oy",
+      "industry": "ammatillisen koulutuksen lainoitus",
+      "ownership_steering": "OPH",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Patria Oyj",
+      "industry": "puolustusvälineet",
+      "ownership_steering": "VNK",
+      "state_share_pct": 50.1,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Posti Group Oyj",
+      "industry": "posti- ja kuriiritoiminta",
+      "ownership_steering": "VNK",
+      "state_share_pct": 65.83,
+      "min_share_pct": 33.4,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Solidium Oy",
+      "industry": "sijoitustoiminta",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "STUK International Oy",
+      "industry": "ydinenergian ja säteilyn asiantuntijapalvelut",
+      "ownership_steering": "STM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Erillisverkot Oy",
+      "industry": "teleliikenne",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Ilmailuopisto Oy",
+      "industry": "erikoisoppilaitos",
+      "ownership_steering": "VNK",
+      "state_share_pct": 98,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Lauttaliikenne Oy (Finferries)",
+      "industry": "lauttaliikenne",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Malmijalostus Oy",
+      "industry": "kaivos- ja akkutoimialan kehittäminen",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Ostoliikennekalusto Oy",
+      "industry": "rautatiekaluston omistaminen ja vuokraus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Rahapaja Oy",
+      "industry": "kolikoiden ja mitalien valmistus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 0,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Teollisuussijoitus Oy (Tesi)",
+      "industry": "pääomasijoitus",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomen Viljava Oy",
+      "industry": "viljan käsittely ja varastointi",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Suomi-rata Oy",
+      "industry": "hankeyhtiö",
+      "ownership_steering": "LVM",
+      "state_share_pct": 51,
+      "min_share_pct": 51,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Tapio Oy",
+      "industry": "metsäpalvelut",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Teknologian tutkimuskeskus VTT Oy",
+      "industry": "teknillinen tutkimus",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Teollisen yhteistyön rahasto Oy (Finnfund)",
+      "industry": "erityisrahoituslaitos",
+      "ownership_steering": "UM",
+      "state_share_pct": 95.9,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Työkanava Oy",
+      "industry": "rekrytointi",
+      "ownership_steering": "TEM",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Veikkaus Oy",
+      "industry": "rahapelit",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "VR-Yhtymä Oyj",
+      "industry": "rautatieliikenne",
+      "ownership_steering": "VNK",
+      "state_share_pct": 100,
+      "min_share_pct": 50.1,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Yleisradio Oy",
+      "industry": "yleisradiotoiminta",
+      "ownership_steering": "LVM",
+      "state_share_pct": 99.98,
+      "min_share_pct": 100,
+      "type": "valtionyhtiö"
+    },
+    {
+      "company": "Anora Group Oyj",
+      "industry": "alkoholijuomateollisuus",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 19.4,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Elisa Oyj",
+      "industry": "tietoliikenne",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Hevosopisto Oy",
+      "industry": "hevosalan koulutus",
+      "ownership_steering": "OKM",
+      "state_share_pct": 25,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Kemira Oyj",
+      "industry": "kemianteollisuus",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 5,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Konecranes Oyj",
+      "industry": "nosturit",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10.1,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Kuntarahoitus Oyj",
+      "industry": "luottolaitostoiminta",
+      "ownership_steering": "VNK",
+      "state_share_pct": 16,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Metso Outotec Oyj",
+      "industry": "metalliteollisuus",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 14.9,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Neste Oyj",
+      "industry": "öljyn jalostus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 44.7,
+      "min_share_pct": 33.4,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Nokia Oyj",
+      "industry": "tietoliikenne",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 5.3,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Nokian Renkaat Oyj",
+      "industry": "kumiteollisuus",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10.1,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Outokumpu Oyj",
+      "industry": "metallit ja teknologia",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 15.5,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Sampo Oyj",
+      "industry": "pankki- ja vakuutustoiminta",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 6.4,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "SSAB AB",
+      "industry": "metalliteollisuus",
+      "ownership_steering": "VNK",
+      "state_share_pct": 6.3,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Stora Enso Oyj",
+      "industry": "metsäteollisuus",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10.7,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Suomen Siemenperunakeskus Oy",
+      "industry": "perunalajikkeiden tuotanto",
+      "ownership_steering": "VNK",
+      "state_share_pct": 22,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Tieto-Evry Oyj",
+      "industry": "informaatioteknologiapalvelut",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10.9,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    },
+    {
+      "company": "Valmet Oyj",
+      "industry": "sellu, paperi ja teknologia",
+      "ownership_steering": "Solidium Oy",
+      "state_share_pct": 10.1,
+      "min_share_pct": 0,
+      "type": "osakkuusyhtiö"
+    }
+  ],
+  "meta": {
+    "title": "Suomen valtionyhtiöt ja osakkuusyhtiöt - Free Download",
+    "description": "Suomen valtion omistamat yhtiöt ja osakkuusyhtiöt toimialoineen, omistajaohjauksesta vastaava taho, valtion omistusosuus ja eduskunnan hyväksymä omistuksen alaraja prosentteina. Contains 69 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen valtionyhtiöt ja osakkuusyhtiöt | ListBase",
+    "seo_description": "Download Suomen valtionyhtiöt ja osakkuusyhtiöt — 69 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 69 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_Suomen_valtionyhtiöistä"
+    ]
+  }
+}

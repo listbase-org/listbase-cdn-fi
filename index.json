@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-14T02:26:58.393Z",
-  "total_datasets": 636,
-  "total_records": 508293,
+  "generated": "2026-12-15T02:15:08.023Z",
+  "total_datasets": 637,
+  "total_records": 508362,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -1819,6 +1819,33 @@
         "xlsx": {
           "name": "fi-valtionvelka-1940-2023_FI.xlsx",
           "size": 8325
+        }
+      }
+    },
+    {
+      "id": "fi-valtionyhtiot",
+      "name": "Suomen valtionyhtiöt ja osakkuusyhtiöt",
+      "category": "economy",
+      "record_count": 69,
+      "columns": [
+        "company",
+        "industry",
+        "ownership_steering",
+        "state_share_pct",
+        "min_share_pct",
+        "type"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_valtionyhtiöistä",
+      "updated": "2026-12",
+      "size": 16924,
+      "files": {
+        "csv": {
+          "name": "fi-valtionyhtiot_FI.csv",
+          "size": 5462
+        },
+        "xlsx": {
+          "name": "fi-valtionyhtiot_FI.xlsx",
+          "size": 10046
         }
       }
     },
