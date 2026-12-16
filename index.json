@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-16T02:18:32.834Z",
-  "total_datasets": 638,
-  "total_records": 508397,
+  "generated": "2026-12-16T02:18:48.023Z",
+  "total_datasets": 639,
+  "total_records": 508408,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "reference",
@@ -10339,6 +10339,33 @@
         "xlsx": {
           "name": "fi-paaministerit-toimikauden-pituus_FI.xlsx",
           "size": 8377
+        }
+      }
+    },
+    {
+      "id": "fi-pisimmat-hallitusneuvottelut",
+      "name": "Suomen pisimmät hallitusneuvottelut",
+      "category": "politics",
+      "record_count": 11,
+      "columns": [
+        "government",
+        "election_date",
+        "negotiations_start",
+        "government_formed",
+        "government_duration",
+        "negotiation_days"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_pisimmistä_hallitusneuvotteluista",
+      "updated": "2026-12",
+      "size": 5102,
+      "files": {
+        "csv": {
+          "name": "fi-pisimmat-hallitusneuvottelut_FI.csv",
+          "size": 1324
+        },
+        "xlsx": {
+          "name": "fi-pisimmat-hallitusneuvottelut_FI.xlsx",
+          "size": 7452
         }
       }
     },
