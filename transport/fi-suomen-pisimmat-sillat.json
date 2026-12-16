@@ -1,0 +1,296 @@
+{
+  "id": "fi-suomen-pisimmat-sillat",
+  "name": "Suomen pisimmät sillat",
+  "title": "Suomen pisimmät sillat",
+  "description": "Suomen pisimmät sillat kokonaispituuden mukaan: sijainti, valmistumisvuosi ja siltatyyppi.",
+  "category": "transport",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_pisimmistä_silloista",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_pisimmistä_silloista",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "length_m",
+      "label": "Length M",
+      "type": "number"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "completed",
+      "label": "Completed",
+      "type": "number"
+    },
+    {
+      "key": "bridge_type",
+      "label": "Bridge Type",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Kruunuvuorensilta",
+      "length_m": 1191,
+      "location": "Helsinki",
+      "completed": 2026,
+      "bridge_type": "vinoköysisilta"
+    },
+    {
+      "name": "Raippaluodon silta",
+      "length_m": 1045,
+      "location": "Mustasaari",
+      "completed": 1997,
+      "bridge_type": "vinoköysisilta"
+    },
+    {
+      "name": "Tähtiniemen silta",
+      "length_m": 924,
+      "location": "Heinola",
+      "completed": 1993,
+      "bridge_type": "vinoköysisilta"
+    },
+    {
+      "name": "Kärkisten silta",
+      "length_m": 788,
+      "location": "Korpilahti",
+      "completed": 1997,
+      "bridge_type": "vinoköysisilta"
+    },
+    {
+      "name": "Puumalansalmen silta",
+      "length_m": 781,
+      "location": "Puumala",
+      "completed": 1995,
+      "bridge_type": "liittopalkkisilta"
+    },
+    {
+      "name": "Huikun silta",
+      "length_m": 767,
+      "location": "Hailuoto",
+      "completed": 2026,
+      "bridge_type": "liittopalkkisilta"
+    },
+    {
+      "name": "Riutun silta",
+      "length_m": 737,
+      "location": "Oulu",
+      "completed": 2026,
+      "bridge_type": "palkkisilta"
+    },
+    {
+      "name": "Kirjalansalmen silta",
+      "length_m": 675,
+      "location": "Kaarina–Parainen",
+      "completed": 2025,
+      "bridge_type": "vinoköysisilta"
+    },
+    {
+      "name": "Vekaransalmen silta",
+      "length_m": 639,
+      "location": "Sulkava",
+      "completed": 2019,
+      "bridge_type": "palkkisilta"
+    },
+    {
+      "name": "Lapinlahden silta",
+      "length_m": 599,
+      "location": "Helsinki",
+      "completed": 1965,
+      "bridge_type": "kotelopalkkisilta"
+    },
+    {
+      "name": "Jännevirran silta",
+      "length_m": 577,
+      "location": "Kuopio–Siilinjärvi",
+      "completed": 2018,
+      "bridge_type": ""
+    },
+    {
+      "name": "Joutsensilta",
+      "length_m": 560,
+      "location": "Oulu",
+      "completed": 1996,
+      "bridge_type": "liittopalkki- ja laattasilta"
+    },
+    {
+      "name": "Mansikkakosken silta",
+      "length_m": 557,
+      "location": "Imatra",
+      "completed": 1971,
+      "bridge_type": "kotelopalkkisilta"
+    },
+    {
+      "name": "Kytömaan rautatieristeyssilta",
+      "length_m": 557,
+      "location": "Tuusula",
+      "completed": 2005,
+      "bridge_type": ""
+    },
+    {
+      "name": "Piijoen ratasilta",
+      "length_m": 553,
+      "location": "Helsinki",
+      "completed": 1974,
+      "bridge_type": ""
+    },
+    {
+      "name": "Luhdanmäen rautatiesilta",
+      "length_m": 548,
+      "location": "Hollola–Orimattila",
+      "completed": 2006,
+      "bridge_type": "kotelopalkkisilta"
+    },
+    {
+      "name": "Suvantokadun silta",
+      "length_m": 542,
+      "location": "Joensuu",
+      "completed": 1974,
+      "bridge_type": ""
+    },
+    {
+      "name": "Laitaatsalmen pohjoinen silta",
+      "length_m": 497,
+      "location": "Savonlinna",
+      "completed": 2017,
+      "bridge_type": ""
+    },
+    {
+      "name": "Tervolan silta",
+      "length_m": 494,
+      "location": "Tervola",
+      "completed": 1975,
+      "bridge_type": ""
+    },
+    {
+      "name": "Laitaatsalmen eteläinen silta",
+      "length_m": 492,
+      "location": "Savonlinna",
+      "completed": 2018,
+      "bridge_type": ""
+    },
+    {
+      "name": "Junatien metrosilta",
+      "length_m": 481,
+      "location": "Helsinki",
+      "completed": 1975,
+      "bridge_type": ""
+    },
+    {
+      "name": "Kirjavanjärven silta",
+      "length_m": 481,
+      "location": "Vihti",
+      "completed": 1976,
+      "bridge_type": ""
+    },
+    {
+      "name": "Kuokkalan silta",
+      "length_m": 480,
+      "location": "Jyväskylä",
+      "completed": 1989,
+      "bridge_type": ""
+    },
+    {
+      "name": "Kaitaisten silta",
+      "length_m": 477,
+      "location": "Taivassalo",
+      "completed": 1982,
+      "bridge_type": ""
+    },
+    {
+      "name": "Lövön silta",
+      "length_m": 473,
+      "location": "Kemiönsaari",
+      "completed": 2011,
+      "bridge_type": ""
+    },
+    {
+      "name": "Tattarisuon silta",
+      "length_m": 470,
+      "location": "Helsinki",
+      "completed": 1970,
+      "bridge_type": ""
+    },
+    {
+      "name": "Komminselän silta",
+      "length_m": 461,
+      "location": "Varkaus",
+      "completed": 1972,
+      "bridge_type": ""
+    },
+    {
+      "name": "Aavasaksan silta",
+      "length_m": 459,
+      "location": "Ylitornio–Ylitornion kunta",
+      "completed": 1965,
+      "bridge_type": ""
+    },
+    {
+      "name": "Pekkalan silta",
+      "length_m": 453,
+      "location": "Joensuu",
+      "completed": 1983,
+      "bridge_type": ""
+    },
+    {
+      "name": "Kyrönsalmen pohjoinen silta",
+      "length_m": 435,
+      "location": "Savonlinna",
+      "completed": 2000,
+      "bridge_type": ""
+    },
+    {
+      "name": "Kyrönsalmen eteläinen silta",
+      "length_m": 435,
+      "location": "Savonlinna",
+      "completed": 2011,
+      "bridge_type": ""
+    },
+    {
+      "name": "Luukkaansalmen silta",
+      "length_m": 433,
+      "location": "Lappeenranta",
+      "completed": 1989,
+      "bridge_type": ""
+    },
+    {
+      "name": "Markkulan alikulkusilta",
+      "length_m": 432,
+      "location": "Korpilahti",
+      "completed": 1975,
+      "bridge_type": "palkkisilta"
+    },
+    {
+      "name": "Merihaansilta",
+      "length_m": 422,
+      "location": "Helsinki",
+      "completed": 2025,
+      "bridge_type": "laattasilta"
+    },
+    {
+      "name": "Hepojokilaakson silta",
+      "length_m": 411,
+      "location": "Kaarina",
+      "completed": 1994,
+      "bridge_type": ""
+    }
+  ],
+  "meta": {
+    "title": "Suomen pisimmät sillat - Free Download",
+    "description": "Suomen pisimmät sillat kokonaispituuden mukaan: sijainti, valmistumisvuosi ja siltatyyppi. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomen pisimmät sillat | ListBase",
+    "seo_description": "Download Suomen pisimmät sillat — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_Suomen_pisimmistä_silloista"
+    ]
+  }
+}

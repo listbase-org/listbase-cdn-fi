@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-15T02:15:08.023Z",
-  "total_datasets": 637,
-  "total_records": 508362,
+  "generated": "2026-12-16T02:18:32.834Z",
+  "total_datasets": 638,
+  "total_records": 508397,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 77
+      "dataset_count": 78
     },
     {
       "id": "units",
@@ -18888,6 +18888,32 @@
         "xlsx": {
           "name": "fi-southwest-finland-unlocode_FI.xlsx",
           "size": 18119
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-pisimmat-sillat",
+      "name": "Suomen pisimmät sillat",
+      "category": "transport",
+      "record_count": 35,
+      "columns": [
+        "name",
+        "length_m",
+        "location",
+        "completed",
+        "bridge_type"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_pisimmistä_silloista",
+      "updated": "2026-12",
+      "size": 7203,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-pisimmat-sillat_FI.csv",
+          "size": 2066
+        },
+        "xlsx": {
+          "name": "fi-suomen-pisimmat-sillat_FI.xlsx",
+          "size": 8238
         }
       }
     },
