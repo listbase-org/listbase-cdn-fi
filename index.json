@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-16T02:18:48.023Z",
-  "total_datasets": 639,
-  "total_records": 508408,
+  "generated": "2026-12-17T02:16:22.779Z",
+  "total_datasets": 640,
+  "total_records": 508427,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2820,6 +2820,31 @@
         "xlsx": {
           "name": "fi-kasvihuonekaasupaastot-sektoreittain-1990-2025_FI.xlsx",
           "size": 9619
+        }
+      }
+    },
+    {
+      "id": "fi-luonnonpuistot",
+      "name": "Suomen luonnonpuistot",
+      "category": "environment",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "municipality",
+        "area_km2",
+        "established"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_luonnonpuistoista",
+      "updated": "2026-12",
+      "size": 4282,
+      "files": {
+        "csv": {
+          "name": "fi-luonnonpuistot_FI.csv",
+          "size": 1107
+        },
+        "xlsx": {
+          "name": "fi-luonnonpuistot_FI.xlsx",
+          "size": 7478
         }
       }
     },
