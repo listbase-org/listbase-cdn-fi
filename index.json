@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-17T02:16:22.779Z",
-  "total_datasets": 640,
-  "total_records": 508427,
+  "generated": "2026-12-18T02:15:02.538Z",
+  "total_datasets": 641,
+  "total_records": 508463,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "environment",
@@ -2659,6 +2659,30 @@
         "xlsx": {
           "name": "fi-kultainen-venla-voittajat-2010-2014_FI.xlsx",
           "size": 9120
+        }
+      }
+    },
+    {
+      "id": "fi-parhaan-elokuvan-jussi",
+      "name": "Parhaan elokuvan Jussi-palkinnon voittajat",
+      "category": "entertainment",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "film",
+        "other_nominees"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6072,
+      "files": {
+        "csv": {
+          "name": "fi-parhaan-elokuvan-jussi_FI.csv",
+          "size": 2405
+        },
+        "xlsx": {
+          "name": "fi-parhaan-elokuvan-jussi_FI.xlsx",
+          "size": 8607
         }
       }
     },
