@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-18T02:15:11.425Z",
-  "total_datasets": 642,
-  "total_records": 508486,
+  "generated": "2026-12-18T02:15:19.616Z",
+  "total_datasets": 643,
+  "total_records": 508534,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -3357,6 +3357,31 @@
         "xlsx": {
           "name": "fi-pop-pankit_FI.xlsx",
           "size": 8766
+        }
+      }
+    },
+    {
+      "id": "fi-saastopankit",
+      "name": "Luettelo Suomen säästöpankeista",
+      "category": "finance",
+      "record_count": 48,
+      "columns": [
+        "bank",
+        "headquarters",
+        "group_2025",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11369,
+      "files": {
+        "csv": {
+          "name": "fi-saastopankit_FI.csv",
+          "size": 5862
+        },
+        "xlsx": {
+          "name": "fi-saastopankit_FI.xlsx",
+          "size": 9247
         }
       }
     },
