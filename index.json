@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-18T02:15:02.538Z",
-  "total_datasets": 641,
-  "total_records": 508463,
+  "generated": "2026-12-18T02:15:11.425Z",
+  "total_datasets": 642,
+  "total_records": 508486,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3692,6 +3692,29 @@
         "xlsx": {
           "name": "fi-suomalaiset-perinneruokalajit_FI.xlsx",
           "size": 12669
+        }
+      }
+    },
+    {
+      "id": "fi-vuoden-kokki",
+      "name": "Vuoden kokki -voittajat Suomessa",
+      "category": "food",
+      "record_count": 23,
+      "columns": [
+        "year",
+        "winner"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2603,
+      "files": {
+        "csv": {
+          "name": "fi-vuoden-kokki_FI.csv",
+          "size": 560
+        },
+        "xlsx": {
+          "name": "fi-vuoden-kokki_FI.xlsx",
+          "size": 7232
         }
       }
     },
