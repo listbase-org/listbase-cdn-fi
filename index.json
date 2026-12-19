@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-19T02:16:27.522Z",
-  "total_datasets": 645,
-  "total_records": 508977,
+  "generated": "2026-12-19T02:16:37.856Z",
+  "total_datasets": 646,
+  "total_records": 509007,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -15634,6 +15634,29 @@
         "xlsx": {
           "name": "fi-aland-pyhapaivat-completos_FI.xlsx",
           "size": 218481
+        }
+      }
+    },
+    {
+      "id": "fi-haapaivien-nimitykset",
+      "name": "Hääpäivien nimitykset vuosittain",
+      "category": "time",
+      "record_count": 30,
+      "columns": [
+        "anniversary_year",
+        "name"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/H%C3%A4%C3%A4p%C3%A4ivien_nimitykset",
+      "updated": "2026-12",
+      "size": 4277,
+      "files": {
+        "csv": {
+          "name": "fi-haapaivien-nimitykset_FI.csv",
+          "size": 1261
+        },
+        "xlsx": {
+          "name": "fi-haapaivien-nimitykset_FI.xlsx",
+          "size": 7457
         }
       }
     },
