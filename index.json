@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-18T02:15:19.616Z",
-  "total_datasets": 643,
-  "total_records": 508534,
+  "generated": "2026-12-19T02:16:16.097Z",
+  "total_datasets": 644,
+  "total_records": 508890,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -9136,6 +9136,32 @@
         "xlsx": {
           "name": "fi-sairaalat_FI.xlsx",
           "size": 55745
+        }
+      }
+    },
+    {
+      "id": "fi-sairaudet-luettelo",
+      "name": "Luettelo sairauksista – suomenkieliset nimet, latinalaiset nimet ja ICD-10-luokitukset",
+      "category": "health",
+      "record_count": 356,
+      "columns": [
+        "name_fi",
+        "name_latin",
+        "synonyms",
+        "icd10",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_sairauksista",
+      "updated": "2026-12",
+      "size": 60775,
+      "files": {
+        "csv": {
+          "name": "fi-sairaudet-luettelo_FI.csv",
+          "size": 20434
+        },
+        "xlsx": {
+          "name": "fi-sairaudet-luettelo_FI.xlsx",
+          "size": 21861
         }
       }
     },
