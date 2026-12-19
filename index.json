@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-19T02:16:16.097Z",
-  "total_datasets": 644,
-  "total_records": 508890,
+  "generated": "2026-12-19T02:16:27.522Z",
+  "total_datasets": 645,
+  "total_records": 508977,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -15229,6 +15229,32 @@
         "xlsx": {
           "name": "fi-yleisurheilun-suomen-ennatykset_FI.xlsx",
           "size": 15640
+        }
+      }
+    },
+    {
+      "id": "fi-avoimen-datan-palvelut",
+      "name": "Suomalaiset avoimen datan palvelut",
+      "category": "tech",
+      "record_count": 87,
+      "columns": [
+        "name",
+        "location",
+        "description",
+        "license",
+        "url"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_avoimen_datan_palveluista",
+      "updated": "2026-12",
+      "size": 21029,
+      "files": {
+        "csv": {
+          "name": "fi-avoimen-datan-palvelut_FI.csv",
+          "size": 10645
+        },
+        "xlsx": {
+          "name": "fi-avoimen-datan-palvelut_FI.xlsx",
+          "size": 11685
         }
       }
     },

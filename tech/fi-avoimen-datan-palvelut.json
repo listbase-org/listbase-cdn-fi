@@ -1,0 +1,660 @@
+{
+  "id": "fi-avoimen-datan-palvelut",
+  "name": "Suomalaiset avoimen datan palvelut",
+  "title": "Suomalaiset avoimen datan palvelut",
+  "description": "Luettelo suomalaisista valtakunnallisista ja kunnallisista avoimen datan palveluista: nimi, sijainti, kuvaus, lisenssi ja osoite.",
+  "category": "tech",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_avoimen_datan_palveluista",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_avoimen_datan_palveluista",
+  "updated": "2026-12",
+  "record_count": 87,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    },
+    {
+      "key": "license",
+      "label": "License",
+      "type": "string"
+    },
+    {
+      "key": "url",
+      "label": "Url",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Avoindata.fi",
+      "location": "valtakunnallinen",
+      "description": "Digi- ja väestötietoviraston tuottama Avoindata.fi -palvelu sisältää laajasti julkishallinnon ja muiden tahojen avointa dataa.",
+      "license": "",
+      "url": "avoindata.fi"
+    },
+    {
+      "name": "CSC – Tieteen tietotekniikan keskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "research.csc.fi/open-gis-data"
+    },
+    {
+      "name": "Digiroad",
+      "location": "valtakunnallinen",
+      "description": "Kansallinen tie- ja katuverkon tietojärjestelmä. Järjestelmästä vastaa Väylävirasto .",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Digitraffic",
+      "location": "valtakunnallinen",
+      "description": "Fintrafficin tuottama valtakunnallinen avoin tietopalvelu, joka sisältää reaaliaikaista dataa tie-, rata- ja vesiliikenteestä.",
+      "license": "CC Nimeä 4.0",
+      "url": "digitraffic.fi"
+    },
+    {
+      "name": "Eduskunta Avoin Data",
+      "location": "valtakunnallinen",
+      "description": "Eduskunnan dataportaali.",
+      "license": "",
+      "url": "https://avoindata.eduskunta.fi"
+    },
+    {
+      "name": "Fimea - Lääkealan turvallisuus- ja kehittämiskeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Fimean avointa dataa, joka sisältää muun muassa lääkevalmisteiden perusrekisterin.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Fingrid Avoin data",
+      "location": "valtakunnallinen",
+      "description": "Fingridin dataportaali",
+      "license": "",
+      "url": "data.fingrid.fi"
+    },
+    {
+      "name": "Finna API",
+      "location": "valtakunnallinen",
+      "description": "Finnan avoin rajapinta.",
+      "license": "",
+      "url": "api.finna.fi"
+    },
+    {
+      "name": "Finto API",
+      "location": "valtakunnallinen",
+      "description": "Finto avoin rajapinta.",
+      "license": "",
+      "url": "api.finto.fi"
+    },
+    {
+      "name": "Fintraffic avoin data",
+      "location": "valtakunnallinen",
+      "description": "Fintraffic tarjoaa monipuolisesti avointa dataa. Tärkeimpänä jakelukanavana toimii Digitraffic ja Finap-palvelut.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Finap",
+      "location": "valtakunnallinen",
+      "description": "Kansallinen liikkumispalveluiden tietojen avoin yhteyspiste. Sisältää tietoa muun muassa liikkumispalveluiden reitti-, aikataulu-, hinta-, saatavuus- ja esteettömyystietoja.",
+      "license": "",
+      "url": "finap.fi"
+    },
+    {
+      "name": "GTK Data",
+      "location": "valtakunnallinen",
+      "description": "Geologian tutkimuskeskusen avoimet rajapinnat.",
+      "license": "",
+      "url": "gtkdata.gtk.fi"
+    },
+    {
+      "name": "HS koronavirus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Helsingin Sanomat julkaisee Suomen koronavirustartunnat avoimena datana.",
+      "license": "",
+      "url": "w3qa5ydb4l.execute-api.eu-west-1.amazonaws.com/prod/finnishCoronaData"
+    },
+    {
+      "name": "Hämeen ammattikorkeakoulu avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "Ilmatieteen laitoksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Ilmatieteen laitoksen tuottamaa säädataa.",
+      "license": "",
+      "url": "ilmatieteenlaitos.fi/avoin-data"
+    },
+    {
+      "name": "infoFinland.fi avoin data",
+      "location": "valtakunnallinen",
+      "description": "Kaikki InfoFinland.fi -verkkosivustolla on avointa dataa.",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "Kansallisgallerian avoimet teoskokoelmat",
+      "location": "valtakunnallinen",
+      "description": "Kansallisgallerian tekijänoikeusvapaisiin teoskokoelmat, jossa tietoa ja kuvia noin 12 000 teoksesta. Teoskokoelmaan pääsy rajapinnan kautta.",
+      "license": "Public domain",
+      "url": ""
+    },
+    {
+      "name": "Kansaneläkelaitoksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Kelan avointa dataa",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Kelasto",
+      "location": "valtakunnallinen",
+      "description": "Kelastoon on koottu keskeinen tilastotieto Kelan hoitamasta sosiaaliturvasta.",
+      "license": "CC Nimeä 4.0",
+      "url": "www.kela.fi/kelasto"
+    },
+    {
+      "name": "Kirjastohakemisto",
+      "location": "valtakunnallinen",
+      "description": "Kirjastot.fi :n eli Helsingin kaupunginkirjaston tuottama rajapinta, joka sisältää tietoa Suomen kirjastoista, kuten aukioloajoista ja esittelyjä.",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "Kirjastotilastot",
+      "location": "valtakunnallinen",
+      "description": "Kirjastot.fi :n eli Helsingin kaupunginkirjaston tuottama data yleisten kirjastojen talous- ja toimintatilastoista.",
+      "license": "CC Nimeä 4.0",
+      "url": "tilastot.kirjastot.fi"
+    },
+    {
+      "name": "Lahden ammattikorkeakoulu avoin data",
+      "location": "valtakunnallinen",
+      "description": "Lahden ammattikorkeakoulun dataportaali.",
+      "license": "",
+      "url": "data.lamk.fi"
+    },
+    {
+      "name": "Lahden seudun liikenne",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Liiteri",
+      "location": "valtakunnallinen",
+      "description": "SYKE:n tuottama elinympäristön tietopalvelu Liiteri.",
+      "license": "CC Nimeä 4.0",
+      "url": "liiteri.ymparisto.fi"
+    },
+    {
+      "name": "LIPAS",
+      "location": "valtakunnallinen",
+      "description": "Jyväskylän yliopiston tuottama tietopalvelu Suomen liikuntapaikoista ja virkistyskohteista.",
+      "license": "CC Nimeä 4.0",
+      "url": "lipas.fi"
+    },
+    {
+      "name": "Luonnontieteellinen keskusmuseo avoin data",
+      "location": "valtakunnallinen",
+      "description": "Luomuksen avoin data eliöiden levinneisyydestä ja runsaudesta.",
+      "license": "Monia",
+      "url": ""
+    },
+    {
+      "name": "Luonnonvarakeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Luonnonvarakeskuksen dataportaali.",
+      "license": "CC Nimeä 4.0",
+      "url": "opendata.luke.fi"
+    },
+    {
+      "name": "Maanmittauslaitoksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Maanmittauslaitoksen tuottamaa karttadataa .",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Matkahuolto avoin data",
+      "location": "valtakunnallinen",
+      "description": "Matkahuolto tarjoaa avoimen rajapinnan kautta dataa aikatauluista sekä reittitiedoista. Lisäksi heillä on avoimet varaus- ja myyntirajapinnat.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Metropolia Ammattikorkeakoulu avoin data",
+      "location": "valtakunnallinen",
+      "description": "Metropolia Ammattikorkeakoulun dataportaali.",
+      "license": "",
+      "url": "opendata.metropolia.fi"
+    },
+    {
+      "name": "Metsäkeskuksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Metsäkeskus kerää ja jakaa tietoa Suomen metsistä . Aineisto pitää sisällään tietoa muun muassa metsien kasvupaikoista ja puustosta, erityisen tärkeistä elinympäristöistä , vesiensuojelusta sekä metsien käytöstä.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Museoviraston kulttuuriympäristön paikkatietoaineistot",
+      "location": "valtakunnallinen",
+      "description": "Museoviraston kulttuuriympäristön paikkatietoaineistoja",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Oikeusrekisterikeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "PRH avoin data",
+      "location": "valtakunnallinen",
+      "description": "Patentti- ja rekisterihallituksen dataportaali.",
+      "license": "CC Nimeä 4.0",
+      "url": "avoindata.prh.fi"
+    },
+    {
+      "name": "Suomen Pankin ja Finanssivalvonnan avoimen datan palvelu",
+      "location": "valtakunnallinen",
+      "description": "Suomen Pankin ja Finanssivalvonnan yhteinen dataportaali.",
+      "license": "",
+      "url": "portal.boffsaopendata.fi"
+    },
+    {
+      "name": "Suomen riistakeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Suomen riistakeskuksen avoin data.",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "Suomen ympäristökeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Suomen ympäristökeskuksen (SYKE) avoin data.",
+      "license": "",
+      "url": "ckan.ymparisto.fi"
+    },
+    {
+      "name": "Säteilyturvakeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "Säteilyturvakeskuksen (STUK) avoin data.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Tampereen ammattikorkeakoulun avoin data",
+      "location": "valtakunnallinen",
+      "description": "Tampereen ammattikorkeakoulun avointa dataa.",
+      "license": "",
+      "url": "avoindata.tamk.fi"
+    },
+    {
+      "name": "Tampereen korkeakouluyhteisön avoin data",
+      "location": "valtakunnallinen",
+      "description": "Tampereen yliopiston ja Tampereen ammattikorkeakoulun yhteinen dataportaali.",
+      "license": "",
+      "url": "avoindata.tuni.fi"
+    },
+    {
+      "name": "Tampereen seudun joukkoliikenne avoin data",
+      "location": "valtakunnallinen",
+      "description": "Tampereen seudun joukkoliikenteen avointa dataa muun muassa reiteistä, pysäkeistä ja aikatauluista.",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "Terveyden ja hyvinvoinnin laitoksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "thl.fi/fi/tilastot-ja-data/aineistot-ja-palvelut/avoin-data"
+    },
+    {
+      "name": "Tilastokeskuksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "CC Nimeä 4.0",
+      "url": "stat.fi/org/avoindata/index.html"
+    },
+    {
+      "name": "Liikenne- ja viestintävirasto avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "traficom.fi/fi/ajankohtaista/avoin-data"
+    },
+    {
+      "name": "THL - Terveyden ja hyvinvoinnin laitos avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "thl.fi/fi/tilastot-ja-data/aineistot-ja-palvelut/avoin-data"
+    },
+    {
+      "name": "Tilastokeskus avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "www.stat.fi/org/avoindata/index.html"
+    },
+    {
+      "name": "Tukes avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "tukes.fi/tietoa-tukesista/avoin-data"
+    },
+    {
+      "name": "Turun seudun joukkoliikenne avoin data",
+      "location": "valtakunnallinen",
+      "description": "Turun seudun joukkoliikenteen liikennöinti- ja aikatauludataa.",
+      "license": "CC Nimeä 4.0",
+      "url": "data.foli.fi"
+    },
+    {
+      "name": "Turun yliopiston Saaristomeren tutkimuslaitoksen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Kaikki Turun yliopiston Saaristomeren tutkimuslaitoksen verkkosivustolla oleva data on avointa. Mainittava on Poijun merisääasema.",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Työelämätieto",
+      "location": "valtakunnallinen",
+      "description": "Työterveyslaitoksen Työelämätieto-dataportaali.",
+      "license": "",
+      "url": "www.tyoelamatieto.fi"
+    },
+    {
+      "name": "Työterveyslaitos avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "www.ttl.fi/tutkimus/avoin-data"
+    },
+    {
+      "name": "Uljas API",
+      "location": "valtakunnallinen",
+      "description": "Tullin dataa ulkomaankaupasta.",
+      "license": "",
+      "url": "tulli.fi/tilastot/uljas-api"
+    },
+    {
+      "name": "UTU Geospatial data service",
+      "location": "valtakunnallinen",
+      "description": "Turun yliopiston tuottamaa karttadataa.",
+      "license": "",
+      "url": "geonode.utu.fi"
+    },
+    {
+      "name": "Vaalien tieto- ja tulospalvelu",
+      "location": "valtakunnallinen",
+      "description": "Oikeusministeriön tarjoama Vaalien tieto- ja tulospalvelu.",
+      "license": "",
+      "url": "tulospalvelu.vaalit.fi"
+    },
+    {
+      "name": "Valtiokonttori",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "www.valtiokonttori.fi/palvelu/kuntatalouden-tietopalvelu"
+    },
+    {
+      "name": "Valtiovarainministeriö avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "vm.fi/avoin-tieto"
+    },
+    {
+      "name": "Valviran avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "www.valvira.fi/valvira/avoin-data"
+    },
+    {
+      "name": "Verohallinnon avoin data",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "vero.fi/tietoa-verohallinnosta/tilastot/avoin_dat"
+    },
+    {
+      "name": "Vipunen",
+      "location": "valtakunnallinen",
+      "description": "Vipunen on opetushallinnon tilastopalvelu, jonka sisällöstä vastaavat yhdessä opetus- ja kulttuuriministeriö ja Opetushallitus .",
+      "license": "",
+      "url": "vipunen.fi"
+    },
+    {
+      "name": "Väyläviraston avoin data",
+      "location": "valtakunnallinen",
+      "description": "Väylävirasto tarjoaa monipuolisesti avointa dataa, kuten aiemmin mainittu Digiroad .",
+      "license": "CC Nimeä 4.0",
+      "url": ""
+    },
+    {
+      "name": "Ylen avoin data",
+      "location": "valtakunnallinen",
+      "description": "Yleisradion tuottamaa avointa dataa.",
+      "license": "",
+      "url": ""
+    },
+    {
+      "name": "YTJ - Yritys- ja yhteisötietojärjestelmä",
+      "location": "valtakunnallinen",
+      "description": "",
+      "license": "",
+      "url": "www.ytj.fi/index/avoindata.html"
+    },
+    {
+      "name": "Espoo",
+      "location": "Espoo",
+      "description": "",
+      "license": "",
+      "url": "espoo.fi/fi-FI/Asioi_verkossa/Muut_palvelut/Avoin_data/Avoin_data(6369)"
+    },
+    {
+      "name": "Helsinki",
+      "location": "Helsinki",
+      "description": "",
+      "license": "",
+      "url": "hel.fi/helsinki/fi/kaupunki-ja-hallinto/tietoa-helsingista/avoin-tieto"
+    },
+    {
+      "name": "Helsingin avoimia paikkatietoja",
+      "location": "Helsinki",
+      "description": "",
+      "license": "",
+      "url": "hel.fi/helsinki/fi/kartat-ja-liikenne/kartat-ja-paikkatieto/Paikkatiedot+ja+-aineistot/avoimet+paikkatiedot"
+    },
+    {
+      "name": "Helsingin seudun liikenteen avoin data",
+      "location": "Helsinki",
+      "description": "",
+      "license": "CC Nimeä 4.0",
+      "url": "hsl.fi/hsl/avoin-data"
+    },
+    {
+      "name": "Helsingin seudun ympäristöpalvelut avoin data",
+      "location": "Helsinki",
+      "description": "",
+      "license": "",
+      "url": "www.hsy.fi/avoindata"
+    },
+    {
+      "name": "Hämeenlinna",
+      "location": "Hämeenlinna",
+      "description": "",
+      "license": "",
+      "url": "hameenlinna.fi/hallinto-ja-talous/talous-ja-hankinnat/avoin-data"
+    },
+    {
+      "name": "Joensuu",
+      "location": "Joensuu",
+      "description": "",
+      "license": "",
+      "url": "opendata.joensuu.fi"
+    },
+    {
+      "name": "Jyväskylä",
+      "location": "Jyväskylä",
+      "description": "",
+      "license": "",
+      "url": "data.jyvaskyla.fi"
+    },
+    {
+      "name": "Kajaani",
+      "location": "Kajaani",
+      "description": "",
+      "license": "",
+      "url": "kajaani.fi/fi/avoindata"
+    },
+    {
+      "name": "Kauniainen",
+      "location": "Kauniainen",
+      "description": "",
+      "license": "",
+      "url": "kauniainen.fi/kaupunki_ja_paatoksenteko/tietoa_kaupungista/avoin_data"
+    },
+    {
+      "name": "Kouvola",
+      "location": "Kouvola",
+      "description": "",
+      "license": "CC Nimeä 4.0",
+      "url": "kouvola.fi/kouvolankaupunki/kouvola-tietoa/avoin-data"
+    },
+    {
+      "name": "Kuopio",
+      "location": "Kuopio",
+      "description": "",
+      "license": "",
+      "url": "kuopio.fi/avoin-data"
+    },
+    {
+      "name": "Lahti",
+      "location": "Lahti",
+      "description": "",
+      "license": "",
+      "url": "lahti.fi/kaupunki-ja-paatoksenteko/strategia-ja-kehittaminen/avoin-data%20https://lahti.fi/kaupunki-ja-paatoksenteko/strategia-ja-kehittaminen/avoin-data"
+    },
+    {
+      "name": "Lappeenranta",
+      "location": "Lappeenranta",
+      "description": "",
+      "license": "",
+      "url": "lappeenranta.fi/fi/Palvelut/Paatoksenteko-ja-talous/Kaupunkitutkimus/Avoin-data"
+    },
+    {
+      "name": "Lieto",
+      "location": "Lieto",
+      "description": "",
+      "license": "",
+      "url": "lieto.fi/fi-FI/LietoInfo/Avoin_data"
+    },
+    {
+      "name": "Lounaistieto",
+      "location": "Varsinais-Suomi",
+      "description": "Varsinais-Suomen liiton dataportaali",
+      "license": "",
+      "url": "data.lounaistieto.fi"
+    },
+    {
+      "name": "Oulu",
+      "location": "Oulu",
+      "description": "",
+      "license": "",
+      "url": "ouka.fi/oulu/oulu-tietoa/avoin-data"
+    },
+    {
+      "name": "Oulun dataportaali",
+      "location": "Oulu",
+      "description": "",
+      "license": "CC Nimeä 4.0",
+      "url": "data.ouka.fi"
+    },
+    {
+      "name": "Pori",
+      "location": "Pori",
+      "description": "",
+      "license": "",
+      "url": "pori.fi/pori-tieto/avoin-data"
+    },
+    {
+      "name": "Helsinki Region Infoshare",
+      "location": "Pääkaupunkiseutu",
+      "description": "Pääkaupunkiseudun (Helsinki, Espoo, Vantaa ja Kauniainen) -palvelu",
+      "license": "",
+      "url": "hri.fi"
+    },
+    {
+      "name": "Avoin Satakunta",
+      "location": "Satakunnan maakunta",
+      "description": "",
+      "license": "",
+      "url": "www.avoinsatakunta.fi"
+    },
+    {
+      "name": "Tampere",
+      "location": "Tampere",
+      "description": "",
+      "license": "",
+      "url": "data.tampere.fi"
+    },
+    {
+      "name": "Turku",
+      "location": "Turku",
+      "description": "",
+      "license": "",
+      "url": "turku.fi/avoindata"
+    },
+    {
+      "name": "Uudenmaan liiton paikkatietoaineistot",
+      "location": "Uudenmaan liiton paikkatietoaineistot",
+      "description": "",
+      "license": "",
+      "url": "www.uudenmaanliitto.fi/tietopalvelut/kaavakartat_ja_paikkatieto/lataamo_ja_rajapintapalvelut"
+    },
+    {
+      "name": "Vantaa",
+      "location": "Vantaa",
+      "description": "",
+      "license": "",
+      "url": "vantaa.fi/hallinto_ja_talous/tietoa_vantaasta/avoin_data"
+    }
+  ],
+  "meta": {
+    "title": "Suomalaiset avoimen datan palvelut - Free Download",
+    "description": "Luettelo suomalaisista valtakunnallisista ja kunnallisista avoimen datan palveluista: nimi, sijainti, kuvaus, lisenssi ja osoite. Contains 87 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Suomalaiset avoimen datan palvelut | ListBase",
+    "seo_description": "Download Suomalaiset avoimen datan palvelut — 87 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 87 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_avoimen_datan_palveluista"
+    ]
+  }
+}
