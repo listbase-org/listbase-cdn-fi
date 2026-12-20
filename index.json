@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-20T02:17:49.544Z",
-  "total_datasets": 648,
-  "total_records": 509058,
+  "generated": "2026-12-20T02:18:26.708Z",
+  "total_datasets": 649,
+  "total_records": 509092,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -10306,6 +10306,29 @@
         "xlsx": {
           "name": "fi-spotify-kuunnelluimmat-suomenkieliset-kappaleet_FI.xlsx",
           "size": 7695
+        }
+      }
+    },
+    {
+      "id": "fi-suomalaiset-kansanmusiikkitapahtumat",
+      "name": "Suomalaiset kansanmusiikkitapahtumat",
+      "category": "music",
+      "record_count": 34,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_kansanmusiikkitapahtumista",
+      "updated": "2026-12",
+      "size": 5364,
+      "files": {
+        "csv": {
+          "name": "fi-suomalaiset-kansanmusiikkitapahtumat_FI.csv",
+          "size": 2243
+        },
+        "xlsx": {
+          "name": "fi-suomalaiset-kansanmusiikkitapahtumat_FI.xlsx",
+          "size": 7986
         }
       }
     },
