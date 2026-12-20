@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-20T02:17:37.963Z",
-  "total_datasets": 647,
-  "total_records": 509023,
+  "generated": "2026-12-20T02:17:49.544Z",
+  "total_datasets": 648,
+  "total_records": 509058,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -19377,6 +19377,32 @@
         "xlsx": {
           "name": "fi-mittayksikot_FI.xlsx",
           "size": 16818
+        }
+      }
+    },
+    {
+      "id": "fi-sahkoopin-suureet-ja-yksikot",
+      "name": "Sähköopin suureet ja yksiköt",
+      "category": "units",
+      "record_count": 35,
+      "columns": [
+        "quantity",
+        "quantity_symbol",
+        "unit",
+        "unit_symbol",
+        "note"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_s%C3%A4hk%C3%B6opin_suureista_ja_yksik%C3%B6ist%C3%A4",
+      "updated": "2026-12",
+      "size": 8141,
+      "files": {
+        "csv": {
+          "name": "fi-sahkoopin-suureet-ja-yksikot_FI.csv",
+          "size": 2663
+        },
+        "xlsx": {
+          "name": "fi-sahkoopin-suureet-ja-yksikot_FI.xlsx",
+          "size": 8546
         }
       }
     },

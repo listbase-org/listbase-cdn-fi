@@ -1,0 +1,296 @@
+{
+  "id": "fi-sahkoopin-suureet-ja-yksikot",
+  "name": "Sähköopin suureet ja yksiköt",
+  "title": "Sähköopin suureet ja yksiköt",
+  "description": "Luettelo sähköopin suureista, niiden tunnuksista sekä yksiköistä ja yksiköiden tunnuksista.",
+  "category": "units",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_s%C3%A4hk%C3%B6opin_suureista_ja_yksik%C3%B6ist%C3%A4",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_s%C3%A4hk%C3%B6opin_suureista_ja_yksik%C3%B6ist%C3%A4",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "quantity",
+      "label": "Quantity",
+      "type": "string"
+    },
+    {
+      "key": "quantity_symbol",
+      "label": "Quantity Symbol",
+      "type": "string"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "type": "string"
+    },
+    {
+      "key": "unit_symbol",
+      "label": "Unit Symbol",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "quantity": "sähkövirta",
+      "quantity_symbol": "I",
+      "unit": "ampeeri",
+      "unit_symbol": "A",
+      "note": "Ampeeri on perusyksikkö, joka on määritelty antamalla alkeisvaraukselle kiinteä lukuarvo 1,602 176 634 · 10 −19 kun yksikkönä on C , joka on yhtä kuin As, missä sekunti on määritelty Δt Cs :n avulla."
+    },
+    {
+      "quantity": "jännite",
+      "quantity_symbol": "U",
+      "unit": "voltti",
+      "unit_symbol": "V",
+      "note": "kg·m² / (s³ A) (= W/A = J/C)"
+    },
+    {
+      "quantity": "sähköinen potentiaali",
+      "quantity_symbol": "V",
+      "unit": "voltti",
+      "unit_symbol": "V",
+      "note": "kg·m² / (s³ A) (= W/A = J/C)"
+    },
+    {
+      "quantity": "sähkömotorinen voima",
+      "quantity_symbol": "E",
+      "unit": "voltti",
+      "unit_symbol": "V",
+      "note": "kg·m² / (s³ A) (= W/A = J/C)"
+    },
+    {
+      "quantity": "resistanssi , sähköinen vastus",
+      "quantity_symbol": "R",
+      "unit": "ohmi",
+      "unit_symbol": "Ω",
+      "note": "kg·m² / (s³·A²) (=V/A)"
+    },
+    {
+      "quantity": "reaktanssi",
+      "quantity_symbol": "X",
+      "unit": "ohmi",
+      "unit_symbol": "Ω",
+      "note": "kg·m² / (s³·A²) (=V/A)"
+    },
+    {
+      "quantity": "impedanssi",
+      "quantity_symbol": "Z",
+      "unit": "ohmi",
+      "unit_symbol": "Ω",
+      "note": "kg·m² / (s³·A²) (=V/A)"
+    },
+    {
+      "quantity": "konduktanssi (”sähkönjohtavuus”)",
+      "quantity_symbol": "G",
+      "unit": "siemens",
+      "unit_symbol": "S",
+      "note": "s³·A² / (kg·m²) (= 1/Ω = A/V)"
+    },
+    {
+      "quantity": "transkonduktanssi",
+      "quantity_symbol": "g m",
+      "unit": "siemens",
+      "unit_symbol": "S",
+      "note": "s³·A² / (kg·m²) (= 1/Ω = A/V)"
+    },
+    {
+      "quantity": "suskeptanssi",
+      "quantity_symbol": "B",
+      "unit": "siemens",
+      "unit_symbol": "S",
+      "note": "s³·A² / (kg·m²) (= 1/Ω = A/V)"
+    },
+    {
+      "quantity": "admittanssi",
+      "quantity_symbol": "Y",
+      "unit": "siemens",
+      "unit_symbol": "S",
+      "note": "s³·A² / (kg·m²) (= 1/Ω = A/V)"
+    },
+    {
+      "quantity": "sähkövaraus",
+      "quantity_symbol": "Q",
+      "unit": "coulombi",
+      "unit_symbol": "C",
+      "note": "A·s"
+    },
+    {
+      "quantity": "sähkövuo",
+      "quantity_symbol": "Ψ",
+      "unit": "coulombi",
+      "unit_symbol": "C",
+      "note": "A·s"
+    },
+    {
+      "quantity": "kapasitanssi",
+      "quantity_symbol": "C",
+      "unit": "faradi",
+      "unit_symbol": "F",
+      "note": "s 4 A² / (kg m²) (= A·s/V)"
+    },
+    {
+      "quantity": "magneettivuo , käämivuo",
+      "quantity_symbol": "Φ",
+      "unit": "weber",
+      "unit_symbol": "Wb",
+      "note": "kg·m² / (s²·A) (= V·s)"
+    },
+    {
+      "quantity": "magneettisen navan voimakkuus",
+      "quantity_symbol": "p",
+      "unit": "weber",
+      "unit_symbol": "Wb",
+      "note": "kg·m² / (s²·A) (= V·s)"
+    },
+    {
+      "quantity": "induktanssi",
+      "quantity_symbol": "L",
+      "unit": "henry",
+      "unit_symbol": "H",
+      "note": "kg·m² / (s²·A²) (= V·s/A)"
+    },
+    {
+      "quantity": "keskinäisinduktanssi",
+      "quantity_symbol": "M",
+      "unit": "henry",
+      "unit_symbol": "H",
+      "note": "kg·m² / (s²·A²) (= V·s/A)"
+    },
+    {
+      "quantity": "permeanssi",
+      "quantity_symbol": "Λ",
+      "unit": "henry",
+      "unit_symbol": "H",
+      "note": "kg·m² / (s²·A²) (= V·s/A)"
+    },
+    {
+      "quantity": "magneettivuon tiheys",
+      "quantity_symbol": "B",
+      "unit": "tesla",
+      "unit_symbol": "T",
+      "note": "kg / (s²·A) (= Wb/m² = V·s/m²)"
+    },
+    {
+      "quantity": "sähkövuon tiheys",
+      "quantity_symbol": "D",
+      "unit": "coulombi neliömetriä kohti",
+      "unit_symbol": "C / m²",
+      "note": "A·s / m²"
+    },
+    {
+      "quantity": "sähkövaraustiheys",
+      "quantity_symbol": "ρ",
+      "unit": "coulombi kuutiometriä kohti",
+      "unit_symbol": "C / m³",
+      "note": "A·s / m³"
+    },
+    {
+      "quantity": "ominaisvastus eli resistiivisyys",
+      "quantity_symbol": "ρ",
+      "unit": "ohmimetri",
+      "unit_symbol": "Ωm",
+      "note": "kg·m³ / (s³·A²)"
+    },
+    {
+      "quantity": "konduktiivisuus eli sähkönjohtavuus",
+      "quantity_symbol": "σ",
+      "unit": "",
+      "unit_symbol": "S/m",
+      "note": "s³·A² / (kg·m³) = 1/(Ωm)"
+    },
+    {
+      "quantity": "reluktanssi , magneettivastus",
+      "quantity_symbol": "R m",
+      "unit": "",
+      "unit_symbol": "1/H",
+      "note": "s²·A² / (kg·m²) = A/(V·s)"
+    },
+    {
+      "quantity": "permittiivisyys",
+      "quantity_symbol": "ε",
+      "unit": "",
+      "unit_symbol": "F/m",
+      "note": "A·s/(V·m) = C²/(N·m²)"
+    },
+    {
+      "quantity": "permeabiliteetti",
+      "quantity_symbol": "μ",
+      "unit": "",
+      "unit_symbol": "H/m",
+      "note": "V·s/(A·m) = T·m/A"
+    },
+    {
+      "quantity": "sähkökentän voimakkuus",
+      "quantity_symbol": "E",
+      "unit": "voltti metriä kohti",
+      "unit_symbol": "V/m",
+      "note": "kg·m / (s³·A)"
+    },
+    {
+      "quantity": "magneettikentän voimakkuus , magnetoituma",
+      "quantity_symbol": "H",
+      "unit": "ampeeri metriä kohti",
+      "unit_symbol": "A/m",
+      "note": ""
+    },
+    {
+      "quantity": "sähkövirran tiheys",
+      "quantity_symbol": "J",
+      "unit": "ampeeri neliömetriä kohti",
+      "unit_symbol": "A/m²",
+      "note": ""
+    },
+    {
+      "quantity": "magneettinen momentti",
+      "quantity_symbol": "μ, m",
+      "unit": "ampeerineliömetri",
+      "unit_symbol": "A·m²",
+      "note": "J/T"
+    },
+    {
+      "quantity": "sähköenergia",
+      "quantity_symbol": "E , W",
+      "unit": "kilowattitunti",
+      "unit_symbol": "kWh",
+      "note": "3,6 M J"
+    },
+    {
+      "quantity": "sähkövaraus",
+      "quantity_symbol": "Q",
+      "unit": "ampeeritunti",
+      "unit_symbol": "Ah",
+      "note": "3 600 As = 3 600 C"
+    },
+    {
+      "quantity": "loisteho",
+      "quantity_symbol": "Q",
+      "unit": "vari",
+      "unit_symbol": "var",
+      "note": "(V·A, ei W!)"
+    },
+    {
+      "quantity": "näennäisteho",
+      "quantity_symbol": "S",
+      "unit": "volttiampeeri",
+      "unit_symbol": "VA",
+      "note": "(V·A, ei W!)"
+    }
+  ],
+  "meta": {
+    "title": "Sähköopin suureet ja yksiköt - Free Download",
+    "description": "Luettelo sähköopin suureista, niiden tunnuksista sekä yksiköistä ja yksiköiden tunnuksista. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sähköopin suureet ja yksiköt | ListBase",
+    "seo_description": "Download Sähköopin suureet ja yksiköt — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_s%C3%A4hk%C3%B6opin_suureista_ja_yksik%C3%B6ist%C3%A4"
+    ]
+  }
+}
