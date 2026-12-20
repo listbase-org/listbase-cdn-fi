@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-19T02:16:37.856Z",
-  "total_datasets": 646,
-  "total_records": 509007,
+  "generated": "2026-12-20T02:17:37.963Z",
+  "total_datasets": 647,
+  "total_records": 509023,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 7
+      "dataset_count": 8
     }
   ],
   "datasets": [
@@ -19296,6 +19296,32 @@
         "xlsx": {
           "name": "fi-uusimaa-unlocode_FI.xlsx",
           "size": 20001
+        }
+      }
+    },
+    {
+      "id": "fi-akustiikan-suureet-ja-yksikot",
+      "name": "Akustiikan suureet ja yksiköt",
+      "category": "units",
+      "record_count": 16,
+      "columns": [
+        "quantity",
+        "quantity_symbol",
+        "unit",
+        "unit_symbol",
+        "note"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_akustiikan_suureista_ja_yksik%C3%B6ist%C3%A4",
+      "updated": "2026-12",
+      "size": 5834,
+      "files": {
+        "csv": {
+          "name": "fi-akustiikan-suureet-ja-yksikot_FI.csv",
+          "size": 2424
+        },
+        "xlsx": {
+          "name": "fi-akustiikan-suureet-ja-yksikot_FI.xlsx",
+          "size": 7959
         }
       }
     },

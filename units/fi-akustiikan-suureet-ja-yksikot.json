@@ -1,0 +1,163 @@
+{
+  "id": "fi-akustiikan-suureet-ja-yksikot",
+  "name": "Akustiikan suureet ja yksiköt",
+  "title": "Akustiikan suureet ja yksiköt",
+  "description": "Luettelo akustiikan suureista, niiden tunnuksista sekä yksiköistä, yksiköiden tunnuksista ja määritelmistä.",
+  "category": "units",
+  "source": "https://fi.wikipedia.org/wiki/Luettelo_akustiikan_suureista_ja_yksik%C3%B6ist%C3%A4",
+  "source_url": "https://fi.wikipedia.org/wiki/Luettelo_akustiikan_suureista_ja_yksik%C3%B6ist%C3%A4",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "quantity",
+      "label": "Quantity",
+      "type": "string"
+    },
+    {
+      "key": "quantity_symbol",
+      "label": "Quantity Symbol",
+      "type": "string"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "type": "string"
+    },
+    {
+      "key": "unit_symbol",
+      "label": "Unit Symbol",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "quantity": "äänenpaine , äänipaine (sound pressure )",
+      "quantity_symbol": "p",
+      "unit": "pascal",
+      "unit_symbol": "Pa",
+      "note": "kuten paine yleensä / Pa"
+    },
+    {
+      "quantity": "äänenpainetaso , äänipainetaso (sound pressure level )",
+      "quantity_symbol": "L P",
+      "unit": "desibeli",
+      "unit_symbol": "dB",
+      "note": "vertailutaso p 0 = 20 μPa, kymmenkertaista painetta vastaa 20 dB suurempi painetason arvo"
+    },
+    {
+      "quantity": "äänitaso , melutaso (sound level)",
+      "quantity_symbol": "",
+      "unit": "desibeli",
+      "unit_symbol": "dB",
+      "note": "vertailutaso p0 = 20 μPa 1 kHz taajuudella, kymmenkertaista painetta vastaa 20 dB suurempi tason arvo (taajuuspainotettu äänenpainetaso)"
+    },
+    {
+      "quantity": "ääniteho",
+      "quantity_symbol": "P",
+      "unit": "watti",
+      "unit_symbol": "W",
+      "note": "äänilähteen teho ääniaalloissa / W"
+    },
+    {
+      "quantity": "äänitehotaso , äänen tehotaso",
+      "quantity_symbol": "L W",
+      "unit": "desibeli",
+      "unit_symbol": "dB",
+      "note": "vertailutaso P 0 = 1 pW; kymmenkertaista tehoa vastaa 10 dB suurempi tehotason arvo"
+    },
+    {
+      "quantity": "äänen intensiteetti (sound intensity )",
+      "quantity_symbol": "I",
+      "unit": "wattia neliömetriä kohden",
+      "unit_symbol": "W/m²",
+      "note": "ääniaalloissa kulkeva teho pinta-alaa kohti / W/m²"
+    },
+    {
+      "quantity": "äänen intensiteettitaso (sound intensity level )",
+      "quantity_symbol": "L I",
+      "unit": "desibeli",
+      "unit_symbol": "dB",
+      "note": "vertailutaso I 0 = 10 -12 W/m², kymmenkertaista intensiteettiä vastaa 10 dB suurempi intensiteettitason arvo"
+    },
+    {
+      "quantity": "jälkikaiunta-aika (reverberation time)",
+      "quantity_symbol": "T , T 60",
+      "unit": "sekunti",
+      "unit_symbol": "s",
+      "note": "aika jona äänenvoimakkuus laskee 60 dB äänilähteen sulkemisesta"
+    },
+    {
+      "quantity": "äänekkyys , kuuluvuus (loudness )",
+      "quantity_symbol": "N",
+      "unit": "soni eli sooni ( engl. sone < lat. sonus )",
+      "unit_symbol": "soni",
+      "note": "Lineaarinen asteikko, jossa 1 soni = 40 fonia 1 kHz:n taajuudella ( äänenpainetaso 40 dB 1 kHz:n taajuudella). Muiden taajuuksien korjaus vakioäänekkyyskäyrästön avulla."
+    },
+    {
+      "quantity": "äänekkyystaso , kuuluvuustaso (loudness level )",
+      "quantity_symbol": "L N , L L",
+      "unit": "foni eli fooni ( engl. phon < kreik. fōnē )",
+      "unit_symbol": "foni",
+      "note": "Logaritminen asteikko, jossa lukuarvo sama kuin äänenpainetaso desibeleissä 1 kHz:n taajuudella. Muiden taajuuksien korjaus vakioäänekkyyskäyrästön avulla."
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "hertsi-asteikko",
+      "unit_symbol": "Hz",
+      "note": ""
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "puolisävel-asteikko .",
+      "unit_symbol": "st",
+      "note": "Asteikko, jossa hertsitaajuuksien kaksinkertaistuminen kasvattaa puolisävelarvoja määrällä 12 ja hertsitaajuuksien puolittuminen pienentaa puolisävelarvoja määrällä 12. Puolisävel-asteikko on tasavälinen mitta-asteikko."
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "koenig-asteikko",
+      "unit_symbol": "",
+      "note": ""
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "mel-asteikko , meli-asteikko",
+      "unit_symbol": "mel",
+      "note": "Mel-asteikko on tasavälinen mitta-asteikko."
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "Bark-asteikko",
+      "unit_symbol": "Bark",
+      "note": "Bark-asteikko on tasavälinen mitta-asteikko."
+    },
+    {
+      "quantity": "äänenkorkeus",
+      "quantity_symbol": "",
+      "unit": "ERB-asteikko",
+      "unit_symbol": "ERB",
+      "note": "ERB-asteikko on tasavälinen mitta-asteikko."
+    }
+  ],
+  "meta": {
+    "title": "Akustiikan suureet ja yksiköt - Free Download",
+    "description": "Luettelo akustiikan suureista, niiden tunnuksista sekä yksiköistä, yksiköiden tunnuksista ja määritelmistä. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Akustiikan suureet ja yksiköt | ListBase",
+    "seo_description": "Download Akustiikan suureet ja yksiköt — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fi.wikipedia.org/wiki/Luettelo_akustiikan_suureista_ja_yksik%C3%B6ist%C3%A4"
+    ]
+  }
+}
