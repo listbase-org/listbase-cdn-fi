@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-20T02:18:26.708Z",
-  "total_datasets": 649,
-  "total_records": 509092,
+  "generated": "2026-12-21T02:19:34.522Z",
+  "total_datasets": 650,
+  "total_records": 509104,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -15738,6 +15738,30 @@
         "xlsx": {
           "name": "fi-kesaajan-alkamis-ja-paattymispaivat_FI.xlsx",
           "size": 7239
+        }
+      }
+    },
+    {
+      "id": "fi-kuukaudet-ja-paivat",
+      "name": "Kuukaudet ja niiden päivien lukumäärät",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "order",
+        "month",
+        "days"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2243,
+      "files": {
+        "csv": {
+          "name": "fi-kuukaudet-ja-paivat_FI.csv",
+          "size": 268
+        },
+        "xlsx": {
+          "name": "fi-kuukaudet-ja-paivat_FI.xlsx",
+          "size": 6951
         }
       }
     },
