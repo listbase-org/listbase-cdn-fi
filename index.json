@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-21T02:19:34.522Z",
-  "total_datasets": 650,
-  "total_records": 509104,
+  "generated": "2026-12-21T02:19:43.402Z",
+  "total_datasets": 651,
+  "total_records": 509207,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -9811,6 +9811,29 @@
         "xlsx": {
           "name": "fi-venalaiset-lainasanat_FI.xlsx",
           "size": 15309
+        }
+      }
+    },
+    {
+      "id": "fi-ikarajat-laissa",
+      "name": "Laissa määrätyt ikärajat Suomessa",
+      "category": "law",
+      "record_count": 103,
+      "columns": [
+        "age",
+        "right_or_obligation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 19833,
+      "files": {
+        "csv": {
+          "name": "fi-ikarajat-laissa_FI.csv",
+          "size": 12829
+        },
+        "xlsx": {
+          "name": "fi-ikarajat-laissa_FI.xlsx",
+          "size": 11851
         }
       }
     },
