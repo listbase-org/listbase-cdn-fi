@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-22T02:13:39.528Z",
-  "total_datasets": 653,
-  "total_records": 509357,
+  "generated": "2026-12-22T02:13:43.333Z",
+  "total_datasets": 654,
+  "total_records": 509441,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2893,6 +2893,32 @@
         "xlsx": {
           "name": "fi-kasvihuonekaasupaastot-sektoreittain-1990-2025_FI.xlsx",
           "size": 9619
+        }
+      }
+    },
+    {
+      "id": "fi-luettelo-suomen-nisakkaista",
+      "name": "Luettelo Suomen nisäkkäistä",
+      "category": "environment",
+      "record_count": 84,
+      "columns": [
+        "finnish_name",
+        "scientific_name",
+        "family",
+        "order",
+        "note"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_nis%C3%A4kk%C3%A4ist%C3%A4",
+      "updated": "2026-12",
+      "size": 18340,
+      "files": {
+        "csv": {
+          "name": "fi-luettelo-suomen-nisakkaista_FI.csv",
+          "size": 7535
+        },
+        "xlsx": {
+          "name": "fi-luettelo-suomen-nisakkaista_FI.xlsx",
+          "size": 10366
         }
       }
     },
