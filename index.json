@@ -1,12 +1,12 @@
 {
   "lang": "fi",
-  "generated": "2026-12-21T02:19:52.056Z",
-  "total_datasets": 652,
-  "total_records": 509246,
+  "generated": "2026-12-22T02:13:39.528Z",
+  "total_datasets": 653,
+  "total_records": 509357,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -190,6 +190,32 @@
         "xlsx": {
           "name": "fi-kotielainten-lukumaara-1920-alkaen_FI.xlsx",
           "size": 19123
+        }
+      }
+    },
+    {
+      "id": "fi-luettelo-suomen-kaloista",
+      "name": "Luettelo Suomen kaloista",
+      "category": "agriculture",
+      "record_count": 111,
+      "columns": [
+        "finnish_name",
+        "scientific_name",
+        "family",
+        "class_or_order",
+        "note"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_kaloista",
+      "updated": "2026-12",
+      "size": 25573,
+      "files": {
+        "csv": {
+          "name": "fi-luettelo-suomen-kaloista_FI.csv",
+          "size": 10844
+        },
+        "xlsx": {
+          "name": "fi-luettelo-suomen-kaloista_FI.xlsx",
+          "size": 11560
         }
       }
     },
