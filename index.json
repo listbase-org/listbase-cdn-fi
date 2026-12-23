@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-22T02:13:43.333Z",
-  "total_datasets": 654,
-  "total_records": 509441,
+  "generated": "2026-12-23T02:27:57.615Z",
+  "total_datasets": 655,
+  "total_records": 509723,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -9527,6 +9527,32 @@
         "xlsx": {
           "name": "fi-sisallissodan-taistelut_FI.xlsx",
           "size": 34374
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-aatelissuvut",
+      "name": "Suomen aatelissuvut",
+      "category": "history",
+      "record_count": 282,
+      "columns": [
+        "Nimi",
+        "Numero",
+        "Aateloitu/naturalisoitu vuonna",
+        "Sammunut mieslinjalla vuonna",
+        "Sammunut kokonaan vuonna"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 56455,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-aatelissuvut_FI.csv",
+          "size": 10192
+        },
+        "xlsx": {
+          "name": "fi-suomen-aatelissuvut_FI.xlsx",
+          "size": 16843
         }
       }
     },
