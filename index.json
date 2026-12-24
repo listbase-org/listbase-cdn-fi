@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-24T02:25:03.163Z",
-  "total_datasets": 658,
-  "total_records": 510966,
+  "generated": "2026-12-24T02:25:13.495Z",
+  "total_datasets": 659,
+  "total_records": 511285,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -9806,6 +9806,32 @@
         "xlsx": {
           "name": "fi-saamelaisperaiset-paikannimet_FI.xlsx",
           "size": 18125
+        }
+      }
+    },
+    {
+      "id": "fi-suomalaistetut-sukunimet",
+      "name": "Suomalaistetut sukunimet",
+      "category": "language",
+      "record_count": 319,
+      "columns": [
+        "finnish_name",
+        "previous_name",
+        "known_name_changer",
+        "year_changed",
+        "name_type"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaistetuista_sukunimistä",
+      "updated": "2026-12",
+      "size": 67660,
+      "files": {
+        "csv": {
+          "name": "fi-suomalaistetut-sukunimet_FI.csv",
+          "size": 24207
+        },
+        "xlsx": {
+          "name": "fi-suomalaistetut-sukunimet_FI.xlsx",
+          "size": 19699
         }
       }
     },
