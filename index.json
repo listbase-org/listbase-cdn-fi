@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-23T02:28:16.341Z",
-  "total_datasets": 657,
-  "total_records": 510025,
+  "generated": "2026-12-24T02:25:03.163Z",
+  "total_datasets": 658,
+  "total_records": 510966,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -15961,6 +15961,30 @@
         "xlsx": {
           "name": "fi-liputuspaivat_FI.xlsx",
           "size": 8700
+        }
+      }
+    },
+    {
+      "id": "fi-nimipaivakalenterin-nimet",
+      "name": "Suomalaisen nimipäiväkalenterin naisten ja miesten nimet",
+      "category": "time",
+      "record_count": 941,
+      "columns": [
+        "name",
+        "gender",
+        "initial"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisen_nimipäiväkalenterin_naisten_nimistä",
+      "updated": "2026-12",
+      "size": 80068,
+      "files": {
+        "csv": {
+          "name": "fi-nimipaivakalenterin-nimet_FI.csv",
+          "size": 20046
+        },
+        "xlsx": {
+          "name": "fi-nimipaivakalenterin-nimet_FI.xlsx",
+          "size": 23147
         }
       }
     },
