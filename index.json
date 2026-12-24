@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-24T02:25:13.495Z",
-  "total_datasets": 659,
-  "total_records": 511285,
+  "generated": "2026-12-24T02:25:22.007Z",
+  "total_datasets": 660,
+  "total_records": 511322,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -9701,6 +9701,30 @@
         "xlsx": {
           "name": "fi-kielet_FI.xlsx",
           "size": 23715
+        }
+      }
+    },
+    {
+      "id": "fi-lunta-tarkoittavat-sanat",
+      "name": "Lunta tarkoittavat suomen kielen sanat",
+      "category": "language",
+      "record_count": 37,
+      "columns": [
+        "terms",
+        "description",
+        "section"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_lunta_tarkoittavista_suomen_kielen_sanoista",
+      "updated": "2026-12",
+      "size": 8090,
+      "files": {
+        "csv": {
+          "name": "fi-lunta-tarkoittavat-sanat_FI.csv",
+          "size": 4012
+        },
+        "xlsx": {
+          "name": "fi-lunta-tarkoittavat-sanat_FI.xlsx",
+          "size": 8779
         }
       }
     },
