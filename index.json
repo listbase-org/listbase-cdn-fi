@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-25T02:24:42.795Z",
-  "total_datasets": 662,
-  "total_records": 511754,
+  "generated": "2026-12-25T02:24:52.461Z",
+  "total_datasets": 663,
+  "total_records": 511775,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3639,6 +3639,29 @@
         "xlsx": {
           "name": "fi-jaatelobaarit_FI.xlsx",
           "size": 10781
+        }
+      }
+    },
+    {
+      "id": "fi-juustolat",
+      "name": "Suomen juustolat",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "dairy",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_juustoloista",
+      "updated": "2026-12",
+      "size": 7027,
+      "files": {
+        "csv": {
+          "name": "fi-juustolat_FI.csv",
+          "size": 4826
+        },
+        "xlsx": {
+          "name": "fi-juustolat_FI.xlsx",
+          "size": 8864
         }
       }
     },
