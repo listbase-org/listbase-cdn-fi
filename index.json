@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-24T02:25:22.007Z",
-  "total_datasets": 660,
-  "total_records": 511322,
+  "generated": "2026-12-25T02:24:34.149Z",
+  "total_datasets": 661,
+  "total_records": 511390,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -10402,6 +10402,29 @@
         "xlsx": {
           "name": "fi-helsinki-aiheiset-kappaleet_FI.xlsx",
           "size": 13821
+        }
+      }
+    },
+    {
+      "id": "fi-kansanmusiikkiyhtyeet-ja-artistit",
+      "name": "Suomalaiset kansanmusiikkiyhtyeet ja -artistit",
+      "category": "music",
+      "record_count": 68,
+      "columns": [
+        "name",
+        "initial_letter"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_kansanmusiikkiyhtyeistä_ja_-artisteista",
+      "updated": "2026-12",
+      "size": 6374,
+      "files": {
+        "csv": {
+          "name": "fi-kansanmusiikkiyhtyeet-ja-artistit_FI.csv",
+          "size": 1351
+        },
+        "xlsx": {
+          "name": "fi-kansanmusiikkiyhtyeet-ja-artistit_FI.xlsx",
+          "size": 8152
         }
       }
     },
