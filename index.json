@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-25T02:24:34.149Z",
-  "total_datasets": 661,
-  "total_records": 511390,
+  "generated": "2026-12-25T02:24:42.795Z",
+  "total_datasets": 662,
+  "total_records": 511754,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -16157,6 +16157,29 @@
         "xlsx": {
           "name": "fi-suhteelliset-aikailmaukset_FI.xlsx",
           "size": 8053
+        }
+      }
+    },
+    {
+      "id": "fi-suomenruotsalaisen-kalenterin-miesten-nimet",
+      "name": "Suomenruotsalaisen nimipäiväkalenterin miesten etunimet",
+      "category": "time",
+      "record_count": 364,
+      "columns": [
+        "name",
+        "initial_letter"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomenruotsalaisen_kalenterin_miesten_etunimistä",
+      "updated": "2026-12",
+      "size": 25052,
+      "files": {
+        "csv": {
+          "name": "fi-suomenruotsalaisen-kalenterin-miesten-nimet_FI.csv",
+          "size": 4554
+        },
+        "xlsx": {
+          "name": "fi-suomenruotsalaisen-kalenterin-miesten-nimet_FI.xlsx",
+          "size": 12280
         }
       }
     },
