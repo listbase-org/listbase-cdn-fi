@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-26T02:50:31.129Z",
-  "total_datasets": 665,
-  "total_records": 512292,
+  "generated": "2026-12-26T02:50:39.920Z",
+  "total_datasets": 666,
+  "total_records": 512411,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -15365,6 +15365,31 @@
         "xlsx": {
           "name": "fi-jaakiekon-suomen-mestarit_FI.xlsx",
           "size": 9669
+        }
+      }
+    },
+    {
+      "id": "fi-jaapallon-sm-mitalistit",
+      "name": "Jääpallon SM-mitalistit",
+      "category": "sports",
+      "record_count": 119,
+      "columns": [
+        "vuosi",
+        "mestari",
+        "hopeaa",
+        "pronssia"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18586,
+      "files": {
+        "csv": {
+          "name": "fi-jaapallon-sm-mitalistit_FI.csv",
+          "size": 7559
+        },
+        "xlsx": {
+          "name": "fi-jaapallon-sm-mitalistit_FI.xlsx",
+          "size": 9790
         }
       }
     },
