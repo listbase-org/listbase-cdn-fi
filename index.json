@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-25T02:24:52.461Z",
-  "total_datasets": 663,
-  "total_records": 511775,
+  "generated": "2026-12-26T02:50:20.980Z",
+  "total_datasets": 664,
+  "total_records": 512256,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -3559,6 +3559,31 @@
         "xlsx": {
           "name": "fi-valtiovarainministerit_FI.xlsx",
           "size": 10577
+        }
+      }
+    },
+    {
+      "id": "fi-varhaiset-saastopankit",
+      "name": "Suomen varhaiset säästöpankit ikäjärjestyksessä",
+      "category": "finance",
+      "record_count": 481,
+      "columns": [
+        "ikajarjestys",
+        "alkuperainen_nimi",
+        "nimi_1960_luvun_alussa",
+        "toiminta_alkoi"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 90521,
+      "files": {
+        "csv": {
+          "name": "fi-varhaiset-saastopankit_FI.csv",
+          "size": 30774
+        },
+        "xlsx": {
+          "name": "fi-varhaiset-saastopankit_FI.xlsx",
+          "size": 22823
         }
       }
     },
