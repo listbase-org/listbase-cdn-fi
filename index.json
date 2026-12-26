@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-26T02:50:20.980Z",
-  "total_datasets": 664,
-  "total_records": 512256,
+  "generated": "2026-12-26T02:50:31.129Z",
+  "total_datasets": 665,
+  "total_records": 512292,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -9337,6 +9337,32 @@
         "xlsx": {
           "name": "fi-sosiaali-ja-terveysministerit_FI.xlsx",
           "size": 11545
+        }
+      }
+    },
+    {
+      "id": "fi-tehohoitopaikat-sairaaloittain",
+      "name": "Suomen julkisen terveydenhoidon tehohoitopaikat sairaaloittain",
+      "category": "health",
+      "record_count": 36,
+      "columns": [
+        "sairaala",
+        "tehohoitopaikat_fyysiset",
+        "kaytossa_jos_hoitajavakanssit_taynna",
+        "kaytossa_8_2022",
+        "huomautus"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8765,
+      "files": {
+        "csv": {
+          "name": "fi-tehohoitopaikat-sairaaloittain_FI.csv",
+          "size": 1247
+        },
+        "xlsx": {
+          "name": "fi-tehohoitopaikat-sairaaloittain_FI.xlsx",
+          "size": 8032
         }
       }
     },
