@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-26T02:50:39.920Z",
-  "total_datasets": 666,
-  "total_records": 512411,
+  "generated": "2026-12-28T02:29:50.598Z",
+  "total_datasets": 667,
+  "total_records": 512424,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15182,6 +15182,33 @@
         "xlsx": {
           "name": "fi-tyotaistelut-vuosittain-1980-2025_FI.xlsx",
           "size": 8675
+        }
+      }
+    },
+    {
+      "id": "fi-tyottomyyskassat",
+      "name": "Työttömyyskassat Suomessa",
+      "category": "society",
+      "record_count": 13,
+      "columns": [
+        "tyottomyyskassa",
+        "osoite",
+        "jasenia_2015",
+        "jasenia_2022",
+        "jasenia_2023",
+        "jasenmaksu_2025"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 4964,
+      "files": {
+        "csv": {
+          "name": "fi-tyottomyyskassat_FI.csv",
+          "size": 1505
+        },
+        "xlsx": {
+          "name": "fi-tyottomyyskassat_FI.xlsx",
+          "size": 7791
         }
       }
     },
