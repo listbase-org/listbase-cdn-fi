@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-28T02:29:50.598Z",
-  "total_datasets": 667,
-  "total_records": 512424,
+  "generated": "2026-12-28T02:29:58.960Z",
+  "total_datasets": 668,
+  "total_records": 512440,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3841,6 +3841,33 @@
         "xlsx": {
           "name": "fi-ravintolat_FI.xlsx",
           "size": 186155
+        }
+      }
+    },
+    {
+      "id": "fi-sokeritehtaat",
+      "name": "Suomen sokeritehtaat",
+      "category": "food",
+      "record_count": 16,
+      "columns": [
+        "nimi",
+        "paikkakunta",
+        "aloitusvuosi",
+        "sulkemisvuosi",
+        "omistajat",
+        "muuta"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7449,
+      "files": {
+        "csv": {
+          "name": "fi-sokeritehtaat_FI.csv",
+          "size": 3949
+        },
+        "xlsx": {
+          "name": "fi-sokeritehtaat_FI.xlsx",
+          "size": 8945
         }
       }
     },
