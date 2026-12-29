@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-28T02:30:07.825Z",
-  "total_datasets": 669,
-  "total_records": 512500,
+  "generated": "2026-12-29T02:18:27.511Z",
+  "total_datasets": 670,
+  "total_records": 512515,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2913,6 +2913,30 @@
         "xlsx": {
           "name": "fi-aurinkovoimalat_FI.xlsx",
           "size": 9644
+        }
+      }
+    },
+    {
+      "id": "fi-haitalliset-vieraskasvit",
+      "name": "Suomessa haitalliset vieraskasvilajit",
+      "category": "environment",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "scientific_name",
+        "details"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomessa_haitallisista_vieraskasvilajeista",
+      "updated": "2026-12",
+      "size": 3641,
+      "files": {
+        "csv": {
+          "name": "fi-haitalliset-vieraskasvit_FI.csv",
+          "size": 1046
+        },
+        "xlsx": {
+          "name": "fi-haitalliset-vieraskasvit_FI.xlsx",
+          "size": 7360
         }
       }
     },
