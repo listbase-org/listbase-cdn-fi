@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-29T02:18:37.571Z",
-  "total_datasets": 671,
-  "total_records": 512528,
+  "generated": "2026-12-29T02:18:47.002Z",
+  "total_datasets": 672,
+  "total_records": 512546,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -10161,6 +10161,30 @@
         "xlsx": {
           "name": "fi-venalaiset-lainasanat_FI.xlsx",
           "size": 15309
+        }
+      }
+    },
+    {
+      "id": "fi-aanioikeuden-historialliset-rajoitukset",
+      "name": "Äänioikeuden historialliset rajoitukset Suomessa",
+      "category": "law",
+      "record_count": 18,
+      "columns": [
+        "restriction",
+        "parliamentary_elections",
+        "municipal_elections"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Suomen_%C3%A4%C3%A4nioikeuden_historia",
+      "updated": "2026-12",
+      "size": 5185,
+      "files": {
+        "csv": {
+          "name": "fi-aanioikeuden-historialliset-rajoitukset_FI.csv",
+          "size": 1841
+        },
+        "xlsx": {
+          "name": "fi-aanioikeuden-historialliset-rajoitukset_FI.xlsx",
+          "size": 7705
         }
       }
     },
