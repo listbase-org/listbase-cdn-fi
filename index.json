@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-29T02:18:27.511Z",
-  "total_datasets": 670,
-  "total_records": 512515,
+  "generated": "2026-12-29T02:18:37.571Z",
+  "total_datasets": 671,
+  "total_records": 512528,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -15726,6 +15726,30 @@
         "xlsx": {
           "name": "fi-avoimen-datan-palvelut_FI.xlsx",
           "size": 11685
+        }
+      }
+    },
+    {
+      "id": "fi-julkishallinnon-verkkopalvelut",
+      "name": "Suomen julkishallinnon verkkopalvelut",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "name",
+        "provider",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_julkishallinnon_verkkopalveluista",
+      "updated": "2026-12",
+      "size": 4003,
+      "files": {
+        "csv": {
+          "name": "fi-julkishallinnon-verkkopalvelut_FI.csv",
+          "size": 1647
+        },
+        "xlsx": {
+          "name": "fi-julkishallinnon-verkkopalvelut_FI.xlsx",
+          "size": 7676
         }
       }
     },
