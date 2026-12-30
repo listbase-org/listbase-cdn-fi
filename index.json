@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-30T02:24:29.776Z",
-  "total_datasets": 674,
-  "total_records": 512645,
+  "generated": "2026-12-30T02:24:38.518Z",
+  "total_datasets": 675,
+  "total_records": 512681,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "entertainment",
@@ -2273,6 +2273,31 @@
         "xlsx": {
           "name": "fi-yliopistot-lista_FI.xlsx",
           "size": 8234
+        }
+      }
+    },
+    {
+      "id": "fi-ylioppilastutkinnon-tilastot",
+      "name": "Suomen ylioppilastutkinnon tilastot",
+      "category": "education",
+      "record_count": 36,
+      "columns": [
+        "term",
+        "registered",
+        "passed",
+        "failed"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Ylioppilastutkinto_Suomessa",
+      "updated": "2026-12",
+      "size": 5882,
+      "files": {
+        "csv": {
+          "name": "fi-ylioppilastutkinnon-tilastot_FI.csv",
+          "size": 1413
+        },
+        "xlsx": {
+          "name": "fi-ylioppilastutkinnon-tilastot_FI.xlsx",
+          "size": 8023
         }
       }
     },
