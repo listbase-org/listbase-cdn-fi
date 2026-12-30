@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-29T02:18:47.002Z",
-  "total_datasets": 672,
-  "total_records": 512546,
+  "generated": "2026-12-30T02:24:20.315Z",
+  "total_datasets": 673,
+  "total_records": 512568,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -14818,6 +14818,31 @@
         "xlsx": {
           "name": "fi-elainlaakarit_FI.xlsx",
           "size": 14271
+        }
+      }
+    },
+    {
+      "id": "fi-hyonteislahkojen-lajimaarat",
+      "name": "Suomen hyönteislahkojen lajimäärät 2010 ja 2021",
+      "category": "science",
+      "record_count": 22,
+      "columns": [
+        "order_fi",
+        "order_latin",
+        "species_2010",
+        "species_2021"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Suomen_luonto",
+      "updated": "2026-12",
+      "size": 4737,
+      "files": {
+        "csv": {
+          "name": "fi-hyonteislahkojen-lajimaarat_FI.csv",
+          "size": 944
+        },
+        "xlsx": {
+          "name": "fi-hyonteislahkojen-lajimaarat_FI.xlsx",
+          "size": 7584
         }
       }
     },
