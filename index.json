@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-30T02:24:20.315Z",
-  "total_datasets": 673,
-  "total_records": 512568,
+  "generated": "2026-12-30T02:24:29.776Z",
+  "total_datasets": 674,
+  "total_records": 512645,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tourism",
@@ -16431,6 +16431,30 @@
         "xlsx": {
           "name": "fi-suhteelliset-aikailmaukset_FI.xlsx",
           "size": 8053
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-luciat",
+      "name": "Suomen Luciat vuodesta 1950",
+      "category": "time",
+      "record_count": 77,
+      "columns": [
+        "year",
+        "name",
+        "hometown"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Lucian_p%C3%A4iv%C3%A4",
+      "updated": "2026-12",
+      "size": 8618,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-luciat_FI.csv",
+          "size": 2576
+        },
+        "xlsx": {
+          "name": "fi-suomen-luciat_FI.xlsx",
+          "size": 9111
         }
       }
     },
