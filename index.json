@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-31T02:27:04.615Z",
-  "total_datasets": 677,
-  "total_records": 512718,
+  "generated": "2026-12-31T02:27:16.956Z",
+  "total_datasets": 678,
+  "total_records": 512732,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "history",
@@ -9221,6 +9221,29 @@
         "xlsx": {
           "name": "fi-apteekit_FI.xlsx",
           "size": 30410
+        }
+      }
+    },
+    {
+      "id": "fi-entiset-sairaanhoitopiirit",
+      "name": "Suomen historialliset sairaanhoitopiirit",
+      "category": "health",
+      "record_count": 14,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luokka:Suomen_sairaanhoitopiirit",
+      "updated": "2026-12",
+      "size": 5418,
+      "files": {
+        "csv": {
+          "name": "fi-entiset-sairaanhoitopiirit_FI.csv",
+          "size": 3315
+        },
+        "xlsx": {
+          "name": "fi-entiset-sairaanhoitopiirit_FI.xlsx",
+          "size": 7896
         }
       }
     },
