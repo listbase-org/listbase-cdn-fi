@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-31T02:26:52.338Z",
-  "total_datasets": 676,
-  "total_records": 512696,
+  "generated": "2026-12-31T02:27:04.615Z",
+  "total_datasets": 677,
+  "total_records": 512718,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3607,6 +3607,29 @@
         "xlsx": {
           "name": "fi-suomen-pankin-paajohtajat_FI.xlsx",
           "size": 7575
+        }
+      }
+    },
+    {
+      "id": "fi-vahinkovakuutusyhtiot",
+      "name": "Suomalaiset vahinkovakuutusyhtiöt",
+      "category": "finance",
+      "record_count": 22,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luokka:Suomalaiset_vahinkovakuutusyhtiöt",
+      "updated": "2026-12",
+      "size": 7736,
+      "files": {
+        "csv": {
+          "name": "fi-vahinkovakuutusyhtiot_FI.csv",
+          "size": 5326
+        },
+        "xlsx": {
+          "name": "fi-vahinkovakuutusyhtiot_FI.xlsx",
+          "size": 8866
         }
       }
     },
