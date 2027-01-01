@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2026-12-31T02:27:16.956Z",
-  "total_datasets": 678,
-  "total_records": 512732,
+  "generated": "2027-01-01T02:24:44.073Z",
+  "total_datasets": 679,
+  "total_records": 512954,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "music",
@@ -10406,6 +10406,30 @@
         "xlsx": {
           "name": "fi-rangaistukset-karajaoikeuksittain-2025_FI.xlsx",
           "size": 7870
+        }
+      }
+    },
+    {
+      "id": "fi-rauhoitettujen-lintujen-raha-arvot",
+      "name": "Suomen rauhoitettujen lintujen raha-arvot",
+      "category": "law",
+      "record_count": 222,
+      "columns": [
+        "species",
+        "scientific_name",
+        "value_eur"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_rauhoitettujen_lintujen_raha-arvoista",
+      "updated": "2027-01",
+      "size": 27531,
+      "files": {
+        "csv": {
+          "name": "fi-rauhoitettujen-lintujen-raha-arvot_FI.csv",
+          "size": 9122
+        },
+        "xlsx": {
+          "name": "fi-rauhoitettujen-lintujen-raha-arvot_FI.xlsx",
+          "size": 14024
         }
       }
     },
