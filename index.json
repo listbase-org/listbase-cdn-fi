@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2027-01-01T02:24:44.073Z",
-  "total_datasets": 679,
-  "total_records": 512954,
+  "generated": "2027-01-01T02:24:55.280Z",
+  "total_datasets": 680,
+  "total_records": 512991,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "tech",
@@ -15714,6 +15714,34 @@
         "xlsx": {
           "name": "fi-jalkapallon-suomen-cup-loppuottelut_FI.xlsx",
           "size": 9602
+        }
+      }
+    },
+    {
+      "id": "fi-kesalajien-tehostamistuet-2020-2025",
+      "name": "Kesälajien tehostamistuet Suomessa (2020–2025)",
+      "category": "sports",
+      "record_count": 37,
+      "columns": [
+        "sport",
+        "funding_2020_eur",
+        "funding_2021_eur",
+        "funding_2022_eur",
+        "funding_2023_eur",
+        "funding_2024_eur",
+        "funding_2025_eur"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_Suomen_opetus-_ja_kulttuuriministeriön_tukemista_urheilulajeista_2020–",
+      "updated": "2027-01",
+      "size": 11663,
+      "files": {
+        "csv": {
+          "name": "fi-kesalajien-tehostamistuet-2020-2025_FI.csv",
+          "size": 2603
+        },
+        "xlsx": {
+          "name": "fi-kesalajien-tehostamistuet-2020-2025_FI.xlsx",
+          "size": 8542
         }
       }
     },
