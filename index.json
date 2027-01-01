@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2027-01-01T02:24:55.280Z",
-  "total_datasets": 680,
-  "total_records": 512991,
+  "generated": "2027-01-01T02:25:06.298Z",
+  "total_datasets": 681,
+  "total_records": 513013,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "sports",
@@ -15483,6 +15483,32 @@
         "xlsx": {
           "name": "fi-tyovaentalot_FI.xlsx",
           "size": 41650
+        }
+      }
+    },
+    {
+      "id": "fi-uskonnollinen-jakauma-vuosittain",
+      "name": "Suomen väestön uskonnollinen jakauma vuosittain",
+      "category": "society",
+      "record_count": 22,
+      "columns": [
+        "year",
+        "evangelical_lutheran",
+        "orthodox_church",
+        "other_religions",
+        "unaffiliated"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Uskonto_Suomessa",
+      "updated": "2027-01",
+      "size": 5637,
+      "files": {
+        "csv": {
+          "name": "fi-uskonnollinen-jakauma-vuosittain_FI.csv",
+          "size": 956
+        },
+        "xlsx": {
+          "name": "fi-uskonnollinen-jakauma-vuosittain_FI.xlsx",
+          "size": 7536
         }
       }
     },
