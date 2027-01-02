@@ -1,12 +1,12 @@
 {
   "lang": "fi",
-  "generated": "2027-01-01T02:25:06.298Z",
-  "total_datasets": 681,
-  "total_records": 513013,
+  "generated": "2027-01-02T02:25:45.485Z",
+  "total_datasets": 682,
+  "total_records": 513025,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -456,6 +456,30 @@
         "xlsx": {
           "name": "fi-suomalaiset-kotielainrodut_FI.xlsx",
           "size": 7156
+        }
+      }
+    },
+    {
+      "id": "fi-suomen-metsainventoinnit-1922-2021",
+      "name": "Suomen metsävarat valtakunnan metsien inventoinneissa (1922–2021)",
+      "category": "agriculture",
+      "record_count": 12,
+      "columns": [
+        "inventory",
+        "forest_area_1000_ha",
+        "growing_stock_million_m3"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Suomen_mets%C3%A4t",
+      "updated": "2027-01",
+      "size": 3186,
+      "files": {
+        "csv": {
+          "name": "fi-suomen-metsainventoinnit-1922-2021_FI.csv",
+          "size": 394
+        },
+        "xlsx": {
+          "name": "fi-suomen-metsainventoinnit-1922-2021_FI.xlsx",
+          "size": 7091
         }
       }
     },
