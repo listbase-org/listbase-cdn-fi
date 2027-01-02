@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2027-01-02T02:25:54.525Z",
-  "total_datasets": 683,
-  "total_records": 513134,
+  "generated": "2027-01-02T02:26:03.693Z",
+  "total_datasets": 684,
+  "total_records": 513144,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "music",
@@ -10507,6 +10507,32 @@
         "xlsx": {
           "name": "fi-tietoon-tulleet-rikokset-rikosryhmittain-2021-2025_FI.xlsx",
           "size": 12413
+        }
+      }
+    },
+    {
+      "id": "fi-vankien-maara-2016-2025",
+      "name": "Vankien määrä Suomessa (2016–2025)",
+      "category": "law",
+      "record_count": 10,
+      "columns": [
+        "year",
+        "sentenced_prisoners",
+        "fine_defaulters",
+        "remand_prisoners",
+        "total"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Rikosseuraamuslaitos",
+      "updated": "2027-01",
+      "size": 3286,
+      "files": {
+        "csv": {
+          "name": "fi-vankien-maara-2016-2025_FI.csv",
+          "size": 417
+        },
+        "xlsx": {
+          "name": "fi-vankien-maara-2016-2025_FI.xlsx",
+          "size": 7146
         }
       }
     },
