@@ -1,8 +1,8 @@
 {
   "lang": "fi",
-  "generated": "2027-01-02T02:25:45.485Z",
-  "total_datasets": 682,
-  "total_records": 513025,
+  "generated": "2027-01-02T02:25:54.525Z",
+  "total_datasets": 683,
+  "total_records": 513134,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -16191,6 +16191,31 @@
         "xlsx": {
           "name": "fi-nokia-matkapuhelinmallit_FI.xlsx",
           "size": 20333
+        }
+      }
+    },
+    {
+      "id": "fi-suomalainen-autoteollisuus",
+      "name": "Suomalaiset autonvalmistajat ja koritehtaat",
+      "category": "tech",
+      "record_count": 109,
+      "columns": [
+        "name",
+        "years",
+        "description",
+        "category"
+      ],
+      "source": "https://fi.wikipedia.org/wiki/Luettelo_suomalaisista_autoista",
+      "updated": "2027-01",
+      "size": 24308,
+      "files": {
+        "csv": {
+          "name": "fi-suomalainen-autoteollisuus_FI.csv",
+          "size": 13586
+        },
+        "xlsx": {
+          "name": "fi-suomalainen-autoteollisuus_FI.xlsx",
+          "size": 12655
         }
       }
     },
